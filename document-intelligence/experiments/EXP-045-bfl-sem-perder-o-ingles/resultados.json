@@ -1,0 +1,191 @@
+{
+ "experimento": "EXP-045",
+ "data": "2026-11-24/25",
+ "nota": "só medidas; sem texto. autor = 62 linhas, imagens de 512 px. Medidas iguais às do EXP-031P e do EXP-044.",
+ "medida": {
+  "bressay": "2000 linhas sorteadas do teste (semente exp-031p-bressay)",
+  "gnhk": "teste completo (1918 linhas)",
+  "autor": "p10,p11,p14,p15 (512 px)"
+ },
+ "regra": {
+  "bressay_max": 0.269,
+  "gnhk_max": 0.171,
+  "repetir_se_margem_menor_que": 0.015
+ },
+ "referencias": {
+  "C0": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2991,
+    "wer": 0.7309,
+    "accent_error": 0.76,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1513,
+    "wer": 0.5266,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.6582,
+    "wer": 0.958,
+    "accent_error": 1.0,
+    "accented_chars": 80
+   }
+  },
+  "D2": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2297,
+    "wer": 0.635,
+    "accent_error": 0.3209,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.2051,
+    "wer": 0.624,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5313,
+    "wer": 0.894,
+    "accent_error": 0.7875,
+    "accented_chars": 80
+   }
+  }
+ },
+ "fontes": {
+  "gnhk": {
+   "status": "APPROVED",
+   "licenca": "CC-BY-4.0",
+   "recorte": {
+    "fotos": 515,
+    "linhas": 5917,
+    "puladas": 1828,
+    "sobreposicao": 0
+   },
+   "fora_do_dicionario": 0,
+   "aceitas": 5917
+  }
+ },
+ "ciclos": {
+  "G1": "run-0011-20261125",
+  "G2": "run-0012-20261125",
+  "G3": "run-0013-20261125"
+ },
+ "condicoes": {
+  "G1": {
+   "partes": {
+    "ufpr-bfl": 6000,
+    "gnhk": 2000
+   },
+   "passos": 392,
+   "taxa": "5e-5",
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2329,
+     "wer": 0.6285,
+     "accent_error": 0.3664,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1503,
+     "wer": 0.5022,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5813,
+     "wer": 0.9342,
+     "accent_error": 0.9,
+     "accented_chars": 80
+    }
+   }
+  },
+  "G2": {
+   "partes": {
+    "ufpr-bfl": 4000,
+    "gnhk": 4000
+   },
+   "passos": 392,
+   "taxa": "5e-5",
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2392,
+     "wer": 0.6416,
+     "accent_error": 0.4147,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1401,
+     "wer": 0.4702,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.6005,
+     "wer": 0.9342,
+     "accent_error": 0.8875,
+     "accented_chars": 80
+    }
+   }
+  },
+  "G3": {
+   "partes": {
+    "D2": 8000
+   },
+   "passos": 392,
+   "taxa": "2.5e-5",
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.228,
+     "wer": 0.6284,
+     "accent_error": 0.308,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1832,
+     "wer": 0.5846,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5577,
+     "wer": 0.9287,
+     "accent_error": 0.75,
+     "accented_chars": 80
+    }
+   }
+  }
+ },
+ "decisao": {
+  "passam": [
+   "G1",
+   "G2"
+  ],
+  "vencedora": "G1",
+  "margens_vencedora": {
+   "bressay": 0.0361,
+   "gnhk": 0.0207
+  },
+  "repeticao_semente_4321": false
+ }
+}

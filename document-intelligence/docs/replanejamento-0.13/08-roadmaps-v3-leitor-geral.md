@@ -12,6 +12,8 @@
 > **EXP-044 (2026-11-24):** só a BFL (`EXPERIMENT_ONLY`) ajuda: BRESSAY 29,9 % → 23,0 %, autor 65,8 % → 53,1 %,
 > GNHK 15,1 % → 20,5 %; TraPrInq, mistura e treino 4× mais longo não passam na régua
 > ([report](../../experiments/EXP-044-portugues-perto-do-dominio/report.md)).
+> **EXP-045 (2026-11-25):** a receita BFL 75 % + GNHK de treino 25 % mantém o português (BRESSAY 23,3 %) e o
+> inglês em foto (GNHK 15,0 %); autor 58,1 % ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.

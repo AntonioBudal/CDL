@@ -179,6 +179,13 @@ uv run python -m leitorum_di
   TraPrInq (`APPROVED`) e 11.923 BFL de 309 pessoas (alinhamento forçado; linhas com palavra partida descartadas;
   ~2 % de rótulos errados na conferência). Próximo proposto: BFL misturada com inglês e foto para proteger o GNHK;
   licença da BFL depende da resposta dos autores (mensagem com o usuário).
+- **EXP-045 concluído em 2026-11-25** (E3.1b; [report](./experiments/EXP-045-bfl-sem-perder-o-ingles/report.md)):
+  GNHK de treino no catálogo (`APPROVED`, CC BY 4.0, 5.917 linhas de 515 fotos, nenhuma em comum com o teste).
+  **BFL 6 mil + GNHK 2 mil (G1) passa na regra: BRESSAY 23,3 %, GNHK 15,0 %** (= leitor sem treino); metade de
+  inglês (G2) 23,9 % / 14,0 %; a lista do D2 com metade da taxa (G3) 22,8 % / 18,3 %, não passa. Autor 58,1 % no
+  G1 contra 53,1 % no D2 (H4 refutada), acentos 32 % → 37 %. H1 e H2 confirmadas, H3 e H4 refutadas; sem repetição
+  (margens de 3,6 e 2,1 pontos). G1 é a receita de dados do leitor geral, `EXPERIMENT_ONLY` por causa da BFL;
+  escalar pede outra fonte de português moderno à mão.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

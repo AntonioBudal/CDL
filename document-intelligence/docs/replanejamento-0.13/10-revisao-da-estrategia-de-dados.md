@@ -7,6 +7,10 @@
 > **EXP-044 (2026-11-24):** a BFL é a primeira fonte da internet que ensina o domínio (BRESSAY 29,9 % → 23,0 %,
 > acentos 76 % → 32 %), mas piora o GNHK em 5,4 pontos; a E4' não é disparada. Próximo passo proposto: misturar a
 > BFL com inglês e foto para proteger o GNHK ([report](../../experiments/EXP-044-portugues-perto-do-dominio/report.md), §6).
+>
+> **EXP-045 (2026-11-25):** BFL 6 mil + GNHK de treino 2 mil (75/25) passa na regra: BRESSAY 23,3 %, GNHK 15,0 %
+> (= leitor sem treino). Vira a receita de dados do leitor geral, ainda `EXPERIMENT_ONLY` por causa da BFL. Taxa
+> menor sem inglês não basta (GNHK 18,3 %). Escalar pede outra fonte de português moderno à mão ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -83,8 +87,9 @@ permitido?". O rascunho está no Apêndice A.
 | :---: | :--- | :--- | :--- |
 | **E3** ✅ | EXP-031P: quais fontes abertas ajudam | nenhuma; E4 suspensa | — |
 | **E3.1** ✅ | **EXP-044 — português perto do domínio**, mesma régua e mesmo orçamento do EXP-031P (§4.1) ([report](../../experiments/EXP-044-portugues-perto-do-dominio/report.md): a BFL leva o BRESSAY de 29,9 % a 23,0 %, mas piora o GNHK em 5,4; TraPrInq e treino longo não ajudam) | relatório; decisão de escala | TraPrInq `APPROVED`; BFL `EXPERIMENT_ONLY` |
+| **E3.1b** ✅ | **EXP-045 — BFL sem perder o inglês** ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md): BFL 75 % + GNHK treino 25 % dá BRESSAY 23,3 % e GNHK 15,0 %; passa na regra) | receita de dados do leitor geral | BFL `EXPERIMENT_ONLY`; GNHK `APPROVED` |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
-| **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda | ingestão pelo catálogo | conforme a situação |
+| **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
 
 ### 4.1 EXP-044 — condições propostas
