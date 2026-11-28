@@ -14,6 +14,8 @@
 > ([report](../../experiments/EXP-044-portugues-perto-do-dominio/report.md)).
 > **EXP-045 (2026-11-25):** a receita BFL 75 % + GNHK de treino 25 % mantém o português (BRESSAY 23,3 %) e o
 > inglês em foto (GNHK 15,0 %); autor 58,1 % ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md)).
+> **EXP-046 (2026-11-28):** nenhuma fonte aberta substitui a BFL; FLY depende de pergunta de licença ao CLUL e
+> LdoD é uma pessoa só ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.

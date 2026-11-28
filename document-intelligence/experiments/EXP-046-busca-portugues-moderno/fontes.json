@@ -1,0 +1,269 @@
+{
+ "experimento": "EXP-046",
+ "data": "2026-11-28",
+ "nota": "só metadados: nome, endereço, licença, evidência e contagens. Nenhum texto ou imagem das fontes.",
+ "situacoes": [
+  "APPROVED",
+  "EXPERIMENT_ONLY",
+  "PENDING_REVIEW",
+  "REJECTED",
+  "BLOCKED"
+ ],
+ "decisoes": [
+  "lista_curta",
+  "lista_curta_condicional",
+  "medida",
+  "excluida",
+  "ja_no_catalogo",
+  "precisa_de_contato",
+  "inacessivel"
+ ],
+ "fontes": [
+  {
+   "id": "fly-clul",
+   "nome": "FLY — Cartas Esquecidas 1900-1974 (CLUL, Universidade de Lisboa)",
+   "url": "http://fly.clul.ul.pt/",
+   "canal": "corpora de linguística histórica",
+   "lingua": "pt-PT (cartas de Portugal, África, Europa e Américas)",
+   "epoca": "1900-1974 (72 % entre 1961 e 1974)",
+   "manuscrito": true,
+   "transcricao": "XML-TEI quase paleográfica, por carta, com quebras de linha; nomes trocados por [N], [L], [D]",
+   "licenca": "CC BY-NC-ND 3.0",
+   "evidencia": "rodapé da página inicial do site, com link para a licença",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "download público: FlyXML.zip (351 cartas) e FlyPDF.zip; imagens por página em /cartas/<id>_<n>.jpg (1020 x 1360 na página conferida); as outras 1.649 cartas pedem credenciais; 20 cartas públicas sem imagem",
+   "volume_estimado": {
+    "cartas_no_projeto": 2000,
+    "autores_no_projeto": 572,
+    "cartas_publicas": 351,
+    "paginas_publicas": 807,
+    "linhas_limpas_publicas": 16454,
+    "cartas_com_uma_imagem_por_pagina": 126,
+    "paginas_nessas_cartas": 297,
+    "linhas_aproveitaveis_estimadas": 3208
+   },
+   "decisao": "lista_curta_condicional",
+   "motivo": "a maior fonte de muitas pessoas do século XX achada, mas ND é incerto para treino (estratégia v2, §3); amostra só para medir, apagada no fim"
+  },
+  {
+   "id": "ldod-uc",
+   "nome": "Arquivo LdoD — Livro do Desassossego (Centro de Literatura Portuguesa, Universidade de Coimbra)",
+   "url": "https://ldod.uc.pt/",
+   "canal": "edições digitais de manuscritos",
+   "lingua": "pt-PT",
+   "epoca": "1913-1935",
+   "manuscrito": true,
+   "transcricao": "transcrição nova dos autógrafos, por fragmento, consultada pela interface web; sem pacote para download",
+   "licenca": "CC BY-NC 4.0 (os itens do arquivo; as quatro edições críticas ficam fora)",
+   "evidencia": "https://ldod.uc.pt/about/copyright",
+   "situacao_proposta": "APPROVED (condicional, regra NC da estratégia v2)",
+   "acesso": "público; fac-símiles em /facs/ (1989 x 2828 na página conferida)",
+   "volume_estimado": {
+    "documentos_manuscritos": 458,
+    "paginas_manuscritas": 826,
+    "linhas_aproveitaveis_estimadas": 3178
+   },
+   "decisao": "lista_curta",
+   "motivo": "passa em todos os critérios; limites: uma pessoa só (Fernando Pessoa), muitas rasuras, e 3 de 20 recortes conferidos eram datilografados"
+  },
+  {
+   "id": "portexto",
+   "nome": "PorTEXTO (AMALIA-LLM), configurações handwritten e handwritten_full_page",
+   "url": "https://huggingface.co/datasets/amalia-llm/PorTEXTO",
+   "canal": "repositórios de dados",
+   "lingua": "pt-PT",
+   "epoca": "contemporânea",
+   "manuscrito": true,
+   "transcricao": "por região (351) e por página (121), revisadas por falantes nativos",
+   "licenca": "CC BY-NC 4.0",
+   "evidencia": "cartão do conjunto no Hugging Face",
+   "situacao_proposta": "APPROVED (condicional)",
+   "acesso": "download público, sem conta",
+   "volume_estimado": {
+    "regioes": 351,
+    "paginas": 121
+   },
+   "decisao": "medida",
+   "motivo": "pequena demais para treino (< 2.000 linhas); serve como régua nova de manuscrito moderno de Portugal, nunca como treino"
+  },
+  {
+   "id": "ce-dohs-uefs",
+   "nome": "CE-DOHS — Corpus Eletrônico de Documentos Históricos do Sertão (UEFS), incl. Cartas Brasileiras 1809-2000",
+   "url": "http://www5.uefs.br/cedohs/",
+   "canal": "corpora de linguística histórica",
+   "lingua": "pt-BR",
+   "epoca": "1809-2000; vários volumes do século XX",
+   "manuscrito": true,
+   "transcricao": "edições fac-similar e semidiplomática (normas do PHPB), em PDF",
+   "licenca": "não conferida",
+   "evidencia": "—",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "www5.uefs.br sem resposta em 2026-11-28, em três tentativas ao longo do dia (HTTP e HTTPS); www.uefs.br responde",
+   "volume_estimado": {
+    "nota": "centenas de cartas por volume, segundo as buscas; não conferido"
+   },
+   "decisao": "inacessivel",
+   "motivo": "tentar de novo; é a principal pista de letra brasileira do século XX"
+  },
+  {
+   "id": "ahp-transkribus",
+   "nome": "AHP Handwritten Portuguese 19th-20th Centuries (Arquivo Histórico Parlamentar), modelo do Transkribus",
+   "url": "https://www.transkribus.org/models/ahp-handwritten-portuguese-19th-20th-centuries",
+   "canal": "plataformas de transcrição",
+   "lingua": "pt-PT",
+   "epoca": "1820-1910",
+   "manuscrito": true,
+   "transcricao": "por linha (27.008 linhas, 1.063 páginas, cada uma de uma mão diferente)",
+   "licenca": "dados de treino não publicados",
+   "evidencia": "página do modelo; busca no Zenodo, Hugging Face e GitHub sem resultado",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "só o modelo, dentro do Transkribus (conta)",
+   "volume_estimado": {
+    "linhas": 27008,
+    "paginas": 1063
+   },
+   "decisao": "precisa_de_contato",
+   "motivo": "época 'próxima' (quase toda do século XIX); só pedindo os dados ao arquivo, o que fica com o usuário"
+  },
+  {
+   "id": "sampaio-zooniverse",
+   "nome": "Dear Monsieur Sampaio… (MHNC-UP), Zooniverse",
+   "url": "https://www.zooniverse.org/projects/mhnc-dot-up/dear-monsieur-sampaio-dot-dot-dot",
+   "canal": "plataformas de transcrição",
+   "lingua": "várias, com português",
+   "epoca": "fim do século XIX e início do XX",
+   "manuscrito": true,
+   "transcricao": "por voluntários, sem quebra de linha garantida",
+   "licenca": "não declarada; dados entregues sob pedido, em Word",
+   "evidencia": "aba Results do projeto",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "sob pedido",
+   "volume_estimado": {
+    "nota": "não informado"
+   },
+   "decisao": "precisa_de_contato",
+   "motivo": "sem dados públicos"
+  },
+  {
+   "id": "pessoa-digital",
+   "nome": "Edição Digital de Fernando Pessoa (Universidade de Lisboa / Universidade de Colônia)",
+   "url": "https://www.pessoadigital.pt/",
+   "canal": "edições digitais de manuscritos",
+   "lingua": "pt-PT",
+   "epoca": "1914-1935",
+   "manuscrito": true,
+   "transcricao": "TEI com fac-símile",
+   "licenca": "não conferida",
+   "evidencia": "—",
+   "situacao_proposta": "BLOCKED",
+   "acesso": "desafio antirrobô (go-away) no site; não contornado",
+   "volume_estimado": {
+    "nota": "não conferido"
+   },
+   "decisao": "excluida",
+   "motivo": "bloqueio a acesso automatizado; mesma pessoa do LdoD"
+  },
+  {
+   "id": "phpp-usp",
+   "nome": "PHPP — Projeto História do Português Paulista (FFLCH-USP), cartas do século XX",
+   "url": "https://phpp.fflch.usp.br/corpus",
+   "canal": "corpora de linguística histórica",
+   "lingua": "pt-BR",
+   "epoca": "século XX (cartas da família de Washington Luís; cartas de fãs da 2ª metade)",
+   "manuscrito": true,
+   "transcricao": "edição semidiplomática em PDF, algumas com fac-símile",
+   "licenca": "não declarada; a página cita restrições de direitos autorais",
+   "evidencia": "https://phpp.fflch.usp.br/corpus",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "PDFs públicos",
+   "volume_estimado": {
+    "nota": "dezenas de cartas por edição"
+   },
+   "decisao": "excluida",
+   "motivo": "volume pequeno e licença não declarada"
+  },
+  {
+   "id": "wikisource-pt",
+   "nome": "Wikisource em português, páginas com fac-símile de manuscrito",
+   "url": "https://pt.wikisource.org/",
+   "canal": "plataformas de transcrição",
+   "lingua": "pt",
+   "epoca": "várias",
+   "manuscrito": true,
+   "transcricao": "por página",
+   "licenca": "CC BY-SA (texto); imagens no Commons, várias",
+   "evidencia": "API (consultas avulsas): Categoria:Manuscritos com 1 página; 4 galerias e 6 páginas na busca por manuscrito",
+   "situacao_proposta": "—",
+   "acesso": "público; a política da Wikimedia pede contato no User-Agent para automação",
+   "volume_estimado": {
+    "paginas": 10
+   },
+   "decisao": "excluida",
+   "motivo": "volume muito pequeno"
+  },
+  {
+   "id": "escrita-emergente-dataverse",
+   "nome": "OCR of emergent writing in Brazilian Portuguese-language (Harvard Dataverse)",
+   "url": "https://doi.org/10.7910/DVN/VG2REW",
+   "canal": "repositórios de dados",
+   "lingua": "pt-BR",
+   "epoca": "2026",
+   "manuscrito": true,
+   "transcricao": "palavra única por resposta",
+   "licenca": "CC0 1.0",
+   "evidencia": "API do Dataverse",
+   "situacao_proposta": "—",
+   "acesso": "público",
+   "volume_estimado": {
+    "respostas": 1051
+   },
+   "decisao": "excluida",
+   "motivo": "só a planilha (50 KB), sem imagens; palavras soltas de crianças"
+  },
+  {
+   "id": "lhtr-br",
+   "nome": "LHTR.br (UFF)",
+   "url": "https://osf.io/",
+   "canal": "artigos",
+   "lingua": "pt-BR",
+   "epoca": "2008 (a BFL segmentada)",
+   "manuscrito": true,
+   "transcricao": "~200 linhas anotadas",
+   "licenca": "não encontrada",
+   "evidencia": "estratégia v3, §2",
+   "situacao_proposta": "PENDING_REVIEW",
+   "acesso": "—",
+   "volume_estimado": {
+    "linhas_anotadas": 200
+   },
+   "decisao": "excluida",
+   "motivo": "já avaliada na estratégia v3; a BFL de origem rende mais"
+  },
+  {
+   "id": "ja-no-catalogo",
+   "nome": "BRESSAY, BFL, TraPrInq (e espelhos no Hugging Face), iForal",
+   "url": "—",
+   "canal": "repositórios de dados",
+   "lingua": "pt",
+   "epoca": "—",
+   "manuscrito": true,
+   "transcricao": "—",
+   "licenca": "ver o catálogo",
+   "evidencia": "EXP-043, EXP-044, estratégia v3",
+   "situacao_proposta": "como no catálogo",
+   "acesso": "—",
+   "volume_estimado": {},
+   "decisao": "ja_no_catalogo",
+   "motivo": "nada novo; as buscas no Zenodo, no Hugging Face e no GitHub só devolveram estas"
+  }
+ ],
+ "canais_sem_resultado": {
+  "zenodo": "API, 7 consultas em português e inglês: só BRESSAY e TraPrInq",
+  "hugging_face": "API, 10 consultas: só espelhos da TraPrInq e do BRESSAY",
+  "github": "API, 16 consultas: só projetos derivados do BRESSAY e um gerador sintético de certidões",
+  "harvard_dataverse": "API, 5 consultas: só o conjunto de escrita emergente",
+  "figshare": "API responde 403 a acesso automatizado; não contornado",
+  "osf": "não pesquisado pela API (rota de busca inexistente); LHTR.br já avaliado",
+  "artigos": "a pesquisa sobre corpora históricos do português (Springer, 2024) pede login; não lida"
+ }
+}
