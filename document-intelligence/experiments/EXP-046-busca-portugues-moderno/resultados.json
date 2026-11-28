@@ -1,0 +1,125 @@
+{
+ "experimento": "EXP-046",
+ "data": "2026-11-28",
+ "nota": "só números; amostras e textos no D:, fora do Git. Medidas na amostra (20 páginas FLY, 19 LdoD).",
+ "fontes_olhadas": 12,
+ "lista_curta": [
+  "ldod-uc"
+ ],
+ "lista_curta_condicional": [
+  "fly-clul"
+ ],
+ "amostra": {
+  "bfl": {
+   "fly": {
+    "contagem": {
+     "paginas": 20,
+     "linhas_fonte": 506,
+     "linhas_fonte_limpas": 467,
+     "linhas_detectadas": 543,
+     "palavra_partida": 152,
+     "cer_alto_ou_curta": 21,
+     "sem_linha_limpa": 154,
+     "aceitas": 216
+    },
+    "rendimento_sobre_detectadas": 0.398,
+    "rendimento_sobre_limpas": 0.463,
+    "aceitas_por_pagina": 10.8,
+    "cer_pagina_leitor_atual": 0.556,
+    "cer_medio_aceitas": 0.283
+   },
+   "ldod": {
+    "contagem": {
+     "paginas": 19,
+     "linhas_fonte": 439,
+     "linhas_fonte_limpas": 380,
+     "linhas_detectadas": 429,
+     "sem_linha_limpa": 119,
+     "cer_alto_ou_curta": 64,
+     "palavra_partida": 128,
+     "aceitas": 118
+    },
+    "rendimento_sobre_detectadas": 0.275,
+    "rendimento_sobre_limpas": 0.311,
+    "aceitas_por_pagina": 6.2,
+    "cer_pagina_leitor_atual": 0.58,
+    "cer_medio_aceitas": 0.283
+   }
+  },
+  "quebras": {
+   "fly": {
+    "contagem": {
+     "paginas": 20,
+     "linhas_fonte": 506,
+     "linhas_fonte_limpas": 467,
+     "linhas_detectadas": 543,
+     "sem_linha_limpa": 262,
+     "cer_alto_ou_curta": 38,
+     "aceitas": 243
+    },
+    "rendimento_sobre_detectadas": 0.448,
+    "rendimento_sobre_limpas": 0.52,
+    "aceitas_por_pagina": 12.2,
+    "cer_pagina_leitor_atual": 0.556,
+    "cer_medio_aceitas": 0.288
+   },
+   "ldod": {
+    "contagem": {
+     "paginas": 19,
+     "linhas_fonte": 439,
+     "linhas_fonte_limpas": 380,
+     "linhas_detectadas": 429,
+     "sem_linha_limpa": 203,
+     "cer_alto_ou_curta": 90,
+     "aceitas": 136
+    },
+    "rendimento_sobre_detectadas": 0.317,
+    "rendimento_sobre_limpas": 0.358,
+    "aceitas_por_pagina": 7.2,
+    "cer_pagina_leitor_atual": 0.58,
+    "cer_medio_aceitas": 0.292
+   }
+  }
+ },
+ "fly_publico": {
+  "cartas": 351,
+  "cartas_elegiveis": 126,
+  "paginas": 807,
+  "paginas_elegiveis": 297,
+  "linhas_limpas": 16454,
+  "linhas_limpas_elegiveis": 6726,
+  "sem_imagem": 20
+ },
+ "conferencia_a_olho": {
+  "fly-clul": {
+   "recortes": 20,
+   "rotulos_errados_ou_duvidosos": 2,
+   "nota": "1 com nome rasurado sem marca na transcrição; 1 palavra duvidosa"
+  },
+  "ldod-uc": {
+   "recortes": 20,
+   "rotulos_errados": 0,
+   "datilografados": 3
+  }
+ },
+ "estimativa_linhas_aproveitaveis": {
+  "fly-clul": {
+   "paginas_elegiveis": 297,
+   "metodo_bfl": 3208,
+   "variante_quebras": 3623,
+   "todas_as_paginas_publicas_metodo_bfl": 8716
+  },
+  "ldod-uc": {
+   "paginas_manuscritas": 826,
+   "parcela_elegivel": 0.73,
+   "parcela_datilografada": 0.15,
+   "metodo_bfl": 3178,
+   "variante_quebras": 3690
+  }
+ },
+ "hipoteses": {
+  "H1": "confirmada com ressalva (LdoD APPROVED condicional, ~3.200 linhas, uma pessoa só)",
+  "H2": "confirmada",
+  "H3": "refutada (rendimento 39,8 % FLY e 27,5 % LdoD; variante 44,8 % e 31,7 %)"
+ }
+}

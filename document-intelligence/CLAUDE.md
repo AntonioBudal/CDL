@@ -186,6 +186,13 @@ uv run python -m leitorum_di
   G1 contra 53,1 % no D2 (H4 refutada), acentos 32 % → 37 %. H1 e H2 confirmadas, H3 e H4 refutadas; sem repetição
   (margens de 3,6 e 2,1 pontos). G1 é a receita de dados do leitor geral, `EXPERIMENT_ONLY` por causa da BFL;
   escalar pede outra fonte de português moderno à mão.
+- **EXP-046 concluído em 2026-11-28** (E3.2b; [report](./experiments/EXP-046-busca-portugues-moderno/report.md)):
+  busca de manuscrito moderno em português em 12 fontes e seis canais. **Nenhuma substitui a BFL.** FLY (CLUL,
+  cartas 1900–1974, 351 públicas) rende ~3.200 linhas, mas CC BY-NC-ND → `PENDING_REVIEW` (pergunta ao CLUL com
+  o usuário); LdoD (autógrafos de Pessoa, CC BY-NC → `APPROVED`) ~3.200 linhas, uma pessoa só, com páginas
+  datilografadas no meio. Rendimento do alinhamento 40 % e 28 % (BFL 65 %); H1 com ressalva, H2 confirmada, H3
+  refutada. PorTEXTO (manuscrito atual de Portugal, CC BY-NC) proposto como régua. CE-DOHS (cartas brasileiras)
+  sem resposta do servidor. Catálogo: `ldod-uc` e `fly-clul`, só fontes.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
