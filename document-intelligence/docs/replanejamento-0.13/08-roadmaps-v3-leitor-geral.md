@@ -18,6 +18,8 @@
 > LdoD é uma pessoa só ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md)).
 > **EXP-047 (2026-11-29):** o LdoD (uma mão, `APPROVED`) não ajuda: BFL + LdoD 26,1 %, LdoD + GNHK 33,7 % no
 > BRESSAY; a receita segue G1 e a decisão de dados volta ao usuário ([report](../../experiments/EXP-047-ldod-na-receita/report.md)).
+> **EXP-048 (2026-11-29):** a receita G1 passa a usar a taxa 2,5e-5: BRESSAY 23,2 %, acentos 32,6 %, GNHK 14,5 %
+> (média de duas sementes); autor 57,9 % ([report](../../experiments/EXP-048-g1-taxa-menor/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
