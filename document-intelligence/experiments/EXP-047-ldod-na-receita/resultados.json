@@ -1,0 +1,226 @@
+{
+ "experimento": "EXP-047",
+ "data": "2026-11-28/29",
+ "nota": "só medidas; sem texto. autor = 62 linhas, imagens de 512 px. Medidas iguais às do EXP-031P, EXP-044 e EXP-045.",
+ "medida": {
+  "bressay": "2000 linhas sorteadas do teste (semente exp-031p-bressay)",
+  "gnhk": "teste completo (1918 linhas)",
+  "autor": "p10,p11,p14,p15 (512 px)"
+ },
+ "regra": {
+  "bressay_max": 0.269,
+  "gnhk_max": 0.171,
+  "h1_bressay_max": 0.248,
+  "repetir_se_margem_menor_que": 0.015
+ },
+ "referencias": {
+  "C0": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2991,
+    "wer": 0.7309,
+    "accent_error": 0.76,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1513,
+    "wer": 0.5266,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.6582,
+    "wer": 0.958,
+    "accent_error": 1.0,
+    "accented_chars": 80
+   }
+  },
+  "G1": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2329,
+    "wer": 0.6285,
+    "accent_error": 0.3664,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1503,
+    "wer": 0.5022,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5813,
+    "wer": 0.9342,
+    "accent_error": 0.9,
+    "accented_chars": 80
+   }
+  }
+ },
+ "fonte": {
+  "ldod-uc": {
+   "status": "APPROVED",
+   "licenca": "CC BY-NC 4.0",
+   "coleta": {
+    "documentos": 440,
+    "motivos": {
+     "ok": 412,
+     "contagem_diferente": 22,
+     "imagem_ausente": 3,
+     "sem_identificador": 3
+    },
+    "paginas": 750
+   },
+   "alinhamento": {
+    "paginas": 750,
+    "paginas_datilografadas": 35,
+    "linhas_detectadas": 13671,
+    "palavra_partida": 5260,
+    "sem_linha_limpa": 5220,
+    "cer_alto_ou_curta": 2026,
+    "paginas_excluidas_a_olho": 20,
+    "aceitas": 1165
+   },
+   "limite_datilografado_cer": 0.25,
+   "paginas_perto_do_limite_conferidas": 19,
+   "excluidas_a_olho": 20,
+   "conferencia": {
+    "linhas": 50,
+    "datilografadas": 0,
+    "rotulos_com_problema": 3
+   },
+   "disponivel_para_lista": 1164,
+   "paginas_conferidas_a_olho": 379,
+   "linhas_perdidas_na_exclusao_a_olho": 173
+  }
+ },
+ "ciclos": {
+  "L1": "run-0014-20261128",
+  "L2": "run-0015-20261128",
+  "L1-s4321": "run-0016-20261129"
+ },
+ "condicoes": {
+  "L1": {
+   "partes": {
+    "ufpr-bfl": 4836,
+    "ldod-uc": 1164,
+    "gnhk": 2000
+   },
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2506,
+     "wer": 0.6467,
+     "accent_error": 0.3285,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1477,
+     "wer": 0.4948,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5679,
+     "wer": 0.9031,
+     "accent_error": 0.7625,
+     "accented_chars": 80
+    }
+   }
+  },
+  "L1-s4321": {
+   "partes": {
+    "ufpr-bfl": 4836,
+    "ldod-uc": 1164,
+    "gnhk": 2000
+   },
+   "semente": 4321,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2707,
+     "wer": 0.6769,
+     "accent_error": 0.3838,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1554,
+     "wer": 0.5157,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.6024,
+     "wer": 0.9031,
+     "accent_error": 0.8875,
+     "accented_chars": 80
+    }
+   }
+  },
+  "L1_media": {
+   "medidas": {
+    "bressay": {
+     "cer": 0.2606,
+     "wer": 0.6618,
+     "accent_error": 0.3561
+    },
+    "gnhk": {
+     "cer": 0.1516,
+     "wer": 0.5052,
+     "accent_error": null
+    },
+    "autor": {
+     "cer": 0.5852,
+     "wer": 0.9031,
+     "accent_error": 0.825
+    }
+   }
+  },
+  "L2": {
+   "partes": {
+    "ldod-uc": 1164,
+    "gnhk": 388
+   },
+   "semente": 1234,
+   "passadas_pela_lista": 4.0,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.3372,
+     "wer": 0.7513,
+     "accent_error": 0.5787,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.162,
+     "wer": 0.5269,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.6566,
+     "wer": 0.9561,
+     "accent_error": 0.95,
+     "accented_chars": 80
+    }
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": "refutada",
+  "H2": "refutada",
+  "H3": "refutada"
+ },
+ "decisao": "LdoD fora da receita; decisão de dados volta ao usuário"
+}

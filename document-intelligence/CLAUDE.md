@@ -193,6 +193,13 @@ uv run python -m leitorum_di
   datilografadas no meio. Rendimento do alinhamento 40 % e 28 % (BFL 65 %); H1 com ressalva, H2 confirmada, H3
   refutada. PorTEXTO (manuscrito atual de Portugal, CC BY-NC) proposto como régua. CE-DOHS (cartas brasileiras)
   sem resposta do servidor. Catálogo: `ldod-uc` e `fly-clul`, só fontes.
+- **EXP-047 concluído em 2026-11-29** (E3.2c; [report](./experiments/EXP-047-ldod-na-receita/report.md)):
+  o LdoD rende só 1.165 linhas (8,5 % das detectadas; rascunhos com riscados e palavras partidas; 35 páginas
+  datilografadas tiradas pelo CER e 20 a olho, porque o CER não separa sozinho). **O LdoD não entra na receita.**
+  L1 (BFL 4.836 + LdoD 1.164 + GNHK 2 mil) passa na regra pela média de duas sementes (BRESSAY 26,1 %, GNHK
+  15,2 %), mas fica 2,8 pontos atrás do G1; L2 (só `APPROVED`: LdoD + GNHK) dá BRESSAY 33,7 %, pior que sem
+  treino. H1, H2 e H3 refutadas (6 % de rótulos com problema). Ruído entre sementes de 2,0 pontos. Receita segue
+  G1, `EXPERIMENT_ONLY`; a decisão de dados volta ao usuário (CLUL/FLY, autores da BFL e do BRESSAY, coleta).
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

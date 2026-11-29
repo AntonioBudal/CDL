@@ -16,6 +16,8 @@
 > inglês em foto (GNHK 15,0 %); autor 58,1 % ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md)).
 > **EXP-046 (2026-11-28):** nenhuma fonte aberta substitui a BFL; FLY depende de pergunta de licença ao CLUL e
 > LdoD é uma pessoa só ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md)).
+> **EXP-047 (2026-11-29):** o LdoD (uma mão, `APPROVED`) não ajuda: BFL + LdoD 26,1 %, LdoD + GNHK 33,7 % no
+> BRESSAY; a receita segue G1 e a decisão de dados volta ao usuário ([report](../../experiments/EXP-047-ldod-na-receita/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
