@@ -200,6 +200,11 @@ uv run python -m leitorum_di
   15,2 %), mas fica 2,8 pontos atrás do G1; L2 (só `APPROVED`: LdoD + GNHK) dá BRESSAY 33,7 %, pior que sem
   treino. H1, H2 e H3 refutadas (6 % de rótulos com problema). Ruído entre sementes de 2,0 pontos. Receita segue
   G1, `EXPERIMENT_ONLY`; a decisão de dados volta ao usuário (CLUL/FLY, autores da BFL e do BRESSAY, coleta).
+- **EXP-048 concluído em 2026-11-29** (E3.1c; [report](./experiments/EXP-048-g1-taxa-menor/report.md)):
+  a lista do G1 com taxa 2,5e-5 (R1), média de duas sementes, é melhor em tudo: BRESSAY 23,2 % (G1: 24,2 %),
+  acentos 32,6 % (37,3 %), GNHK 14,5 % (15,2 %), autor 57,9 % (58,4 %). H1, H2 e H4 confirmadas, H3 refutada (o
+  autor não volta). R1 também é mais estável entre sementes (0,04 contra 1,8 ponto no BRESSAY). **Receita do
+  leitor geral: lista G1, taxa 2,5e-5**, ainda `EXPERIMENT_ONLY` por causa da BFL.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

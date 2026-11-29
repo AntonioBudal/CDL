@@ -1,0 +1,221 @@
+{
+ "experimento": "EXP-048",
+ "nota": "só medidas; sem texto. autor = 62 linhas, imagens de 512 px. Medidas iguais às do EXP-031P ao EXP-047. G1 semente 1234 copiado do EXP-045.",
+ "medida": {
+  "bressay": "2000 linhas sorteadas do teste (semente exp-031p-bressay)",
+  "gnhk": "teste completo (1918 linhas)",
+  "autor": "p10,p11,p14,p15 (512 px)"
+ },
+ "regra": {
+  "bressay_max": 0.269,
+  "gnhk_max": 0.171,
+  "h2_ganho_acentos": 0.03,
+  "h3_ganho_autor": 0.02,
+  "h4_custo_bressay": 0.01
+ },
+ "referencias": {
+  "C0": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2991,
+    "wer": 0.7309,
+    "accent_error": 0.76,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1513,
+    "wer": 0.5266,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.6582,
+    "wer": 0.958,
+    "accent_error": 1.0,
+    "accented_chars": 80
+   }
+  }
+ },
+ "lista": {
+  "origem": "run-0011-20261125",
+  "partes": {
+   "ufpr-bfl": 6000,
+   "gnhk": 2000
+  }
+ },
+ "ciclos": {
+  "G1": "run-0011-20261125",
+  "G1-s4321": "run-0017-20261129",
+  "R1": "run-0018-20261129",
+  "R1-s4321": "run-0019-20261129"
+ },
+ "execucoes": {
+  "G1": {
+   "taxa": "5e-5",
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2329,
+     "wer": 0.6285,
+     "accent_error": 0.3664,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1503,
+     "wer": 0.5022,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5813,
+     "wer": 0.9342,
+     "accent_error": 0.9,
+     "accented_chars": 80
+    }
+   }
+  },
+  "G1-s4321": {
+   "taxa": "5e-5",
+   "semente": 4321,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2507,
+     "wer": 0.6555,
+     "accent_error": 0.3793,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1535,
+     "wer": 0.5075,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5875,
+     "wer": 0.9415,
+     "accent_error": 0.875,
+     "accented_chars": 80
+    }
+   }
+  },
+  "R1": {
+   "taxa": "2.5e-5",
+   "semente": 1234,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2315,
+     "wer": 0.6323,
+     "accent_error": 0.3099,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1459,
+     "wer": 0.4887,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5775,
+     "wer": 0.9378,
+     "accent_error": 0.7875,
+     "accented_chars": 80
+    }
+   }
+  },
+  "R1-s4321": {
+   "taxa": "2.5e-5",
+   "semente": 4321,
+   "medidas": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2319,
+     "wer": 0.6258,
+     "accent_error": 0.343,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1433,
+     "wer": 0.4864,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5803,
+     "wer": 0.9177,
+     "accent_error": 0.7875,
+     "accented_chars": 80
+    }
+   }
+  }
+ },
+ "condicoes": {
+  "G1": {
+   "media": {
+    "bressay": {
+     "cer": 0.2418,
+     "wer": 0.642,
+     "accent_error": 0.3729
+    },
+    "gnhk": {
+     "cer": 0.1519,
+     "wer": 0.5049,
+     "accent_error": null
+    },
+    "autor": {
+     "cer": 0.5844,
+     "wer": 0.9379,
+     "accent_error": 0.8875
+    }
+   },
+   "diferenca_entre_sementes": {
+    "bressay": 0.0178,
+    "gnhk": 0.0032,
+    "autor": 0.0062
+   }
+  },
+  "R1": {
+   "media": {
+    "bressay": {
+     "cer": 0.2317,
+     "wer": 0.629,
+     "accent_error": 0.3265
+    },
+    "gnhk": {
+     "cer": 0.1446,
+     "wer": 0.4876,
+     "accent_error": null
+    },
+    "autor": {
+     "cer": 0.5789,
+     "wer": 0.9277,
+     "accent_error": 0.7875
+    }
+   },
+   "diferenca_entre_sementes": {
+    "bressay": 0.0004,
+    "gnhk": 0.0026,
+    "autor": 0.0028
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "decisao": "adotar 2,5e-5"
+ }
+}
