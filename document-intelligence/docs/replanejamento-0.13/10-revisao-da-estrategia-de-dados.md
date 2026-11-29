@@ -17,6 +17,11 @@
 > CLUL fica com o usuário. LdoD (Pessoa, CC BY-NC → `APPROVED`) rende ~3.200 linhas, mas é uma pessoa só.
 > PorTEXTO entra como régua nova. O manuscrito moderno está em corpora de linguística, não em conjuntos de HTR
 > ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md)).
+>
+> **EXP-047 (2026-11-29):** o LdoD não entra na receita. Rende só 1.165 linhas; trocar parte da BFL por ele custa
+> 2,8 pontos no BRESSAY (L1 26,1 %, média de duas sementes) e a receita só `APPROVED` (LdoD + GNHK) piora o leitor
+> (33,7 %, contra 29,9 % sem treino). Uma mão só não substitui muitas; a decisão de dados volta ao usuário
+> ([report](../../experiments/EXP-047-ldod-na-receita/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -95,6 +100,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.1** ✅ | **EXP-044 — português perto do domínio**, mesma régua e mesmo orçamento do EXP-031P (§4.1) ([report](../../experiments/EXP-044-portugues-perto-do-dominio/report.md): a BFL leva o BRESSAY de 29,9 % a 23,0 %, mas piora o GNHK em 5,4; TraPrInq e treino longo não ajudam) | relatório; decisão de escala | TraPrInq `APPROVED`; BFL `EXPERIMENT_ONLY` |
 | **E3.1b** ✅ | **EXP-045 — BFL sem perder o inglês** ([report](../../experiments/EXP-045-bfl-sem-perder-o-ingles/report.md): BFL 75 % + GNHK treino 25 % dá BRESSAY 23,3 % e GNHK 15,0 %; passa na regra) | receita de dados do leitor geral | BFL `EXPERIMENT_ONLY`; GNHK `APPROVED` |
 | **E3.2b** ✅ | **EXP-046 — busca de manuscrito moderno** ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md): FLY `PENDING_REVIEW` por ND, LdoD `APPROVED` mas uma pessoa só; nenhuma substituta da BFL) | fontes no catálogo; pergunta ao CLUL | — |
+| **E3.2c** ✅ | **EXP-047 — LdoD na receita** ([report](../../experiments/EXP-047-ldod-na-receita/report.md): 1.165 linhas; BFL + LdoD 26,1 %, LdoD + GNHK 33,7 %; H1–H3 refutadas) | LdoD fora da receita; decisão de dados com o usuário | LdoD `APPROVED`, fora do treino |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
