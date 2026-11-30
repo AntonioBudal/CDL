@@ -20,6 +20,8 @@
 > BRESSAY; a receita segue G1 e a decisão de dados volta ao usuário ([report](../../experiments/EXP-047-ldod-na-receita/report.md)).
 > **EXP-048 (2026-11-29):** a receita G1 passa a usar a taxa 2,5e-5: BRESSAY 23,2 %, acentos 32,6 %, GNHK 14,5 %
 > (média de duas sementes); autor 57,9 % ([report](../../experiments/EXP-048-g1-taxa-menor/report.md)).
+> **EXP-049 (2026-11-30):** treino 2–4× mais longo não melhora o português (BRESSAY 23,3–24,2 % contra 23,2 %)
+> nem o autor; a receita fica com 392 passos ([report](../../experiments/EXP-049-treino-longo-taxa-nova/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
