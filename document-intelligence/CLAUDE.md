@@ -205,6 +205,12 @@ uv run python -m leitorum_di
   acentos 32,6 % (37,3 %), GNHK 14,5 % (15,2 %), autor 57,9 % (58,4 %). H1, H2 e H4 confirmadas, H3 refutada (o
   autor não volta). R1 também é mais estável entre sementes (0,04 contra 1,8 ponto no BRESSAY). **Receita do
   leitor geral: lista G1, taxa 2,5e-5**, ainda `EXPERIMENT_ONLY` por causa da BFL.
+- **EXP-049 concluído em 2026-11-30** (E3.1d; [report](./experiments/EXP-049-treino-longo-taxa-nova/report.md)):
+  um treino de 1.568 passos por semente com a receita, com cópias a cada 392 (a do passo 392 repete o R1
+  exatamente). **Treinar mais não ajuda:** BRESSAY 23,2 % (392) → 23,3 % (784), 24,2 % (1.176), 23,9 % (1.568),
+  média de duas sementes; acentos 32,6 % → 38,4 % no pior caso; GNHK 14,5 % → 14,1 % (H2 confirmada); autor
+  parado em ~58 %. H1 e H3 refutadas. A perda de treino cai enquanto a medida piora. **Receita mantida: lista
+  G1, taxa 2,5e-5, 392 passos.** O gargalo é a lista; a decisão de dados segue com o usuário.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
