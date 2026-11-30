@@ -26,6 +26,10 @@
 > **EXP-048 (2026-11-29):** a lista do G1 com metade da taxa (2,5e-5) melhora tudo na média de duas sementes:
 > BRESSAY 24,2 → 23,2 %, acentos 37,3 → 32,6 %, GNHK 15,2 → 14,5 %; o autor quase não muda. A receita do leitor
 > geral passa a usar a taxa 2,5e-5 ([report](../../experiments/EXP-048-g1-taxa-menor/report.md)).
+>
+> **EXP-049 (2026-11-30):** treinar 2, 3 ou 4 vezes mais com a receita não ajuda: BRESSAY 23,2 % (392 passos)
+> → 23,3 / 24,2 / 23,9 %, acentos pioram depois de 784 passos; GNHK se mantém (14,1 %). A receita fica com 392
+> passos; o gargalo é a lista, não o treino ([report](../../experiments/EXP-049-treino-longo-taxa-nova/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -106,6 +110,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.2b** ✅ | **EXP-046 — busca de manuscrito moderno** ([report](../../experiments/EXP-046-busca-portugues-moderno/report.md): FLY `PENDING_REVIEW` por ND, LdoD `APPROVED` mas uma pessoa só; nenhuma substituta da BFL) | fontes no catálogo; pergunta ao CLUL | — |
 | **E3.2c** ✅ | **EXP-047 — LdoD na receita** ([report](../../experiments/EXP-047-ldod-na-receita/report.md): 1.165 linhas; BFL + LdoD 26,1 %, LdoD + GNHK 33,7 %; H1–H3 refutadas) | LdoD fora da receita; decisão de dados com o usuário | LdoD `APPROVED`, fora do treino |
 | **E3.1c** ✅ | **EXP-048 — G1 com taxa menor** ([report](../../experiments/EXP-048-g1-taxa-menor/report.md): taxa 2,5e-5 dá BRESSAY 23,2 %, acentos 32,6 %, GNHK 14,5 %, média de duas sementes) | receita: lista G1, taxa 2,5e-5 | BFL `EXPERIMENT_ONLY`; GNHK `APPROVED` |
+| **E3.1d** ✅ | **EXP-049 — treino mais longo com a taxa nova** ([report](../../experiments/EXP-049-treino-longo-taxa-nova/report.md): 784, 1.176 e 1.568 passos dão BRESSAY 23,3 / 24,2 / 23,9 % contra 23,2 %; GNHK 14,1 %; H1 e H3 refutadas) | receita mantida com 392 passos | BFL `EXPERIMENT_ONLY`; GNHK `APPROVED` |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
