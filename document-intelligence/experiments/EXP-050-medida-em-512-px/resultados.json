@@ -1,0 +1,253 @@
+{
+ "experimento": "EXP-050",
+ "nota": "só medidas; sem texto. Linhas reduzidas pelo fator da página (Lanczos, sem ampliar). Originais: C0 do EXP-031P, R1 (semente 1234) do EXP-048.",
+ "regra": {
+  "h1_h3_piora": 0.05,
+  "h2_piora": 0.17
+ },
+ "preparo": {
+  "alvos": [
+   512,
+   384
+  ],
+  "niveis": {
+   "512": {
+    "bressay": {
+     "linhas": 2000,
+     "fracao_reduzida": 0.891,
+     "altura_mediana": 18.0
+    },
+    "gnhk": {
+     "linhas": 1918,
+     "fracao_reduzida": 1.0,
+     "altura_mediana": 23.0
+    },
+    "autor": {
+     "linhas": 62,
+     "fracao_reduzida": 0.0,
+     "altura_mediana": 33.0
+    }
+   },
+   "384": {
+    "bressay": {
+     "linhas": 2000,
+     "fracao_reduzida": 1.0,
+     "altura_mediana": 14.0
+    },
+    "gnhk": {
+     "linhas": 1918,
+     "fracao_reduzida": 1.0,
+     "altura_mediana": 17.0
+    },
+    "autor": {
+     "linhas": 62,
+     "fracao_reduzida": 1.0,
+     "altura_mediana": 25.0
+    }
+   }
+  },
+  "original": {
+   "bressay": {
+    "linhas": 2000,
+    "paginas": 185,
+    "lado_maior_mediano": 628,
+    "altura_mediana": 24.0
+   },
+   "gnhk": {
+    "linhas": 1918,
+    "paginas": 171,
+    "lado_maior_mediano": 2048,
+    "altura_mediana": 85.0
+   },
+   "autor": {
+    "linhas": 62,
+    "paginas": 4,
+    "lado_maior_mediano": 512.0,
+    "altura_mediana": 33.0
+   }
+  }
+ },
+ "original": {
+  "C0": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2991,
+    "wer": 0.7309,
+    "accent_error": 0.76,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1513,
+    "wer": 0.5266,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.6582,
+    "wer": 0.958,
+    "accent_error": 1.0,
+    "accented_chars": 80
+   }
+  },
+  "R1": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2315,
+    "wer": 0.6323,
+    "accent_error": 0.3099,
+    "accented_chars": 5753
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1459,
+    "wer": 0.4887,
+    "accent_error": null,
+    "accented_chars": 0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5775,
+    "wer": 0.9378,
+    "accent_error": 0.7875,
+    "accented_chars": 80
+   }
+  }
+ },
+ "niveis": {
+  "512": {
+   "C0": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.3482,
+     "wer": 0.7882,
+     "accent_error": 0.7916,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1765,
+     "wer": 0.5697,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.6582,
+     "wer": 0.958,
+     "accent_error": 1.0,
+     "accented_chars": 80
+    }
+   },
+   "R1": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.2752,
+     "wer": 0.7016,
+     "accent_error": 0.3612,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.1657,
+     "wer": 0.5222,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.5775,
+     "wer": 0.9378,
+     "accent_error": 0.7875,
+     "accented_chars": 80
+    }
+   }
+  },
+  "384": {
+   "C0": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.4725,
+     "wer": 0.8799,
+     "accent_error": 0.858,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.2316,
+     "wer": 0.6352,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.7193,
+     "wer": 0.9726,
+     "accent_error": 1.0,
+     "accented_chars": 80
+    }
+   },
+   "R1": {
+    "bressay": {
+     "lines": 2000,
+     "cer": 0.3726,
+     "wer": 0.8041,
+     "accent_error": 0.4676,
+     "accented_chars": 5753
+    },
+    "gnhk": {
+     "lines": 1918,
+     "cer": 0.2115,
+     "wer": 0.5903,
+     "accent_error": null,
+     "accented_chars": 0
+    },
+    "autor": {
+     "lines": 62,
+     "cer": 0.62,
+     "wer": 0.9653,
+     "accent_error": 0.8625,
+     "accented_chars": 80
+    }
+   }
+  }
+ },
+ "piora": {
+  "512": {
+   "C0": {
+    "bressay": 0.0491,
+    "gnhk": 0.0252,
+    "autor": 0.0
+   },
+   "R1": {
+    "bressay": 0.0437,
+    "gnhk": 0.0198,
+    "autor": 0.0
+   }
+  },
+  "384": {
+   "C0": {
+    "bressay": 0.1734,
+    "gnhk": 0.0803,
+    "autor": 0.0611
+   },
+   "R1": {
+    "bressay": 0.1411,
+    "gnhk": 0.0656,
+    "autor": 0.0425
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": false,
+  "H2": false,
+  "H3": false,
+  "piora_512": {
+   "bressay": 0.0437,
+   "gnhk": 0.0198,
+   "autor": 0.0
+  },
+  "decisao": "o tamanho não explica o autor"
+ }
+}

@@ -211,6 +211,11 @@ uv run python -m leitorum_di
   média de duas sementes; acentos 32,6 % → 38,4 % no pior caso; GNHK 14,5 % → 14,1 % (H2 confirmada); autor
   parado em ~58 %. H1 e H3 refutadas. A perda de treino cai enquanto a medida piora. **Receita mantida: lista
   G1, taxa 2,5e-5, 392 passos.** O gargalo é a lista; a decisão de dados segue com o usuário.
+- **EXP-050 concluído em 2026-12-02** ([report](./experiments/EXP-050-medida-em-512-px/report.md)): sem treino,
+  C0 e R1 com as linhas do BRESSAY e do GNHK reduzidas pelo fator que leva a página a 512 e 384 px. **O tamanho
+  não explica o autor:** a 512 px o R1 piora 4,4 pontos no BRESSAY (23,2 → 27,5 %; linhas de 18 px) e 2,0 no GNHK
+  (linhas de 23 px), contra 34,6 pontos de distância do autor (linhas de 33 px); o autor reduzido a 384 px perde
+  4,3. H1–H3 refutadas. A medida do autor segue como medida da letra, com a marca "512 px".
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
