@@ -216,6 +216,13 @@ uv run python -m leitorum_di
   não explica o autor:** a 512 px o R1 piora 4,4 pontos no BRESSAY (23,2 → 27,5 %; linhas de 18 px) e 2,0 no GNHK
   (linhas de 23 px), contra 34,6 pontos de distância do autor (linhas de 33 px); o autor reduzido a 384 px perde
   4,3. H1–H3 refutadas. A medida do autor segue como medida da letra, com a marca "512 px".
+- **EXP-051 concluído em 2026-12-02** ([report](./experiments/EXP-051-erro-por-tipo-de-palavra/report.md)): sem
+  treino, o erro do R1 repartido por classe de palavra da referência. **Nenhum tipo de palavra explica o autor:**
+  acertar todas as de 1–2 letras tiraria 4,1 pontos, números e símbolos 2,1 (as 4 páginas não têm fórmulas), e a
+  mistura do BRESSAY 0,1. Na palavra comum o leitor erra 62,0 % no autor e 26,3 % no BRESSAY (H4 confirmada,
+  H1–H3 refutadas). 56 % do erro do autor é omissão (24 % no BRESSAY). Fora das hipóteses: as 20 linhas mais
+  densas (p11 e p14, caixas mais altas) têm 60 % do erro; sem elas o autor fica em 44,7 %. Conferir essas caixas
+  é um passo possível.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
