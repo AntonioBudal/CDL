@@ -24,6 +24,8 @@
 > nem o autor; a receita fica com 392 passos ([report](../../experiments/EXP-049-treino-longo-taxa-nova/report.md)).
 > **EXP-050 (2026-12-02):** o tamanho de 512 px não explica o erro do autor (BRESSAY +4,4 e GNHK +2,0 pontos
 > quando reduzidos a 512 px); a distância vem da letra e do conteúdo ([report](../../experiments/EXP-050-medida-em-512-px/report.md)).
+> **EXP-051 (2026-12-02):** nem palavras curtas nem números e símbolos explicam o autor; o erro está na palavra
+> comum e é sobretudo texto omitido em 20 linhas densas ([report](../../experiments/EXP-051-erro-por-tipo-de-palavra/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.

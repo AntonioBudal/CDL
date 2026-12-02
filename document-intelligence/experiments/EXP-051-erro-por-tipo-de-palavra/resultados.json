@@ -1,0 +1,897 @@
+{
+ "experimento": "EXP-051",
+ "nota": "só contagens e taxas; sem texto. Leitor R1 (EXP-048, semente 1234). Classes pela referência: simbolo (algarismo ou símbolo matemático), curta (1-2 letras), comum, espaco.",
+ "regra": {
+  "h1_h3": 0.087,
+  "h2": 0.05,
+  "h4": 0.25
+ },
+ "conjuntos": {
+  "autor": {
+   "lines": 62,
+   "chars": 3224,
+   "errors": 1862,
+   "cer": 0.5775,
+   "classes": {
+    "simbolo": {
+     "chars": 97,
+     "errors": 69,
+     "cer": 0.7113,
+     "parte_do_erro": 0.0371,
+     "ganho_se_perfeita": 0.0214,
+     "mix": 0.0301
+    },
+    "curta": {
+     "chars": 215,
+     "errors": 132,
+     "cer": 0.614,
+     "parte_do_erro": 0.0709,
+     "ganho_se_perfeita": 0.0409,
+     "mix": 0.0667
+    },
+    "comum": {
+     "chars": 2427,
+     "errors": 1504,
+     "cer": 0.6197,
+     "parte_do_erro": 0.8077,
+     "ganho_se_perfeita": 0.4665,
+     "mix": 0.7528
+    },
+    "espaco": {
+     "chars": 485,
+     "errors": 157,
+     "cer": 0.3237,
+     "parte_do_erro": 0.0843,
+     "ganho_se_perfeita": 0.0487,
+     "mix": 0.1504
+    }
+   },
+   "operacoes": {
+    "sub": 0.3582,
+    "del": 0.5612,
+    "ins": 0.0806
+   },
+   "razao_tamanho": {
+    "q1": 0.715,
+    "mediana": 0.891,
+    "q3": 1.026,
+    "abaixo_de_0_7": 13
+   }
+  },
+  "bressay": {
+   "lines": 2000,
+   "chars": 177588,
+   "errors": 41112,
+   "cer": 0.2315,
+   "classes": {
+    "simbolo": {
+     "chars": 275,
+     "errors": 89,
+     "cer": 0.3236,
+     "parte_do_erro": 0.0022,
+     "ganho_se_perfeita": 0.0005,
+     "mix": 0.0015
+    },
+    "curta": {
+     "chars": 12621,
+     "errors": 3157,
+     "cer": 0.2501,
+     "parte_do_erro": 0.0768,
+     "ganho_se_perfeita": 0.0178,
+     "mix": 0.0711
+    },
+    "comum": {
+     "chars": 138971,
+     "errors": 36536,
+     "cer": 0.2629,
+     "parte_do_erro": 0.8887,
+     "ganho_se_perfeita": 0.2057,
+     "mix": 0.7825
+    },
+    "espaco": {
+     "chars": 25721,
+     "errors": 1330,
+     "cer": 0.0517,
+     "parte_do_erro": 0.0324,
+     "ganho_se_perfeita": 0.0075,
+     "mix": 0.1448
+    }
+   },
+   "operacoes": {
+    "sub": 0.6958,
+    "del": 0.2437,
+    "ins": 0.0605
+   },
+   "razao_tamanho": {
+    "q1": 0.945,
+    "mediana": 0.979,
+    "q3": 1.0,
+    "abaixo_de_0_7": 17
+   }
+  }
+ },
+ "mistura_trocada": {
+  "cer_autor": 0.5775,
+  "cer_autor_com_mistura_do_bressay": 0.5765,
+  "queda": 0.001
+ },
+ "linhas_autor": [
+  {
+   "id": "p14:L020",
+   "chars": 102,
+   "erros": {
+    "simbolo": 28,
+    "curta": 2,
+    "comum": 55,
+    "espaco": 16
+   },
+   "razao_tamanho": 0.01
+  },
+  {
+   "id": "p11:L019",
+   "chars": 201,
+   "erros": {
+    "simbolo": 0,
+    "curta": 12,
+    "comum": 155,
+    "espaco": 31
+   },
+   "razao_tamanho": 0.03
+  },
+  {
+   "id": "p11:L010",
+   "chars": 199,
+   "erros": {
+    "simbolo": 3,
+    "curta": 20,
+    "comum": 139,
+    "espaco": 37
+   },
+   "razao_tamanho": 0.01
+  },
+  {
+   "id": "p10:L007",
+   "chars": 12,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 1,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.083
+  },
+  {
+   "id": "p11:L020",
+   "chars": 15,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 8,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.8
+  },
+  {
+   "id": "p10:L001",
+   "chars": 13,
+   "erros": {
+    "simbolo": 0,
+    "curta": 6,
+    "comum": 0,
+    "espaco": 3
+   },
+   "razao_tamanho": 0.538
+  },
+  {
+   "id": "p11:L018",
+   "chars": 79,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 57,
+    "espaco": 5
+   },
+   "razao_tamanho": 0.241
+  },
+  {
+   "id": "p11:L009",
+   "chars": 58,
+   "erros": {
+    "simbolo": 0,
+    "curta": 3,
+    "comum": 40,
+    "espaco": 4
+   },
+   "razao_tamanho": 0.328
+  },
+  {
+   "id": "p11:L017",
+   "chars": 49,
+   "erros": {
+    "simbolo": 0,
+    "curta": 3,
+    "comum": 26,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.633
+  },
+  {
+   "id": "p14:L015",
+   "chars": 24,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 3,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.958
+  },
+  {
+   "id": "p14:L016",
+   "chars": 15,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 7,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.067
+  },
+  {
+   "id": "p11:L016",
+   "chars": 57,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 39,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.421
+  },
+  {
+   "id": "p11:L015",
+   "chars": 57,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 37,
+    "espaco": 3
+   },
+   "razao_tamanho": 0.579
+  },
+  {
+   "id": "p14:L017",
+   "chars": 18,
+   "erros": {
+    "simbolo": 1,
+    "curta": 0,
+    "comum": 6,
+    "espaco": 0
+   },
+   "razao_tamanho": 0.944
+  },
+  {
+   "id": "p15:L005",
+   "chars": 27,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 5,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.926
+  },
+  {
+   "id": "p11:L014",
+   "chars": 53,
+   "erros": {
+    "simbolo": 0,
+    "curta": 6,
+    "comum": 24,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.679
+  },
+  {
+   "id": "p11:L012",
+   "chars": 40,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 23,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.75
+  },
+  {
+   "id": "p11:L013",
+   "chars": 47,
+   "erros": {
+    "simbolo": 0,
+    "curta": 3,
+    "comum": 19,
+    "espaco": 3
+   },
+   "razao_tamanho": 0.702
+  },
+  {
+   "id": "p10:L006",
+   "chars": 28,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 6,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.0
+  },
+  {
+   "id": "p14:L001",
+   "chars": 58,
+   "erros": {
+    "simbolo": 0,
+    "curta": 3,
+    "comum": 26,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.759
+  },
+  {
+   "id": "p11:L008",
+   "chars": 50,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 22,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.76
+  },
+  {
+   "id": "p11:L011",
+   "chars": 53,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 12,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.925
+  },
+  {
+   "id": "p11:L007",
+   "chars": 46,
+   "erros": {
+    "simbolo": 0,
+    "curta": 5,
+    "comum": 18,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.717
+  },
+  {
+   "id": "p14:L007",
+   "chars": 63,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 31,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.841
+  },
+  {
+   "id": "p15:L011",
+   "chars": 65,
+   "erros": {
+    "simbolo": 2,
+    "curta": 1,
+    "comum": 36,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.677
+  },
+  {
+   "id": "p14:L004",
+   "chars": 24,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 14,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.667
+  },
+  {
+   "id": "p14:L008",
+   "chars": 15,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 20,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.733
+  },
+  {
+   "id": "p14:L018",
+   "chars": 38,
+   "erros": {
+    "simbolo": 4,
+    "curta": 0,
+    "comum": 12,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.0
+  },
+  {
+   "id": "p14:L014",
+   "chars": 5,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 24,
+    "espaco": 0
+   },
+   "razao_tamanho": 5.4
+  },
+  {
+   "id": "p11:L006",
+   "chars": 50,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 24,
+    "espaco": 3
+   },
+   "razao_tamanho": 0.82
+  },
+  {
+   "id": "p15:L010",
+   "chars": 32,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 14,
+    "espaco": 0
+   },
+   "razao_tamanho": 0.781
+  },
+  {
+   "id": "p14:L006",
+   "chars": 48,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 23,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.708
+  },
+  {
+   "id": "p14:L002",
+   "chars": 63,
+   "erros": {
+    "simbolo": 0,
+    "curta": 3,
+    "comum": 28,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.73
+  },
+  {
+   "id": "p14:L005",
+   "chars": 54,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 17,
+    "espaco": 0
+   },
+   "razao_tamanho": 0.815
+  },
+  {
+   "id": "p10:L008",
+   "chars": 62,
+   "erros": {
+    "simbolo": 20,
+    "curta": 2,
+    "comum": 10,
+    "espaco": 2
+   },
+   "razao_tamanho": 0.758
+  },
+  {
+   "id": "p14:L003",
+   "chars": 60,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 23,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.833
+  },
+  {
+   "id": "p14:L010",
+   "chars": 45,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 25,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.822
+  },
+  {
+   "id": "p14:L012",
+   "chars": 54,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 14,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.963
+  },
+  {
+   "id": "p14:L011",
+   "chars": 46,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 20,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.957
+  },
+  {
+   "id": "p11:L005",
+   "chars": 51,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 16,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.098
+  },
+  {
+   "id": "p10:L010",
+   "chars": 38,
+   "erros": {
+    "simbolo": 3,
+    "curta": 0,
+    "comum": 9,
+    "espaco": 1
+   },
+   "razao_tamanho": 1.105
+  },
+  {
+   "id": "p14:L009",
+   "chars": 20,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 12,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.3
+  },
+  {
+   "id": "p11:L004",
+   "chars": 32,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 37,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.625
+  },
+  {
+   "id": "p14:L019",
+   "chars": 8,
+   "erros": {
+    "simbolo": 4,
+    "curta": 0,
+    "comum": 11,
+    "espaco": 0
+   },
+   "razao_tamanho": 2.375
+  },
+  {
+   "id": "p10:L009",
+   "chars": 48,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 11,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.062
+  },
+  {
+   "id": "p15:L015",
+   "chars": 57,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 26,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.018
+  },
+  {
+   "id": "p10:L002",
+   "chars": 46,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 18,
+    "espaco": 1
+   },
+   "razao_tamanho": 1.13
+  },
+  {
+   "id": "p11:L001",
+   "chars": 47,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 5,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.085
+  },
+  {
+   "id": "p14:L013",
+   "chars": 45,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 15,
+    "espaco": 0
+   },
+   "razao_tamanho": 0.956
+  },
+  {
+   "id": "p10:L005",
+   "chars": 39,
+   "erros": {
+    "simbolo": 0,
+    "curta": 1,
+    "comum": 11,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.051
+  },
+  {
+   "id": "p10:L004",
+   "chars": 50,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 12,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.04
+  },
+  {
+   "id": "p11:L003",
+   "chars": 105,
+   "erros": {
+    "simbolo": 0,
+    "curta": 5,
+    "comum": 49,
+    "espaco": 13
+   },
+   "razao_tamanho": 0.495
+  },
+  {
+   "id": "p10:L003",
+   "chars": 47,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 11,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.021
+  },
+  {
+   "id": "p15:L007",
+   "chars": 43,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 15,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.047
+  },
+  {
+   "id": "p11:L002",
+   "chars": 56,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 16,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.0
+  },
+  {
+   "id": "p15:L014",
+   "chars": 74,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 30,
+    "espaco": 3
+   },
+   "razao_tamanho": 0.865
+  },
+  {
+   "id": "p15:L006",
+   "chars": 63,
+   "erros": {
+    "simbolo": 1,
+    "curta": 0,
+    "comum": 17,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.0
+  },
+  {
+   "id": "p15:L008",
+   "chars": 58,
+   "erros": {
+    "simbolo": 1,
+    "curta": 1,
+    "comum": 16,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.983
+  },
+  {
+   "id": "p15:L009",
+   "chars": 70,
+   "erros": {
+    "simbolo": 0,
+    "curta": 2,
+    "comum": 29,
+    "espaco": 0
+   },
+   "razao_tamanho": 0.814
+  },
+  {
+   "id": "p15:L012",
+   "chars": 73,
+   "erros": {
+    "simbolo": 2,
+    "curta": 4,
+    "comum": 24,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.918
+  },
+  {
+   "id": "p15:L003",
+   "chars": 66,
+   "erros": {
+    "simbolo": 0,
+    "curta": 4,
+    "comum": 23,
+    "espaco": 1
+   },
+   "razao_tamanho": 0.758
+  },
+  {
+   "id": "p15:L004",
+   "chars": 63,
+   "erros": {
+    "simbolo": 0,
+    "curta": 0,
+    "comum": 28,
+    "espaco": 0
+   },
+   "razao_tamanho": 1.016
+  }
+ ],
+ "hipoteses": {
+  "H1": false,
+  "H2": false,
+  "H3": false,
+  "H4": true,
+  "decisao": "o erro está espalhado pela letra comum"
+ },
+ "observacao_densidade": {
+  "autor": [
+   {
+    "linhas": 20,
+    "px_por_caractere": 8.1,
+    "cer": 0.7212,
+    "razao_tamanho": 0.678,
+    "parte_do_erro": 0.5945,
+    "omissoes_no_erro": 0.7886,
+    "altura_caixa_mediana": 40.5,
+    "caracteres_medianos": 59.0,
+    "ids": [
+     "p10:L008",
+     "p11:L003",
+     "p11:L008",
+     "p11:L009",
+     "p11:L010",
+     "p11:L011",
+     "p11:L013",
+     "p11:L014",
+     "p11:L015",
+     "p11:L016",
+     "p11:L017",
+     "p11:L018",
+     "p11:L019",
+     "p14:L001",
+     "p14:L002",
+     "p14:L003",
+     "p14:L005",
+     "p14:L007",
+     "p14:L020",
+     "p15:L011"
+    ]
+   },
+   {
+    "linhas": 20,
+    "px_por_caractere": 12.9,
+    "cer": 0.4136,
+    "razao_tamanho": 0.96,
+    "parte_do_erro": 0.2325,
+    "omissoes_no_erro": 0.2633,
+    "altura_caixa_mediana": 29.5,
+    "caracteres_medianos": 49.0
+   },
+   {
+    "linhas": 22,
+    "px_por_caractere": 17.6,
+    "cer": 0.5016,
+    "razao_tamanho": 1.019,
+    "parte_do_erro": 0.1729,
+    "omissoes_no_erro": 0.1801,
+    "altura_caixa_mediana": 26.5,
+    "caracteres_medianos": 25.5
+   }
+  ],
+  "bressay": [
+   {
+    "linhas": 666,
+    "px_por_caractere": 10.7,
+    "cer": 0.2552,
+    "razao_tamanho": 0.952,
+    "parte_do_erro": 0.4256,
+    "omissoes_no_erro": 0.3583,
+    "altura_caixa_mediana": 25.0,
+    "caracteres_medianos": 102.0
+   },
+   {
+    "linhas": 666,
+    "px_por_caractere": 13.2,
+    "cer": 0.236,
+    "razao_tamanho": 0.984,
+    "parte_do_erro": 0.3436,
+    "omissoes_no_erro": 0.1664,
+    "altura_caixa_mediana": 22.0,
+    "caracteres_medianos": 90.0
+   },
+   {
+    "linhas": 668,
+    "px_por_caractere": 16.7,
+    "cer": 0.193,
+    "razao_tamanho": 0.988,
+    "parte_do_erro": 0.2308,
+    "omissoes_no_erro": 0.1476,
+    "altura_caixa_mediana": 27.0,
+    "caracteres_medianos": 77.0
+   }
+  ]
+ }
+}
