@@ -230,6 +230,12 @@ uv run python -m leitorum_di
   H1 e H2 confirmadas, H3 refutada (omissões ainda 51 % do erro). **A medida do autor passa a usar o A2**
   (`D:\Leitorum-DI\trabalho\exp-052\A2\autor.json`); os números anteriores valem como "A0". A distância ao
   BRESSAY cai de 34,6 para 28,1 pontos.
+- **EXP-053 concluído em 2026-12-05** ([report](./experiments/EXP-053-folga-no-poligono/report.md)): sem
+  treino, folga de 15, 30 e 50 % acima e abaixo do polígono antes de endireitar. **A folga não ajuda:** o melhor
+  caso (15 %) tira só 0,9 ponto do R1 (51,3 → 50,4 %) e as linhas densas pioram (61,1 → 62,3 %); com 30 e 50 %
+  a tinta das vizinhas volta (55,2 e 63,9 %). H1–H3 refutadas. **A medida do autor fica no A2 sem folga.** As
+  medições sem treino sobre o autor (tamanho, tipo de palavra, recorte, folga) estão fechadas; o que separa o
+  autor do BRESSAY é a letra, e a alavanca é a decisão de dados, com o usuário.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
