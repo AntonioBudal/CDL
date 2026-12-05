@@ -1,0 +1,777 @@
+{
+ "experimento": "EXP-052",
+ "nota": "só números; sem texto nem imagem. A0 retângulo reto (EXP-031P), A1 retângulo com fora do polígono pintado do fundo, A2 polígono endireitado. Densas: as 20 linhas do EXP-051.",
+ "regra": {
+  "h1_queda": 0.05,
+  "h2_queda_densas": 0.1,
+  "h3_omissoes_abaixo": 0.4
+ },
+ "preparo": {
+  "resumo": {
+   "linhas": 62,
+   "tinta_fora_mediana": 0.2841,
+   "altura_mediana": {
+    "A0": 33.0,
+    "A1": 33.0,
+    "A2": 20.0
+   },
+   "inclinacao_mediana_abs": 1.745
+  },
+  "linhas": [
+   {
+    "id": "p10:L001",
+    "fracao_poligono": 0.9481,
+    "tinta_fora": 0.0,
+    "inclinacao_graus": 0.0,
+    "altura": {
+     "A0": 22,
+     "A1": 22,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p10:L002",
+    "fracao_poligono": 0.7137,
+    "tinta_fora": 0.0979,
+    "inclinacao_graus": -0.88,
+    "altura": {
+     "A0": 29,
+     "A1": 29,
+     "A2": 22
+    }
+   },
+   {
+    "id": "p10:L003",
+    "fracao_poligono": 0.6912,
+    "tinta_fora": 0.2416,
+    "inclinacao_graus": -1.04,
+    "altura": {
+     "A0": 27,
+     "A1": 27,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p10:L004",
+    "fracao_poligono": 0.6406,
+    "tinta_fora": 0.2971,
+    "inclinacao_graus": -0.92,
+    "altura": {
+     "A0": 29,
+     "A1": 29,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p10:L005",
+    "fracao_poligono": 0.6342,
+    "tinta_fora": 0.3863,
+    "inclinacao_graus": -1.44,
+    "altura": {
+     "A0": 30,
+     "A1": 30,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p10:L006",
+    "fracao_poligono": 0.8086,
+    "tinta_fora": 0.0909,
+    "inclinacao_graus": -0.87,
+    "altura": {
+     "A0": 28,
+     "A1": 28,
+     "A2": 23
+    }
+   },
+   {
+    "id": "p10:L007",
+    "fracao_poligono": 0.846,
+    "tinta_fora": 0.0037,
+    "inclinacao_graus": -2.08,
+    "altura": {
+     "A0": 34,
+     "A1": 34,
+     "A2": 28
+    }
+   },
+   {
+    "id": "p10:L008",
+    "fracao_poligono": 0.8364,
+    "tinta_fora": 0.0277,
+    "inclinacao_graus": -1.05,
+    "altura": {
+     "A0": 42,
+     "A1": 42,
+     "A2": 37
+    }
+   },
+   {
+    "id": "p10:L009",
+    "fracao_poligono": 0.7423,
+    "tinta_fora": 0.1049,
+    "inclinacao_graus": -1.01,
+    "altura": {
+     "A0": 35,
+     "A1": 35,
+     "A2": 26
+    }
+   },
+   {
+    "id": "p10:L010",
+    "fracao_poligono": 0.7021,
+    "tinta_fora": 0.2839,
+    "inclinacao_graus": -1.4,
+    "altura": {
+     "A0": 33,
+     "A1": 33,
+     "A2": 23
+    }
+   },
+   {
+    "id": "p11:L001",
+    "fracao_poligono": 0.9523,
+    "tinta_fora": 0.0168,
+    "inclinacao_graus": 0.0,
+    "altura": {
+     "A0": 24,
+     "A1": 24,
+     "A2": 23
+    }
+   },
+   {
+    "id": "p11:L002",
+    "fracao_poligono": 0.914,
+    "tinta_fora": 0.0347,
+    "inclinacao_graus": 0.17,
+    "altura": {
+     "A0": 19,
+     "A1": 19,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p11:L003",
+    "fracao_poligono": 0.6988,
+    "tinta_fora": 0.2292,
+    "inclinacao_graus": -0.7,
+    "altura": {
+     "A0": 21,
+     "A1": 21,
+     "A2": 16
+    }
+   },
+   {
+    "id": "p11:L004",
+    "fracao_poligono": 0.5595,
+    "tinta_fora": 0.4267,
+    "inclinacao_graus": -1.58,
+    "altura": {
+     "A0": 26,
+     "A1": 26,
+     "A2": 16
+    }
+   },
+   {
+    "id": "p11:L005",
+    "fracao_poligono": 0.5364,
+    "tinta_fora": 0.4358,
+    "inclinacao_graus": -2.39,
+    "altura": {
+     "A0": 28,
+     "A1": 28,
+     "A2": 17
+    }
+   },
+   {
+    "id": "p11:L006",
+    "fracao_poligono": 0.5688,
+    "tinta_fora": 0.356,
+    "inclinacao_graus": -1.85,
+    "altura": {
+     "A0": 30,
+     "A1": 30,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p11:L007",
+    "fracao_poligono": 0.5792,
+    "tinta_fora": 0.4053,
+    "inclinacao_graus": -2.36,
+    "altura": {
+     "A0": 32,
+     "A1": 32,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p11:L008",
+    "fracao_poligono": 0.575,
+    "tinta_fora": 0.3723,
+    "inclinacao_graus": -1.84,
+    "altura": {
+     "A0": 33,
+     "A1": 33,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p11:L009",
+    "fracao_poligono": 0.5095,
+    "tinta_fora": 0.532,
+    "inclinacao_graus": -2.8,
+    "altura": {
+     "A0": 53,
+     "A1": 53,
+     "A2": 35
+    }
+   },
+   {
+    "id": "p11:L010",
+    "fracao_poligono": 0.7839,
+    "tinta_fora": 0.1111,
+    "inclinacao_graus": -3.59,
+    "altura": {
+     "A0": 92,
+     "A1": 92,
+     "A2": 75
+    }
+   },
+   {
+    "id": "p11:L011",
+    "fracao_poligono": 0.4675,
+    "tinta_fora": 0.4622,
+    "inclinacao_graus": -2.81,
+    "altura": {
+     "A0": 33,
+     "A1": 33,
+     "A2": 15
+    }
+   },
+   {
+    "id": "p11:L012",
+    "fracao_poligono": 0.4985,
+    "tinta_fora": 0.5879,
+    "inclinacao_graus": -2.68,
+    "altura": {
+     "A0": 37,
+     "A1": 37,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p11:L013",
+    "fracao_poligono": 0.4556,
+    "tinta_fora": 0.5152,
+    "inclinacao_graus": -3.15,
+    "altura": {
+     "A0": 37,
+     "A1": 37,
+     "A2": 17
+    }
+   },
+   {
+    "id": "p11:L014",
+    "fracao_poligono": 0.4065,
+    "tinta_fora": 0.5665,
+    "inclinacao_graus": -3.18,
+    "altura": {
+     "A0": 38,
+     "A1": 38,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p11:L015",
+    "fracao_poligono": 0.4238,
+    "tinta_fora": 0.5768,
+    "inclinacao_graus": -4.22,
+    "altura": {
+     "A0": 40,
+     "A1": 40,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p11:L016",
+    "fracao_poligono": 0.4382,
+    "tinta_fora": 0.5517,
+    "inclinacao_graus": -3.34,
+    "altura": {
+     "A0": 41,
+     "A1": 41,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p11:L017",
+    "fracao_poligono": 0.3854,
+    "tinta_fora": 0.6251,
+    "inclinacao_graus": -4.31,
+    "altura": {
+     "A0": 45,
+     "A1": 45,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p11:L018",
+    "fracao_poligono": 0.4261,
+    "tinta_fora": 0.538,
+    "inclinacao_graus": -4.46,
+    "altura": {
+     "A0": 60,
+     "A1": 60,
+     "A2": 33
+    }
+   },
+   {
+    "id": "p11:L019",
+    "fracao_poligono": 0.7018,
+    "tinta_fora": 0.2843,
+    "inclinacao_graus": -6.47,
+    "altura": {
+     "A0": 103,
+     "A1": 103,
+     "A2": 81
+    }
+   },
+   {
+    "id": "p11:L020",
+    "fracao_poligono": 0.8163,
+    "tinta_fora": 0.2425,
+    "inclinacao_graus": -3.48,
+    "altura": {
+     "A0": 73,
+     "A1": 73,
+     "A2": 69
+    }
+   },
+   {
+    "id": "p14:L001",
+    "fracao_poligono": 0.5488,
+    "tinta_fora": 0.2882,
+    "inclinacao_graus": -2.63,
+    "altura": {
+     "A0": 41,
+     "A1": 41,
+     "A2": 23
+    }
+   },
+   {
+    "id": "p14:L002",
+    "fracao_poligono": 0.4381,
+    "tinta_fora": 0.5364,
+    "inclinacao_graus": -2.48,
+    "altura": {
+     "A0": 36,
+     "A1": 36,
+     "A2": 17
+    }
+   },
+   {
+    "id": "p14:L003",
+    "fracao_poligono": 0.3949,
+    "tinta_fora": 0.4648,
+    "inclinacao_graus": -2.88,
+    "altura": {
+     "A0": 35,
+     "A1": 35,
+     "A2": 14
+    }
+   },
+   {
+    "id": "p14:L004",
+    "fracao_poligono": 0.4598,
+    "tinta_fora": 0.524,
+    "inclinacao_graus": -2.63,
+    "altura": {
+     "A0": 38,
+     "A1": 38,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p14:L005",
+    "fracao_poligono": 0.5419,
+    "tinta_fora": 0.2689,
+    "inclinacao_graus": -2.21,
+    "altura": {
+     "A0": 36,
+     "A1": 36,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p14:L006",
+    "fracao_poligono": 0.4774,
+    "tinta_fora": 0.4967,
+    "inclinacao_graus": -2.19,
+    "altura": {
+     "A0": 36,
+     "A1": 36,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p14:L007",
+    "fracao_poligono": 0.4693,
+    "tinta_fora": 0.4139,
+    "inclinacao_graus": -2.52,
+    "altura": {
+     "A0": 38,
+     "A1": 38,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p14:L008",
+    "fracao_poligono": 0.4432,
+    "tinta_fora": 0.5874,
+    "inclinacao_graus": -2.79,
+    "altura": {
+     "A0": 37,
+     "A1": 37,
+     "A2": 16
+    }
+   },
+   {
+    "id": "p14:L009",
+    "fracao_poligono": 0.5309,
+    "tinta_fora": 0.331,
+    "inclinacao_graus": -1.83,
+    "altura": {
+     "A0": 33,
+     "A1": 33,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p14:L010",
+    "fracao_poligono": 0.5451,
+    "tinta_fora": 0.2343,
+    "inclinacao_graus": -2.11,
+    "altura": {
+     "A0": 34,
+     "A1": 34,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p14:L011",
+    "fracao_poligono": 0.5,
+    "tinta_fora": 0.4972,
+    "inclinacao_graus": -2.39,
+    "altura": {
+     "A0": 34,
+     "A1": 34,
+     "A2": 17
+    }
+   },
+   {
+    "id": "p14:L012",
+    "fracao_poligono": 0.6053,
+    "tinta_fora": 0.3039,
+    "inclinacao_graus": -1.97,
+    "altura": {
+     "A0": 34,
+     "A1": 34,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p14:L013",
+    "fracao_poligono": 0.5344,
+    "tinta_fora": 0.4077,
+    "inclinacao_graus": -1.4,
+    "altura": {
+     "A0": 29,
+     "A1": 29,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p14:L014",
+    "fracao_poligono": 0.5284,
+    "tinta_fora": 0.5,
+    "inclinacao_graus": -2.11,
+    "altura": {
+     "A0": 36,
+     "A1": 36,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p14:L015",
+    "fracao_poligono": 0.8635,
+    "tinta_fora": 0.0148,
+    "inclinacao_graus": -0.3,
+    "altura": {
+     "A0": 24,
+     "A1": 24,
+     "A2": 22
+    }
+   },
+   {
+    "id": "p14:L016",
+    "fracao_poligono": 0.7355,
+    "tinta_fora": 0.3442,
+    "inclinacao_graus": -1.88,
+    "altura": {
+     "A0": 22,
+     "A1": 22,
+     "A2": 16
+    }
+   },
+   {
+    "id": "p14:L017",
+    "fracao_poligono": 0.8581,
+    "tinta_fora": 0.1634,
+    "inclinacao_graus": -0.62,
+    "altura": {
+     "A0": 21,
+     "A1": 21,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p14:L018",
+    "fracao_poligono": 0.6619,
+    "tinta_fora": 0.1324,
+    "inclinacao_graus": -1.65,
+    "altura": {
+     "A0": 31,
+     "A1": 31,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p14:L019",
+    "fracao_poligono": 0.6147,
+    "tinta_fora": 0.621,
+    "inclinacao_graus": -1.66,
+    "altura": {
+     "A0": 27,
+     "A1": 27,
+     "A2": 16
+    }
+   },
+   {
+    "id": "p14:L020",
+    "fracao_poligono": 0.9072,
+    "tinta_fora": 0.0247,
+    "inclinacao_graus": -1.33,
+    "altura": {
+     "A0": 113,
+     "A1": 113,
+     "A2": 104
+    }
+   },
+   {
+    "id": "p15:L003",
+    "fracao_poligono": 0.9651,
+    "tinta_fora": 0.0049,
+    "inclinacao_graus": -0.14,
+    "altura": {
+     "A0": 19,
+     "A1": 19,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p15:L004",
+    "fracao_poligono": 1.0,
+    "tinta_fora": 0.0,
+    "inclinacao_graus": 0.0,
+    "altura": {
+     "A0": 19,
+     "A1": 19,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p15:L005",
+    "fracao_poligono": 0.879,
+    "tinta_fora": 0.2562,
+    "inclinacao_graus": 1.46,
+    "altura": {
+     "A0": 22,
+     "A1": 22,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p15:L006",
+    "fracao_poligono": 0.9307,
+    "tinta_fora": 0.0269,
+    "inclinacao_graus": -0.13,
+    "altura": {
+     "A0": 23,
+     "A1": 23,
+     "A2": 22
+    }
+   },
+   {
+    "id": "p15:L007",
+    "fracao_poligono": 0.904,
+    "tinta_fora": 0.0143,
+    "inclinacao_graus": 0.37,
+    "altura": {
+     "A0": 19,
+     "A1": 19,
+     "A2": 18
+    }
+   },
+   {
+    "id": "p15:L008",
+    "fracao_poligono": 0.8852,
+    "tinta_fora": 0.0329,
+    "inclinacao_graus": -0.26,
+    "altura": {
+     "A0": 23,
+     "A1": 23,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p15:L009",
+    "fracao_poligono": 0.8846,
+    "tinta_fora": 0.1908,
+    "inclinacao_graus": -0.39,
+    "altura": {
+     "A0": 23,
+     "A1": 23,
+     "A2": 20
+    }
+   },
+   {
+    "id": "p15:L010",
+    "fracao_poligono": 0.8925,
+    "tinta_fora": 0.0106,
+    "inclinacao_graus": 0.0,
+    "altura": {
+     "A0": 20,
+     "A1": 20,
+     "A2": 19
+    }
+   },
+   {
+    "id": "p15:L011",
+    "fracao_poligono": 0.9502,
+    "tinta_fora": 0.0023,
+    "inclinacao_graus": 0.0,
+    "altura": {
+     "A0": 42,
+     "A1": 42,
+     "A2": 41
+    }
+   },
+   {
+    "id": "p15:L012",
+    "fracao_poligono": 0.974,
+    "tinta_fora": 0.0088,
+    "inclinacao_graus": -0.13,
+    "altura": {
+     "A0": 22,
+     "A1": 22,
+     "A2": 21
+    }
+   },
+   {
+    "id": "p15:L014",
+    "fracao_poligono": 0.8765,
+    "tinta_fora": 0.054,
+    "inclinacao_graus": 0.13,
+    "altura": {
+     "A0": 26,
+     "A1": 26,
+     "A2": 25
+    }
+   },
+   {
+    "id": "p15:L015",
+    "fracao_poligono": 0.7565,
+    "tinta_fora": 0.2123,
+    "inclinacao_graus": -0.76,
+    "altura": {
+     "A0": 34,
+     "A1": 34,
+     "A2": 27
+    }
+   }
+  ]
+ },
+ "medidas": {
+  "C0": {
+   "A0": {
+    "lines": 62,
+    "cer": 0.6582,
+    "wer": 0.958,
+    "cer_densas": 0.7987,
+    "cer_outras": 0.5305,
+    "omissoes": 0.6767,
+    "trocas": 0.2879,
+    "insercoes": 0.0353
+   },
+   "A1": {
+    "lines": 62,
+    "cer": 0.6114,
+    "wer": 0.9488,
+    "cer_densas": 0.7433,
+    "cer_outras": 0.4914,
+    "omissoes": 0.62,
+    "trocas": 0.3455,
+    "insercoes": 0.0345
+   },
+   "A2": {
+    "lines": 62,
+    "cer": 0.5893,
+    "wer": 0.9598,
+    "cer_densas": 0.6814,
+    "cer_outras": 0.5056,
+    "omissoes": 0.6026,
+    "trocas": 0.3663,
+    "insercoes": 0.0311
+   }
+  },
+  "R1": {
+   "A0": {
+    "lines": 62,
+    "cer": 0.5775,
+    "wer": 0.9378,
+    "cer_densas": 0.7212,
+    "cer_outras": 0.447,
+    "omissoes": 0.5612,
+    "trocas": 0.3582,
+    "insercoes": 0.0806
+   },
+   "A1": {
+    "lines": 62,
+    "cer": 0.5406,
+    "wer": 0.9177,
+    "cer_densas": 0.6912,
+    "cer_outras": 0.4038,
+    "omissoes": 0.5594,
+    "trocas": 0.3775,
+    "insercoes": 0.0631
+   },
+   "A2": {
+    "lines": 62,
+    "cer": 0.5127,
+    "wer": 0.8976,
+    "cer_densas": 0.6111,
+    "cer_outras": 0.4233,
+    "omissoes": 0.5082,
+    "trocas": 0.4235,
+    "insercoes": 0.0684
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "recorte": "A2"
+ }
+}
