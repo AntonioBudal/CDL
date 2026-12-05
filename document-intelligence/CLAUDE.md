@@ -223,6 +223,13 @@ uv run python -m leitorum_di
   H1–H3 refutadas). 56 % do erro do autor é omissão (24 % no BRESSAY). Fora das hipóteses: as 20 linhas mais
   densas (p11 e p14, caixas mais altas) têm 60 % do erro; sem elas o autor fica em 44,7 %. Conferir essas caixas
   é um passo possível.
+- **EXP-052 concluído em 2026-12-05** ([report](./experiments/EXP-052-recorte-das-linhas-do-autor/report.md)):
+  sem treino, as 62 linhas do autor recortadas de três jeitos. **O recorte pesava:** o retângulo reto em volta
+  do polígono (A0, o do EXP-031P) pegava 28 % de tinta de fora da linha (44 % nas densas). Com o polígono
+  endireitado (A2), o R1 vai de 57,8 % para **51,3 %** e o C0 de 65,8 % para 58,9 %; nas densas, 72,1 % → 61,1 %.
+  H1 e H2 confirmadas, H3 refutada (omissões ainda 51 % do erro). **A medida do autor passa a usar o A2**
+  (`D:\Leitorum-DI\trabalho\exp-052\A2\autor.json`); os números anteriores valem como "A0". A distância ao
+  BRESSAY cai de 34,6 para 28,1 pontos.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

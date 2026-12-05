@@ -26,6 +26,8 @@
 > quando reduzidos a 512 px); a distância vem da letra e do conteúdo ([report](../../experiments/EXP-050-medida-em-512-px/report.md)).
 > **EXP-051 (2026-12-02):** nem palavras curtas nem números e símbolos explicam o autor; o erro está na palavra
 > comum e é sobretudo texto omitido em 20 linhas densas ([report](../../experiments/EXP-051-erro-por-tipo-de-palavra/report.md)).
+> **EXP-052 (2026-12-05):** o recorte reto das linhas do autor pegava tinta das vizinhas; com o polígono
+> endireitado a receita lê 51,3 % em vez de 57,8 %, e esse passa a ser o recorte da medida do autor ([report](../../experiments/EXP-052-recorte-das-linhas-do-autor/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
