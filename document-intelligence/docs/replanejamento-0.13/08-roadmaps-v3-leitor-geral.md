@@ -30,6 +30,10 @@
 > endireitado a receita lê 51,3 % em vez de 57,8 %, e esse passa a ser o recorte da medida do autor ([report](../../experiments/EXP-052-recorte-das-linhas-do-autor/report.md)).
 > **EXP-053 (2026-12-05):** folga acima e abaixo do polígono não ajuda; a medida do autor fica no A2, e o que
 > resta é a letra ([report](../../experiments/EXP-053-folga-no-poligono/report.md)).
+>
+> **EXP-055 (2026-12-05):** o gerador Emuru, candidato a fonte `APPROVED` de português manuscrito, não passou no
+> piloto (27,5 % de linhas ilegíveis); a falha está na parada da geração
+> ([report](../../experiments/EXP-055-linhas-geradas-pelo-emuru/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
