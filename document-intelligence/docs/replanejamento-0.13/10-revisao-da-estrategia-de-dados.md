@@ -46,6 +46,11 @@
 > **EXP-053 (2026-12-05):** folga acima e abaixo do polígono não ajuda (melhor caso −0,9 ponto; linhas densas
 > pioram); a medida do autor fica no recorte A2 e a distância restante é da letra
 > ([report](../../experiments/EXP-053-folga-no-poligono/report.md)).
+>
+> **EXP-055 (2026-12-05):** os caminhos que dependem de terceiros se esgotaram (e-mails sem resposta, coleta
+> descartada). O gerador Emuru (MIT) desenha português legível quando para sozinho (CER mediano do C0 15,0 %),
+> mas 27,5 % das linhas do piloto saem ilegíveis (limite 20 %): encerrado no piloto, sem treino
+> ([report](../../experiments/EXP-055-linhas-geradas-pelo-emuru/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -131,6 +136,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.1f** ✅ | **EXP-051 — erro do autor por tipo de palavra** ([report](../../experiments/EXP-051-erro-por-tipo-de-palavra/report.md): curtas 4,1 e números/símbolos 2,1 pontos; palavra comum 62,0 % contra 26,3 %; H4 confirmada, H1–H3 refutadas) | nenhum atalho por tipo de palavra; caixas densas a conferir | — |
 | **E3.1g** ✅ | **EXP-052 — recorte das linhas do autor** ([report](../../experiments/EXP-052-recorte-das-linhas-do-autor/report.md): polígono endireitado dá R1 51,3 % contra 57,8 % no retângulo reto; densas −11,0 pontos; H1 e H2 confirmadas, H3 refutada) | medida do autor passa ao recorte A2 | — |
 | **E3.1h** ✅ | **EXP-053 — folga no polígono** ([report](../../experiments/EXP-053-folga-no-poligono/report.md): 15 % dá −0,9 ponto, 30 e 50 % pioram; densas não melhoram; H1–H3 refutadas) | medida do autor fica no A2 sem folga | — |
+| **E3.1i** ✅ | **EXP-055 — linhas geradas pelo Emuru** ([report](../../experiments/EXP-055-linhas-geradas-pelo-emuru/report.md): piloto com 27,5 % de linhas ilegíveis, limite 20 %; quando para, CER 15,0 %; sem treino) | gerador como fonte `APPROVED` ainda não medido; EXP-056 proposto (parada) | — |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
