@@ -236,6 +236,15 @@ uv run python -m leitorum_di
   a tinta das vizinhas volta (55,2 e 63,9 %). H1–H3 refutadas. **A medida do autor fica no A2 sem folga.** As
   medições sem treino sobre o autor (tamanho, tipo de palavra, recorte, folga) estão fechadas; o que separa o
   autor do BRESSAY é a letra, e a alavanca é a decisão de dados, com o usuário.
+- **EXP-055 encerrado no piloto em 2026-12-05** ([report](./experiments/EXP-055-linhas-geradas-pelo-emuru/report.md);
+  e-mails aos autores sem resposta e coleta descartada pelo usuário: a busca de dados é só na internet): o
+  gerador de escrita à mão **Emuru** (MIT, treinado só com sintético; cópia exata em `D:\Leitorum-DI\modelos\emuru`)
+  desenha frases de Dom Casmurro com estilos do GNHK de treino, para uma receita só `APPROVED`. Piloto de 40
+  linhas: memória 3,3 GB e 15,4 s por linha passam (com o laço com cache do `fast.py`, igual ao original e ~10×
+  mais rápido), mas **27,5 % saem ilegíveis** para o C0 (limite 20 %): P3 reprovado, sem treino, H1–H3 não
+  medidas. Quando para sozinho, o gerador escreve bem (CER mediano 15,0 %); as 7 linhas que não pararam falharam
+  todas, e as frases com acento erram mais (62,7 % contra 23,1 %). Próximo proposto: EXP-056 com estilos longos,
+  teto pelo texto e nova tentativa.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

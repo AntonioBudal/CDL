@@ -1,0 +1,79 @@
+{
+ "piloto": {
+  "linhas": 40,
+  "cer_c0": 0.4609,
+  "taxa_de_falha": 0.275,
+  "mediana_s": 15.36,
+  "pico_gb": 3.292,
+  "portoes": {
+   "P1": true,
+   "P2": true,
+   "P3": false,
+   "N": null
+  }
+ },
+ "diagnostico": {
+  "com_acento": {
+   "linhas": 15,
+   "cer_mediano": 0.6271,
+   "falhas": 6,
+   "estilo_px_mediano": 275
+  },
+  "nao_parou": {
+   "linhas": 7,
+   "cer_mediano": 1.0,
+   "falhas": 7,
+   "estilo_px_mediano": 275
+  },
+  "parou": {
+   "linhas": 33,
+   "cer_mediano": 0.15,
+   "falhas": 4,
+   "estilo_px_mediano": 393
+  },
+  "sem_acento": {
+   "linhas": 25,
+   "cer_mediano": 0.2308,
+   "falhas": 5,
+   "estilo_px_mediano": 397
+  }
+ },
+ "cache_contra_original": [
+  {
+   "id": "00000",
+   "largura": [
+    307,
+    307
+   ],
+   "dif_media": 3.991824542026734e-07,
+   "s": [
+    9.4,
+    91.2
+   ]
+  },
+  {
+   "id": "00001",
+   "largura": [
+    2037,
+    2037
+   ],
+   "dif_media": 3.0080759216843944e-08,
+   "s": [
+    31.7,
+    410.9
+   ]
+  },
+  {
+   "id": "00002",
+   "largura": [
+    655,
+    655
+   ],
+   "dif_media": 3.274210257586674e-06,
+   "s": [
+    14.9,
+    156.4
+   ]
+  }
+ ]
+}
