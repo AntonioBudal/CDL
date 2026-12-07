@@ -34,6 +34,10 @@
 > **EXP-055 (2026-12-05):** o gerador Emuru, candidato a fonte `APPROVED` de português manuscrito, não passou no
 > piloto (27,5 % de linhas ilegíveis); a falha está na parada da geração
 > ([report](../../experiments/EXP-055-linhas-geradas-pelo-emuru/report.md)).
+>
+> **EXP-056 (2026-12-07):** com a parada corrigida, as linhas do Emuru ensinam mais que fontes (BRESSAY 28,7 %
+> contra 32,6 %), mas não substituem o português real (R1: 23,2 %; limite 27,0 %). O caminho gerador fecha
+> ([report](../../experiments/EXP-056-emuru-com-parada/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
