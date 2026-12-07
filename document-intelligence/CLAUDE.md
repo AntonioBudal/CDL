@@ -245,6 +245,14 @@ uv run python -m leitorum_di
   medidas. Quando para sozinho, o gerador escreve bem (CER mediano 15,0 %); as 7 linhas que não pararam falharam
   todas, e as frases com acento erram mais (62,7 % contra 23,1 %). Próximo proposto: EXP-056 com estilos longos,
   teto pelo texto e nova tentativa.
+- **EXP-056 concluído em 2026-12-07** ([report](./experiments/EXP-056-emuru-com-parada/report.md)): o Emuru
+  com estilos longos (384–768 px), teto de fatias pelo tamanho da frase e até 2 tentativas a mais. **A parada foi
+  corrigida:** piloto com 16,3 % de linhas ilegíveis (era 27,5 %) e 2,3 % sem parada nas 6.000; o efeito dos
+  acentos vinha dos estilos curtos. Com a receita R1 (5.120 linhas do Emuru + 2 mil GNHK), média de duas sementes:
+  **E1 28,7 % no BRESSAY contra 32,6 % das fontes (F1)**, acentos 67,6 %, GNHK 13,9 %, autor 55,5 %. H1
+  confirmada (ganho de 3,9 pontos), H2 refutada (limite 27,0 %; R1 com português real: 23,2 %), H3 refutada.
+  **O caminho gerador fecha:** o sintético não substitui o português real; as linhas do Emuru valem mais que
+  fontes, se o sintético voltar a ser usado.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
