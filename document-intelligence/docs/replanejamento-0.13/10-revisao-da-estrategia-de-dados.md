@@ -56,6 +56,11 @@
 > de linhas ilegíveis) e só 2,3 % das 6.000 frases ficam sem parada. Na receita R1, as linhas do Emuru dão 28,7 %
 > no BRESSAY (fontes: 32,6 %; sem treino: 29,9 %; português real: 23,2 %): H2 refutada, **o caminho gerador
 > fecha** ([report](../../experiments/EXP-056-emuru-com-parada/report.md)).
+>
+> **EXP-054 (2026-12-08):** rotular imagens de manuscrito da internet com um professor local também não serve: o
+> Qwen3-VL-4B erra 87,6 % na letra do autor (R1: 51,3 %), escrevendo texto a mais, e leva 23,7 s por linha
+> (limite 15 s). Ele lê melhor que a receita o BRESSAY (19,7 % contra 22,7 %), mas rótulos dele seriam ruins
+> justamente na letra difícil ([report](../../experiments/EXP-054-vlm-local-nas-linhas/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -143,6 +148,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.1h** ✅ | **EXP-053 — folga no polígono** ([report](../../experiments/EXP-053-folga-no-poligono/report.md): 15 % dá −0,9 ponto, 30 e 50 % pioram; densas não melhoram; H1–H3 refutadas) | medida do autor fica no A2 sem folga | — |
 | **E3.1i** ✅ | **EXP-055 — linhas geradas pelo Emuru** ([report](../../experiments/EXP-055-linhas-geradas-pelo-emuru/report.md): piloto com 27,5 % de linhas ilegíveis, limite 20 %; quando para, CER 15,0 %; sem treino) | gerador como fonte `APPROVED`: parada a corrigir (feito no E3.1j) | — |
 | **E3.1j** ✅ | **EXP-056 — Emuru com a parada corrigida** ([report](../../experiments/EXP-056-emuru-com-parada/report.md): piloto passa, 2,3 % sem parada; E1 28,7 % contra F1 32,6 % no BRESSAY, média de duas sementes) | H1 confirmada, H2 e H3 refutadas: o sintético não substitui o português real; caminho gerador fechado | — |
+| **E3.1k** ✅ | **EXP-054 — VLM local nas linhas** ([report](../../experiments/EXP-054-vlm-local-nas-linhas/report.md): Qwen3-VL-4B 87,6 % no autor contra 51,3 % do R1; BRESSAY 19,7 % contra 22,7 %; 23,7 s por linha, pico 4,08 GB) | H1 e H3 refutadas, H2 confirmada: sem professor local para rotular imagens sem transcrição | — |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
