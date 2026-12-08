@@ -1,0 +1,95 @@
+{
+ "experimento": "EXP-054",
+ "nota": "só números; sem texto nem imagem. Autor: 62 linhas no recorte A2 (EXP-052); BRESSAY e GNHK: 300 linhas sorteadas da medida do EXP-031P (semente exp-054). Densas: as 20 linhas do EXP-051 (só no autor).",
+ "regra": {
+  "h1_ganho": 0.1,
+  "h3_mediana_s": 15.0,
+  "h3_pico_gb": 5.0
+ },
+ "medidas": {
+  "R1": {
+   "autor": {
+    "lines": 62,
+    "cer": 0.5127,
+    "wer": 0.8976,
+    "cer_densas": 0.6111,
+    "cer_outras": 0.4233,
+    "omissoes": 0.5082,
+    "trocas": 0.4235,
+    "insercoes": 0.0684
+   },
+   "bressay": {
+    "lines": 300,
+    "cer": 0.2274,
+    "wer": 0.6292,
+    "cer_densas": 0.0,
+    "cer_outras": 0.2274,
+    "omissoes": 0.2588,
+    "trocas": 0.6744,
+    "insercoes": 0.0669
+   },
+   "gnhk": {
+    "lines": 300,
+    "cer": 0.1387,
+    "wer": 0.4664,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1387,
+    "omissoes": 0.2366,
+    "trocas": 0.6333,
+    "insercoes": 0.1302
+   }
+  },
+  "VLM": {
+   "autor": {
+    "lines": 62,
+    "cer": 0.8756,
+    "wer": 1.1718,
+    "cer_densas": 0.8502,
+    "cer_outras": 0.8988,
+    "omissoes": 0.0861,
+    "trocas": 0.3723,
+    "insercoes": 0.5416
+   },
+   "bressay": {
+    "lines": 300,
+    "cer": 0.1971,
+    "wer": 0.3768,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1971,
+    "omissoes": 0.2306,
+    "trocas": 0.6442,
+    "insercoes": 0.1252
+   },
+   "gnhk": {
+    "lines": 300,
+    "cer": 0.1274,
+    "wer": 0.3326,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1274,
+    "omissoes": 0.1012,
+    "trocas": 0.4747,
+    "insercoes": 0.4241
+   }
+  }
+ },
+ "respostas_vazias_do_vlm": {
+  "autor": 0,
+  "bressay": 0,
+  "gnhk": 0
+ },
+ "custo_vlm": {
+  "linhas": 662,
+  "mediana_s": 23.7,
+  "total_h": 5.92,
+  "pico_gb": 4.08,
+  "prompt_sha256": "08b646c1055c940dfd38f038ecda14b5c78c735aef9258e1a02e6a507626f86a",
+  "pico_nota": "lido do llama-server depois da rodada (a busca do processo falhou durante ela; corrigida)"
+ },
+ "hipoteses": {
+  "H1": false,
+  "H2": true,
+  "H3": false,
+  "ganho_no_autor": -0.3629,
+  "decisao": "sem_professor"
+ }
+}

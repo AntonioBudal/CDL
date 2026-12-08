@@ -38,6 +38,11 @@
 > **EXP-056 (2026-12-07):** com a parada corrigida, as linhas do Emuru ensinam mais que fontes (BRESSAY 28,7 %
 > contra 32,6 %), mas não substituem o português real (R1: 23,2 %; limite 27,0 %). O caminho gerador fecha
 > ([report](../../experiments/EXP-056-emuru-com-parada/report.md)).
+>
+> **EXP-054 (2026-12-08):** o Qwen3-VL-4B local (o EXP-029 desta lista, medido nas linhas) lê melhor que a
+> receita no BRESSAY (19,7 % contra 22,7 %) e no GNHK, mas não na letra do autor (87,6 % contra 51,3 %; inventa
+> texto em vez de omitir) e leva 23,7 s por linha. Não há professor local desse tamanho
+> ([report](../../experiments/EXP-054-vlm-local-nas-linhas/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
@@ -108,7 +113,7 @@ do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que 
 | **F-DI-13.04** (novo) | **Transcrição pela própria pessoa**: importar um `.txt` por página (uma linha do papel por linha) e alinhá-lo às caixas (generaliza o rascunho alinhado do EXP-028A); `writer_id` na ferramenta | página fictícia importada com 100 % das linhas no lugar certo quando o motor acha todas as caixas | F-DI-13.03 |
 | **F-DI-13.02** (trazido de volta) | Harness com **trava por pessoa e por hash** entre treino, validação e teste; relatório com CER por pessoa e da pior pessoa | teste automatizado do bloqueio; relatório reproduzível | F-DI-13.03 |
 | **Dados-13.G** (novo) | **Coleta, fase 1**: ≥ 8 pessoas além do usuário × 8–10 páginas (≈ 80 páginas, ≈ 1.500 linhas) [estimativa a calibrar] | 3 pessoas no `test-geral`, 2 no `dev-val`, o resto no treino, tudo com termo | F-DI-13.03/04 |
-| **EXP-029** (mantido) | Professores locais (VLM) para rascunho, agora no `dev-val` de 2 pessoas | escolher o professor com menor CER no `dev-val` em ≤ 5 GB de RAM | Dados-13.G |
+| **EXP-029** (medido no EXP-054: sem professor) | Professores locais (VLM) para rascunho, agora no `dev-val` de 2 pessoas | escolher o professor com menor CER no `dev-val` em ≤ 5 GB de RAM | Dados-13.G |
 | **EXP-030A/B** (mantidos) | Calibrar detecção e escala, agora em fotos de várias pessoas | recall de linhas ≥ 92 % no `dev-val` | Dados-13.G |
 | **L-01** (novo, do usuário) | Pedir aos autores do BRESSAY autorização de uso no Leitorum | resposta registrada (sim/não) | — |
 
