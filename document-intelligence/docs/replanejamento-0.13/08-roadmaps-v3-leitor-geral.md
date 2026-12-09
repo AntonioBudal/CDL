@@ -43,6 +43,11 @@
 > receita no BRESSAY (19,7 % contra 22,7 %) e no GNHK, mas não na letra do autor (87,6 % contra 51,3 %; inventa
 > texto em vez de omitir) e leva 23,7 s por linha. Não há professor local desse tamanho
 > ([report](../../experiments/EXP-054-vlm-local-nas-linhas/report.md)).
+>
+> **EXP-057 (2026-12-08):** decodificar o R1 com busca em feixe e um modelo de língua de caracteres próprio,
+> feito de texto aberto, leva o BRESSAY de 23,2 % a 15,4 % e o autor de 51,3 % a 46,5 %, sem treino nem imagem
+> nova; o inglês perde 1,3 ponto. É o "decodificador próprio" do roadmap MP, agora com medida
+> ([report](../../experiments/EXP-057-modelo-de-lingua-na-decodificacao/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
