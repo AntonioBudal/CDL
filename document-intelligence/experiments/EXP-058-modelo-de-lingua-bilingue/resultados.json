@@ -1,0 +1,417 @@
+{
+ "experimento": "EXP-058",
+ "nota": "só números; sem texto nem imagem. Validação: 500 linhas do BRESSAY val (sorteio do EXP-057). Teste: medidas do EXP-031P (BRESSAY 2.000, GNHK 1.918) e autor A2 (62).",
+ "regra": {
+  "h1_perda_max": 0.005,
+  "h2_perda_max": 0.0,
+  "h3_perda_max": 0.01
+ },
+ "modelos_de_lingua": {
+  "EN": {
+   "fontes": [
+    "D:\\Leitorum-DI\\trabalho\\exp-058\\corpus\\EN.jsonl"
+   ],
+   "paginas": 10459,
+   "paginas_usadas": 10435,
+   "paginas_contaminadas": 24,
+   "caracteres": 4981349,
+   "ngramas": 1720130,
+   "contextos": 769446,
+   "ordem": 6,
+   "pico_gb": 0.368
+  },
+  "M": {
+   "fontes": [
+    "D:\\Leitorum-DI\\trabalho\\exp-057\\corpus\\L2.jsonl",
+    "D:\\Leitorum-DI\\trabalho\\exp-058\\corpus\\EN.jsonl"
+   ],
+   "paginas": 20530,
+   "paginas_usadas": 20502,
+   "paginas_contaminadas": 28,
+   "caracteres": 9982302,
+   "ngramas": 2843231,
+   "contextos": 1190078,
+   "ordem": 6,
+   "pico_gb": 0.562
+  }
+ },
+ "validacao": {
+  "grade": {
+   "G": {
+    "cer": 0.2476,
+    "s_mediana": 0.0001
+   },
+   "P a=0.3 b=1.0": {
+    "cer": 0.1751,
+    "s_mediana": 0.0333
+   },
+   "P a=0.3 b=2.0": {
+    "cer": 0.1702,
+    "s_mediana": 0.0251
+   },
+   "P a=0.3 b=3.0": {
+    "cer": 0.1872,
+    "s_mediana": 0.0262
+   },
+   "P a=0.3 b=4.0": {
+    "cer": 0.2257,
+    "s_mediana": 0.0257
+   },
+   "P a=0.3 b=5.0": {
+    "cer": 0.295,
+    "s_mediana": 0.0277
+   },
+   "P a=0.5 b=1.0": {
+    "cer": 0.1764,
+    "s_mediana": 0.0233
+   },
+   "P a=0.5 b=2.0": {
+    "cer": 0.1654,
+    "s_mediana": 0.0231
+   },
+   "P a=0.5 b=3.0": {
+    "cer": 0.1695,
+    "s_mediana": 0.024
+   },
+   "P a=0.5 b=4.0": {
+    "cer": 0.1981,
+    "s_mediana": 0.0239
+   },
+   "P a=0.5 b=5.0": {
+    "cer": 0.2531,
+    "s_mediana": 0.0264
+   },
+   "P a=0.8 b=1.0": {
+    "cer": 0.2011,
+    "s_mediana": 0.0232
+   },
+   "P a=0.8 b=2.0": {
+    "cer": 0.1814,
+    "s_mediana": 0.0241
+   },
+   "P a=0.8 b=3.0": {
+    "cer": 0.1761,
+    "s_mediana": 0.0231
+   },
+   "P a=0.8 b=4.0": {
+    "cer": 0.189,
+    "s_mediana": 0.0233
+   },
+   "P a=0.8 b=5.0": {
+    "cer": 0.2291,
+    "s_mediana": 0.0241
+   },
+   "M a=0.3 b=1.0": {
+    "cer": 0.1785,
+    "s_mediana": 0.032
+   },
+   "M a=0.3 b=2.0": {
+    "cer": 0.1742,
+    "s_mediana": 0.0255
+   },
+   "M a=0.3 b=3.0": {
+    "cer": 0.1914,
+    "s_mediana": 0.0251
+   },
+   "M a=0.3 b=4.0": {
+    "cer": 0.2314,
+    "s_mediana": 0.0274
+   },
+   "M a=0.3 b=5.0": {
+    "cer": 0.3007,
+    "s_mediana": 0.0274
+   },
+   "M a=0.5 b=1.0": {
+    "cer": 0.181,
+    "s_mediana": 0.0236
+   },
+   "M a=0.5 b=2.0": {
+    "cer": 0.1674,
+    "s_mediana": 0.0226
+   },
+   "M a=0.5 b=3.0": {
+    "cer": 0.1743,
+    "s_mediana": 0.0235
+   },
+   "M a=0.5 b=4.0": {
+    "cer": 0.2038,
+    "s_mediana": 0.025
+   },
+   "M a=0.5 b=5.0": {
+    "cer": 0.2582,
+    "s_mediana": 0.0253
+   },
+   "M a=0.8 b=1.0": {
+    "cer": 0.2031,
+    "s_mediana": 0.0231
+   },
+   "M a=0.8 b=2.0": {
+    "cer": 0.1804,
+    "s_mediana": 0.0224
+   },
+   "M a=0.8 b=3.0": {
+    "cer": 0.1809,
+    "s_mediana": 0.024
+   },
+   "M a=0.8 b=4.0": {
+    "cer": 0.1939,
+    "s_mediana": 0.024
+   },
+   "M a=0.8 b=5.0": {
+    "cer": 0.233,
+    "s_mediana": 0.0237
+   }
+  },
+  "melhor": {
+   "P": {
+    "alpha": 0.5,
+    "beta": 2.0,
+    "cer": 0.1654,
+    "borda": false
+   },
+   "M": {
+    "alpha": 0.5,
+    "beta": 2.0,
+    "cer": 0.1674,
+    "borda": false
+   }
+  }
+ },
+ "teste": {
+  "G": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2315,
+    "wer": 0.6323,
+    "cer_densas": 0.0,
+    "cer_outras": 0.2315,
+    "omissoes": 0.2437,
+    "trocas": 0.6958,
+    "insercoes": 0.0605,
+    "acentos": 0.3099,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1459,
+    "wer": 0.4887,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1459,
+    "omissoes": 0.2426,
+    "trocas": 0.6217,
+    "insercoes": 0.1356,
+    "acentos": null,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5127,
+    "wer": 0.8976,
+    "cer_densas": 0.6111,
+    "cer_outras": 0.4233,
+    "omissoes": 0.5082,
+    "trocas": 0.4235,
+    "insercoes": 0.0684,
+    "acentos": 0.7625,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   }
+  },
+  "P": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1535,
+    "wer": 0.3678,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1535,
+    "omissoes": 0.2697,
+    "trocas": 0.6746,
+    "insercoes": 0.0558,
+    "acentos": 0.2307,
+    "s_mediana": 0.0271,
+    "s_media": 0.0292
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1585,
+    "wer": 0.5158,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1585,
+    "omissoes": 0.2252,
+    "trocas": 0.6406,
+    "insercoes": 0.1342,
+    "acentos": null,
+    "s_mediana": 0.0054,
+    "s_media": 0.0071
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4646,
+    "wer": 0.8062,
+    "cer_densas": 0.5309,
+    "cer_outras": 0.4044,
+    "omissoes": 0.4833,
+    "trocas": 0.4139,
+    "insercoes": 0.1028,
+    "acentos": 0.6125,
+    "s_mediana": 0.0224,
+    "s_media": 0.0217
+   }
+  },
+  "E": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.256,
+    "wer": 0.6931,
+    "cer_densas": 0.0,
+    "cer_outras": 0.256,
+    "omissoes": 0.2378,
+    "trocas": 0.7065,
+    "insercoes": 0.0557,
+    "acentos": 0.6783,
+    "s_mediana": 0.0275,
+    "s_media": 0.029
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1228,
+    "wer": 0.3872,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1228,
+    "omissoes": 0.2517,
+    "trocas": 0.6023,
+    "insercoes": 0.146,
+    "acentos": null,
+    "s_mediana": 0.0054,
+    "s_media": 0.007
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5506,
+    "wer": 0.9762,
+    "cer_densas": 0.6163,
+    "cer_outras": 0.4908,
+    "omissoes": 0.4203,
+    "trocas": 0.4749,
+    "insercoes": 0.1048,
+    "acentos": 0.9875,
+    "s_mediana": 0.0228,
+    "s_media": 0.0222
+   }
+  },
+  "M": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1553,
+    "wer": 0.3735,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1553,
+    "omissoes": 0.2676,
+    "trocas": 0.6743,
+    "insercoes": 0.058,
+    "acentos": 0.2407,
+    "s_mediana": 0.0275,
+    "s_media": 0.0291
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1247,
+    "wer": 0.3943,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1247,
+    "omissoes": 0.2427,
+    "trocas": 0.6068,
+    "insercoes": 0.1504,
+    "acentos": null,
+    "s_mediana": 0.0058,
+    "s_media": 0.0074
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4733,
+    "wer": 0.8391,
+    "cer_densas": 0.5362,
+    "cer_outras": 0.4162,
+    "omissoes": 0.4561,
+    "trocas": 0.4358,
+    "insercoes": 0.1081,
+    "acentos": 0.7,
+    "s_mediana": 0.0232,
+    "s_media": 0.0225
+   }
+  },
+  "S": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1536,
+    "wer": 0.368,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1536,
+    "omissoes": 0.2694,
+    "trocas": 0.6745,
+    "insercoes": 0.056,
+    "acentos": 0.231,
+    "s_mediana": 0.0552,
+    "s_media": 0.0579,
+    "fracao_E": 0.0075
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.123,
+    "wer": 0.3882,
+    "cer_densas": 0.0,
+    "cer_outras": 0.123,
+    "omissoes": 0.2441,
+    "trocas": 0.6062,
+    "insercoes": 0.1497,
+    "acentos": null,
+    "s_mediana": 0.0112,
+    "s_media": 0.0136,
+    "fracao_E": 0.8561
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4668,
+    "wer": 0.8117,
+    "cer_densas": 0.5296,
+    "cer_outras": 0.4097,
+    "omissoes": 0.4791,
+    "trocas": 0.4153,
+    "insercoes": 0.1056,
+    "acentos": 0.6125,
+    "s_mediana": 0.0474,
+    "s_media": 0.055,
+    "fracao_E": 0.1452
+   }
+  }
+ },
+ "descricao": {
+  "P_menos_L2_exp057": {
+   "bressay": 0.0,
+   "gnhk": 0.0,
+   "autor": 0.0
+  },
+  "E_menos_G_gnhk": -0.0231,
+  "S_fracao_ingles": {
+   "bressay": 0.0075,
+   "gnhk": 0.8561,
+   "autor": 0.1452
+  }
+ },
+ "hipoteses": {
+  "S": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  },
+  "M": {
+   "H1": true,
+   "H2": true,
+   "H3": true
+  },
+  "decisao": "receita_unica",
+  "candidato": "S"
+ }
+}
