@@ -260,6 +260,15 @@ uv run python -m leitorum_di
   BRESSAY lê melhor que a receita (19,7 % contra 22,7 %) e no GNHK também (12,7 % contra 13,9 %). Custo 23,7 s
   por linha (limite 15 s) e pico de 4,08 GB. H1 e H3 refutadas, H2 confirmada. A busca do `llama-server` no
   `vlm_lines.py` foi corrigida (o servidor é neto do processo que o sobe).
+- **EXP-057 concluído em 2026-12-08** ([report](./experiments/EXP-057-modelo-de-lingua-na-decodificacao/report.md)):
+  sem treino, o R1 decodificado com busca em feixe e um **modelo de língua de caracteres próprio** (n-gramas de
+  ordem 6, Witten-Bell, Python puro) sobre texto aberto baixado por API: L1 Wikisource (domínio público) e L2
+  introduções da Wikipédia (CC BY-SA 4.0), 5 milhões de caracteres cada. α e β escolhidos em 500 linhas do
+  BRESSAY validação (vence L2, α 0,5, β 2, na borda da grade). **BRESSAY 23,2 % → 15,4 %** (WER 63 % → 37 %,
+  acentos 31 % → 23 %), **autor 51,3 % → 46,5 %**, GNHK 14,6 % → 15,9 %. O feixe sem modelo de língua não muda
+  nada. H1 e H2 confirmadas, H3 refutada (+1,26 ponto no inglês): **entra na receita só para português** (R1 +
+  feixe 8 + L2). Nas 300 linhas do EXP-054, 14,7 % contra 19,7 % do VLM, a ~0,03 s por linha. Licença do L2
+  (CC BY-SA) a analisar antes do produto; L1 fica 0,5 ponto atrás.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
