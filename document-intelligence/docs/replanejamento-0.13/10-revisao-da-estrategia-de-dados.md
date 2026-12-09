@@ -65,6 +65,10 @@
 > **EXP-057 (2026-12-08):** texto puro também é dado. Um modelo de língua de caracteres treinado com 5 milhões
 > de caracteres da Wikipédia leva o R1 de 23,2 % a 15,4 % no BRESSAY e de 51,3 % a 46,5 % no autor, só na
 > decodificação ([report](../../experiments/EXP-057-modelo-de-lingua-na-decodificacao/report.md)).
+>
+> **EXP-058 (2026-12-09):** o mesmo vale para o inglês: 5 milhões de caracteres da Wikipédia em inglês e a
+> escolha por linha entre os dois modelos levam o GNHK de 14,6 % a 12,3 % sem perder o português
+> ([report](../../experiments/EXP-058-modelo-de-lingua-bilingue/report.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -154,6 +158,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.1j** ✅ | **EXP-056 — Emuru com a parada corrigida** ([report](../../experiments/EXP-056-emuru-com-parada/report.md): piloto passa, 2,3 % sem parada; E1 28,7 % contra F1 32,6 % no BRESSAY, média de duas sementes) | H1 confirmada, H2 e H3 refutadas: o sintético não substitui o português real; caminho gerador fechado | — |
 | **E3.1k** ✅ | **EXP-054 — VLM local nas linhas** ([report](../../experiments/EXP-054-vlm-local-nas-linhas/report.md): Qwen3-VL-4B 87,6 % no autor contra 51,3 % do R1; BRESSAY 19,7 % contra 22,7 %; 23,7 s por linha, pico 4,08 GB) | H1 e H3 refutadas, H2 confirmada: sem professor local para rotular imagens sem transcrição | — |
 | **E3.1l** ✅ | **EXP-057 — modelo de língua na decodificação** ([report](../../experiments/EXP-057-modelo-de-lingua-na-decodificacao/report.md): R1 + feixe + n-gramas de caracteres da Wikipédia; BRESSAY 23,2 % → 15,4 %, autor 51,3 % → 46,5 %, GNHK 14,6 % → 15,9 %) | H1 e H2 confirmadas, H3 refutada: entra na receita só para português | — |
+| **E3.1m** ✅ | **EXP-058 — modelo de língua que não estraga o inglês** ([report](../../experiments/EXP-058-modelo-de-lingua-bilingue/report.md): escolha por linha entre o modelo português e um inglês; BRESSAY 15,4 %, GNHK 14,6 % → 12,3 %, autor 46,7 %; o misto passa, mas dilui os acentos) | H1–H3 confirmadas para os dois candidatos: receita única com a escolha por linha | — |
 | **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |

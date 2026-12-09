@@ -269,6 +269,15 @@ uv run python -m leitorum_di
   nada. H1 e H2 confirmadas, H3 refutada (+1,26 ponto no inglês): **entra na receita só para português** (R1 +
   feixe 8 + L2). Nas 300 linhas do EXP-054, 14,7 % contra 19,7 % do VLM, a ~0,03 s por linha. Licença do L2
   (CC BY-SA) a analisar antes do produto; L1 fica 0,5 ponto atrás.
+- **EXP-058 concluído em 2026-12-09** ([report](./experiments/EXP-058-modelo-de-lingua-bilingue/report.md)):
+  sem treino, um segundo modelo de língua, em inglês (5 milhões de caracteres de introduções da Wikipédia em
+  inglês, CC BY-SA 4.0), e duas formas de juntar as línguas: **S**, cada linha decodificada com o modelo
+  português e com o inglês, ficando a leitura de maior pontuação; **M**, um modelo só com os dois textos. Grade
+  maior (β até 5): o melhor segue α 0,5, β 2, agora no meio. **S: BRESSAY 15,4 % (= P), GNHK 14,6 % → 12,3 %,
+  autor 46,7 % (P 46,5 %)**; M passa também (15,5 / 12,5 / 47,3 %), mas perde acentos (autor 61 % → 70 %). H1–H3
+  confirmadas para os dois; vence S. **Receita única: R1 + feixe 8 + escolha por linha entre L2 e EN, α 0,5,
+  β 2** (substitui o "só para português" do EXP-057), a ~0,055 s por linha. A escolha fica com o inglês em
+  0,75 % das linhas do BRESSAY, 85,6 % do GNHK e 14,5 % do autor. Licença CC BY-SA a analisar antes do produto.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

@@ -48,6 +48,11 @@
 > feito de texto aberto, leva o BRESSAY de 23,2 % a 15,4 % e o autor de 51,3 % a 46,5 %, sem treino nem imagem
 > nova; o inglês perde 1,3 ponto. É o "decodificador próprio" do roadmap MP, agora com medida
 > ([report](../../experiments/EXP-057-modelo-de-lingua-na-decodificacao/report.md)).
+>
+> **EXP-058 (2026-12-09):** com um segundo modelo, em inglês, e a escolha por linha da leitura de maior
+> pontuação, o decodificador vale para as duas línguas: BRESSAY 15,4 %, GNHK 14,6 % → 12,3 %, autor 46,7 %.
+> A regra "só para português" sai; a receita é uma só
+> ([report](../../experiments/EXP-058-modelo-de-lingua-bilingue/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
