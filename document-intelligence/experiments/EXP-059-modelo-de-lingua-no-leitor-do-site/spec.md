@@ -1,7 +1,8 @@
 # EXP-059 — Modelo de língua em domínio público sobre o leitor do site
 
 * **Criado em:** 2026-12-10
-* **Status:** `APPROVED` pelo usuário em 2026-12-10, com o download de texto da §5 ("Aprovo, executar")
+* **Status:** `DONE` em 2026-12-10 ([relatório](./report.md)); aprovado pelo usuário em 2026-12-10, com o
+  download de texto da §5 ("Aprovo, executar")
 * **Origem:**
   * Fase 0 do plano revisto em 2026-12-10, a partir do
     [levantamento técnico](../../docs/replanejamento-0.13/11-estado-tecnico-2026-12-10.md);

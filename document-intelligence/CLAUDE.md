@@ -278,6 +278,16 @@ uv run python -m leitorum_di
   confirmadas para os dois; vence S. **Receita única: R1 + feixe 8 + escolha por linha entre L2 e EN, α 0,5,
   β 2** (substitui o "só para português" do EXP-057), a ~0,055 s por linha. A escolha fica com o inglês em
   0,75 % das linhas do BRESSAY, 85,6 % do GNHK e 14,5 % do autor. Licença CC BY-SA a analisar antes do produto.
+- **EXP-059 concluído em 2026-12-10** ([report](./experiments/EXP-059-modelo-de-lingua-no-leitor-do-site/report.md)):
+  sem treino, o **leitor do site** (PP-OCRv6 small, o ONNX do motor, conferido pelo SHA-256) decodificado com a
+  escolha por linha do EXP-058, mas com texto **só em domínio público**: PTPD (as 291 de 614 páginas do L1 com
+  predefinição de domínio público, 2,2 M de caracteres) e ENPD (Wikisource em inglês, 495 páginas, 3,8 M).
+  Validação em BRESSAY val 500 + GNHK val 500 (nova: linhas do GNHK treino fora da G1; as fotos são todas
+  compartilhadas com a G1). α 0,5, β 3 (borda); nenhuma poda passa na tolerância de 0,3 ponto. **BRESSAY 29,3 %
+  → 21,1 %, GNHK 15,1 % → 12,5 %, autor 57,3 % → 53,4 %**; 289 MB a mais e 1,64 s por página (limites 300 MB e
+  2 s, margem curta). H1–H3 confirmadas: **o Dp vai ao site por uma spec própria do Leitorum** (este experimento
+  não mexeu no motor). A Wikipédia (W) fica 1,2 ponto à frente no BRESSAY e 2,6 no autor. O guloso do ONNX lê
+  0,6 ponto melhor que o C0 em PyTorch no BRESSAY e 1,6 no autor; os números do site são os do ONNX.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
