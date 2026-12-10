@@ -53,6 +53,11 @@
 > pontuação, o decodificador vale para as duas línguas: BRESSAY 15,4 %, GNHK 14,6 % → 12,3 %, autor 46,7 %.
 > A regra "só para português" sai; a receita é uma só
 > ([report](../../experiments/EXP-058-modelo-de-lingua-bilingue/report.md)).
+>
+> **EXP-059 (2026-12-10):** o decodificador também serve ao leitor do site, sem treino e só com texto em domínio
+> público (Wikisource PT e EN): BRESSAY 29,3 % → 21,1 %, GNHK 15,1 % → 12,5 %, autor 57,3 % → 53,4 %, com
+> 289 MB e ~1,6 s por página. Decisão: vai ao site por uma spec própria do Leitorum
+> ([report](../../experiments/EXP-059-modelo-de-lingua-no-leitor-do-site/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
