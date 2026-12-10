@@ -1,6 +1,6 @@
 # Plano: EXP-059 — Modelo de língua em domínio público sobre o leitor do site
 
-**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-10 · **Status:** `APPROVED` (2026-12-10)
+**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-10 · **Status:** `DONE` (2026-12-10, [relatório](./report.md))
 
 ## Contexto técnico
 
