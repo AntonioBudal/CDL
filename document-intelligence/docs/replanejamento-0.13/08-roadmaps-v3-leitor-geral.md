@@ -62,6 +62,11 @@
 > **EXP-060 (2026-12-10):** triplicar o português em domínio público (7,1 M de caracteres) rende só 0,47 ponto
 > no BRESSAY sem poda e nada dentro do orçamento de memória; o motor fica como está. O modelo de língua chegou
 > perto do teto do texto aberto ([report](../../experiments/EXP-060-mais-portugues-em-dominio-publico/report.md)).
+>
+> **EXP-061 (2026-12-11):** o leitor treinado só com dados `APPROVED` (E1, Emuru + GNHK), com o mesmo modelo de
+> língua, fica 0,49 ponto à frente do motor no BRESSAY (a regra pedia 1,0); o motor fica como está. O próximo
+> salto depende de manuscrito em português com licença para produto
+> ([report](../../experiments/EXP-061-leitor-approved-com-modelo-de-lingua/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
