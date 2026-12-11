@@ -288,6 +288,11 @@ uv run python -m leitorum_di
   2 s, margem curta). H1–H3 confirmadas: **o Dp vai ao site por uma spec própria do Leitorum** (este experimento
   não mexeu no motor). A Wikipédia (W) fica 1,2 ponto à frente no BRESSAY e 2,6 no autor. O guloso do ONNX lê
   0,6 ponto melhor que o C0 em PyTorch no BRESSAY e 1,6 no autor; os números do site são os do ONNX.
+- **Feature 124 do Leitorum implementada em 2026-12-10** ([spec](../specs/124-modelo-de-lingua-no-motor/spec.md),
+  aprovada pelo usuário: "Aprovo, no Git"): o Dp do EXP-059 entrou no motor (`leitorum_motor/lm.py`, formato
+  `leitorum-lm/1` em `motor/models/`, exportado por `EXP-059/harness/exportar.py`). Paridade com o experimento
+  em 3.980 de 3.980 linhas (`paridade.py`); +4,6 s e pico 1.518 MB na página sintética de 29 linhas / pior
+  caso; trava de memória do backend 2.304 → 2.560 MB.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

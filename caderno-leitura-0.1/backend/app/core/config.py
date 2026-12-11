@@ -383,9 +383,10 @@ def audit_session_secret() -> tuple[bool, str | None]:
 DIGITIZE_MAX_UPLOAD_BYTES: int = 20 * 1024 * 1024
 DIGITIZE_MAX_PIXELS: int = 40_000_000
 DIGITIZE_TIMEOUT_SECONDS: float = 120.0
-# Pico de memória comprometida do motor (1 205 MB, página sintética de 12 MP ampliada 3×) mais 1 GiB de
-# reserva, arredondado para múltiplo de 256 MB (feature 088).
-DEFAULT_DIGITIZE_MIN_FREE_MB: int = 2304
+# Pico de memória comprometida do motor mais 1 GiB de reserva, arredondado para cima em múltiplos de 256 MB
+# (regra da feature 088). Feature 124: com os modelos de língua, o pico na página sintética de 12 MP ampliada 3×
+# passou de 1 266 MB para 1 518 MB → 2 560 MB (antes 2 304 MB, com o pico de 1 205 MB da 088).
+DEFAULT_DIGITIZE_MIN_FREE_MB: int = 2560
 MOTOR_DIR: Path = BACKEND_DIR.parent / "motor"
 
 

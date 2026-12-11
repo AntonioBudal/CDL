@@ -13,5 +13,28 @@
   "target": 80,
   "merge": { "v_overlap": 0.7, "max_gap": 1.0, "max_angle": 20.0 },
   "right_margin": 640,
-  "low_confidence": 0.75
+  "low_confidence": 0.75,
+  "language_model": {
+    "models": [
+      {
+        "key": "PT",
+        "file": "models/ptpd.lm.gz",
+        "sha256": "37f486c308d64b0b439360db064725d502ac8c2459a751669bc1eea24a53139c",
+        "name": "PTPD (Wikisource em português, domínio público)",
+        "license": "domínio público",
+        "license_status": "VERIFIED"
+      },
+      {
+        "key": "EN",
+        "file": "models/enpd.lm.gz",
+        "sha256": "baa74322c4cd843ef8d23e7d4eb1cc272631dfd4af6dee2b516a87031f364dd6",
+        "name": "ENPD (Wikisource em inglês, domínio público)",
+        "license": "domínio público",
+        "license_status": "VERIFIED"
+      }
+    ],
+    "alpha": 0.5,
+    "beta": 3.0,
+    "width": 8
+  }
 }
