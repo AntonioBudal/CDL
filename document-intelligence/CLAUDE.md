@@ -300,6 +300,12 @@ uv run python -m leitorum_di
   com 192 MB e 1,7 s de carga (Dp: 289 MB, 2,5 s). Sem poda, o texto triplicado rende só 0,47 ponto no BRESSAY
   e passa da memória (368 MB); β 4–5 pioram tudo. O modelo de língua está perto do teto do texto aberto; o
   que separa o site do R1 é o leitor.
+- **EXP-061 concluído em 2026-12-11** ([report](./experiments/EXP-061-leitor-approved-com-modelo-de-lingua/report.md)):
+  o E1 do EXP-056 (só `APPROVED`: Emuru + GNHK) exportado para ONNX (diferença 8e-6) e lido como o site, com o
+  modelo de língua do motor (α 0,3, β 2, na borda). **O motor fica como está:** E1d dá BRESSAY 20,6 % contra
+  21,1 % do Dp (−0,49; a regra pedia −1,0; nenhuma semente passa sozinha), GNHK 11,5 % (12,5 %), autor 51,2 %
+  (53,4 %). Os ganhos do Emuru e do modelo de língua se sobrepõem (1,2 ponto no guloso, 0,5 com o feixe). Com
+  dados abertos e licença limpa, o site está perto do teto; falta manuscrito em português com licença.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

@@ -1,6 +1,6 @@
 # Plano: EXP-061 — Leitor treinado só com dados `APPROVED`, com o modelo de língua do site
 
-**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-11 · **Status:** `APPROVED` (2026-12-11)
+**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-11 · **Status:** `DONE` (2026-12-11, [relatório](./report.md))
 
 ## Contexto técnico
 
