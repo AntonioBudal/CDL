@@ -1,7 +1,7 @@
 # EXP-061 — Leitor treinado só com dados `APPROVED`, com o modelo de língua do site
 
 * **Criado em:** 2026-12-11
-* **Status:** `APPROVED` pelo usuário em 2026-12-11 ("Aprovado")
+* **Status:** `DONE` em 2026-12-11 ([relatório](./report.md)); aprovado pelo usuário em 2026-12-11 ("Aprovado")
 * **Origem:**
   * o [EXP-060](../EXP-060-mais-portugues-em-dominio-publico/report.md) mostrou que o modelo de língua está
     perto do teto que o texto aberto dá; o que separa o site (21,1 % no BRESSAY) do R1 (15,4 %) é o **leitor**;
