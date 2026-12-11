@@ -23,13 +23,31 @@ Pipeline do ADR-008 do subprojeto `document-intelligence/`, promovido sem mudan�
 3. escala automática da página (linhas perto de 80 px);
 4. recorte desentortado;
 5. leitura PP-OCRv6 small com margem de 640 px;
-6. ordem de leitura.
+6. decodificação com **modelo de língua** (feature 124): busca em feixe (8) com um modelo de caracteres em
+   português e outro em inglês, ficando, linha a linha, a leitura de maior pontuação;
+7. ordem de leitura.
 
 Não há correção lexical. Na validação da feature 086, o motor produziu **o mesmo texto em 100 % das 458 linhas**
 das 15 páginas do EXP-022. Levou ~7 s por página com os modelos carregados e ~12 s contando o carregamento.
 
-**Qualidade:** em manuscrito português, este leitor erra cerca de 1 em cada 4 caracteres. O texto é sempre
-apresentado como rascunho a revisar.
+**Qualidade:** em manuscrito português, este leitor erra cerca de 1 em cada 4 caracteres pela leitura gulosa
+(BRESSAY, 2.000 linhas: 29,3 %) e cerca de 1 em cada 5 com o modelo de língua (21,1 %); em inglês fotografado,
+15,1 % → 12,5 % (EXP-059 do `document-intelligence/`). O texto é sempre apresentado como rascunho a revisar.
+
+## Modelo de língua (feature 124)
+
+* **Arquivos:** `models/ptpd.lm.gz` e `models/enpd.lm.gz`, formato `leitorum-lm/1` (texto UTF-8 em gzip:
+  cabeçalho e uma linha `n-grama<TAB>contagem` por n-grama; sem pickle nem código), conferidos por SHA-256
+  como os ONNX. Procedência em `models/leitorum-lm-procedencia.json`: título, revisão e marca de licença de
+  cada página usada, sem o texto.
+* **Texto:** só domínio público, do Wikisource em português (291 páginas, 2,2 M de caracteres) e em inglês
+  (495 páginas, 3,8 M), filtrado pelas marcas de licença de cada página ou obra.
+* **Parâmetros:** α 0,5, β 3, feixe 8 (`config.json`, bloco `language_model`), escolhidos na validação do
+  EXP-059. Mudá-los pede outra medida no `document-intelligence/`.
+* **Confiança:** continua a do caminho guloso, para o limiar `low_confidence` não mudar de calibração.
+* **Desligar:** tirar o bloco `language_model` do `config.json`; a leitura volta a ser a gulosa.
+* **Regenerar:** `document-intelligence/experiments/EXP-059-…/harness/exportar.py` grava os mesmos arquivos
+  (o gzip sai sem data, então o SHA-256 se repete).
 
 ## Linha de comando
 
@@ -46,6 +64,9 @@ Contrato completo em `specs/086-digitalizar-caderno-estudo/contracts/motor-cli.c
 2. Em `config.json`, atualize `reader.file`, `reader.sha256`, `reader.name`, `reader.license` e
    `reader.license_status`.
 3. Ajuste `low_confidence` se o novo leitor tiver outra escala de confiança.
+4. Os modelos de língua valem para o alfabeto do leitor (18.710 símbolos). Com outro alfabeto, o motor
+   recusa a leitura por integridade: exporte os modelos de novo ou tire o bloco `language_model`. α e β
+   também foram escolhidos para este leitor.
 
 Frontend e API não mudam.
 

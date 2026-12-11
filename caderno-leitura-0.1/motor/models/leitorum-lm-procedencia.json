@@ -1,0 +1,6173 @@
+{
+ "formato": "leitorum-lm/1",
+ "origem": "document-intelligence EXP-059 (2026-12-10)",
+ "licenca": "domínio público (marcas de licença do Wikisource por página ou obra-mãe)",
+ "modelos": {
+  "ptpd.lm.gz": {
+   "nome": "PTPD",
+   "fonte": "https://pt.wikisource.org",
+   "sha256": "37f486c308d64b0b439360db064725d502ac8c2459a751669bc1eea24a53139c",
+   "ordem": 6,
+   "ngramas": 640282,
+   "paginas": [
+    {
+     "titulo": "Bom Crioulo/VI",
+     "revisao": 508198,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1888/XXIII",
+     "revisao": 110712,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/I Samuel/XXVIII",
+     "revisao": 197713,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/V/XIX",
+     "revisao": 249132,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Castelo Perigoso/XXI",
+     "revisao": 48303,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Galeria dos Brasileiros Ilustres/Barão de Sumi",
+     "revisao": 81614,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Dom Quixote/I/IX",
+     "revisao": 257303,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Senhora/Posse/I",
+     "revisao": 25662,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/I/IV",
+     "revisao": 46236,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Homem/XVII",
+     "revisao": 46631,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/CLXV",
+     "revisao": 114716,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Os Noivos",
+     "revisao": 116043,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1888/XVII",
+     "revisao": 110706,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Normalista/X",
+     "revisao": 251301,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Esqueleto (Victor Leal)/I",
+     "revisao": 252795,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Divina Comédia (Xavier Pinheiro)/grafia atualizada/Paraíso/II",
+     "revisao": 450839,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Afilhada/I",
+     "revisao": 418977,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Samuel/VI",
+     "revisao": 197638,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Isaías/XVI",
+     "revisao": 195040,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Resumo do que se depreende pelos depoimentos das testemunhas da devassa e mais diligências da Alçada, a respeito do Governador que foi desta Ilha da Madeira, António Manuel de Noronha",
+     "revisao": 471926,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/LXXXIV",
+     "revisao": 51173,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Viagens na Minha Terra (grafia de 1943)/XXXVIII",
+     "revisao": 425279,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/XLVII",
+     "revisao": 66935,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Nova Viagem à Lua",
+     "revisao": 116063,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Lei Orgânica do Município de Itamari",
+     "revisao": 414797,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Anais da Ilha Terceira/I/XXI",
+     "revisao": 42281,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Gênesis/I",
+     "revisao": 391730,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Hamlet: drama em cinco actos/Acto segundo",
+     "revisao": 213891,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Divina Comédia (Xavier Pinheiro)/grafia atualizada/Paraíso/XXXIII",
+     "revisao": 450901,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/XVI",
+     "revisao": 49208,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Três exércitos",
+     "revisao": 414178,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Divina Comédia (Xavier Pinheiro)/grafia atualizada/Paraíso/XIII",
+     "revisao": 450861,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Mattos, Malta ou Matta?/XI",
+     "revisao": 56384,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Decreto Legislativo da Assembleia Legislativa do Estado do Rio de Janeiro 5 de 1983",
+     "revisao": 183161,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "A Mandinga/VIII",
+     "revisao": 43438,
+     "licenca": [
+      "Categoria:Obras que entraram em domínio público pela lei 5988 de 1973",
+      "Predefinição:PD-old-60-BR"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1889/X",
+     "revisao": 110828,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Juízes/XX",
+     "revisao": 197673,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/IV/XXIX",
+     "revisao": 249100,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/LXXXIII",
+     "revisao": 114832,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Os Sertões/Expedição Moreira César/VI",
+     "revisao": 33435,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Uma Lágrima de Mulher/II/VI",
+     "revisao": 48660,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Artigo de Euclides da Cunha de 19 de março de 1892",
+     "revisao": 239587,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Vaqueano/XXIII",
+     "revisao": 251107,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CLXXX",
+     "revisao": 49512,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Piolho Viajante/L",
+     "revisao": 48003,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Uma Lágrima de Mulher/III/XII",
+     "revisao": 48679,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Coríntios/V",
+     "revisao": 197110,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/IV",
+     "revisao": 333225,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Oseias/VIII",
+     "revisao": 196844,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O moço loiro/XXVII",
+     "revisao": 46513,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Os Retirantes/II/I",
+     "revisao": 251185,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Dom Quixote/I/LI",
+     "revisao": 553613,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Triste Fim de Policarpo Quaresma/III/II",
+     "revisao": 338726,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/XXII",
+     "revisao": 198195,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Josué/XV",
+     "revisao": 471488,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Mistério do Natal/VI",
+     "revisao": 250569,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Piolho Viajante/LVI",
+     "revisao": 48009,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCCXXVII",
+     "revisao": 49357,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Piolho Viajante/LXII",
+     "revisao": 48049,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/XLIII",
+     "revisao": 49217,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CXCII",
+     "revisao": 49529,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/VII",
+     "revisao": 317396,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Lágrimas Abençoadas/III/X",
+     "revisao": 77074,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Levítico/XI",
+     "revisao": 447128,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Sofonias/I",
+     "revisao": 196888,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "As Pupilas do Senhor Reitor/XXXVII",
+     "revisao": 248982,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Ageu/II",
+     "revisao": 196956,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Mateus/XVIII",
+     "revisao": 545089,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Jó/XXXII",
+     "revisao": 197932,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Samuel/XXIV",
+     "revisao": 197652,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CLIX",
+     "revisao": 49487,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Histórias maravilhosas da tradição popular portuguesa/História das três meninas da torre",
+     "revisao": 565555,
+     "licenca": [
+      "Predefinição:PD-old-70"
+     ]
+    },
+    {
+     "titulo": "Artigo de Euclides da Cunha de 6 de setembro de 1897",
+     "revisao": 239606,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/V",
+     "revisao": 333230,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Anais da Ilha Terceira/Parecer",
+     "revisao": 35015,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Uma Lágrima de Mulher/I/II",
+     "revisao": 48637,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/CCCXXXVIII",
+     "revisao": 67233,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "O Crédito/V",
+     "revisao": 116607,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/CI",
+     "revisao": 198266,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/CLXII",
+     "revisao": 114712,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/I Samuel/XXV",
+     "revisao": 197710,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Isaías/LI",
+     "revisao": 195095,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Música do Parnaso/Licenças do Santo Ofício",
+     "revisao": 76348,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Viagens na Minha Terra (grafia de 1943)/XXIX",
+     "revisao": 180988,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/LXXXI",
+     "revisao": 198305,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Decreto Legislativo da Assembleia Legislativa do Estado do Rio de Janeiro 115 de 1978",
+     "revisao": 182334,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Decreto Legislativo da Assembleia Legislativa do Estado do Rio de Janeiro 117 de 1978",
+     "revisao": 182787,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Samuel/XVI",
+     "revisao": 197644,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/IV/XX",
+     "revisao": 249091,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Morte do Lidador/IX",
+     "revisao": 49763,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/CXXVIII",
+     "revisao": 221456,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CXCIII",
+     "revisao": 51088,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Ciganinha/XII",
+     "revisao": 252659,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Lágrimas Abençoadas/I/XIV",
+     "revisao": 77030,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Decreto do Presidente da República 1 de 2000",
+     "revisao": 394946,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Hebreus/III",
+     "revisao": 196825,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Os Sertões/Últimos Dias/VII",
+     "revisao": 41002,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1888/XXVI",
+     "revisao": 110715,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Neemias/VIII",
+     "revisao": 197507,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Constituição de 1947 do estado do Rio Grande do Sul/Título I, Capítulo III",
+     "revisao": 414064,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/XLV",
+     "revisao": 213372,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Divina Comédia (Xavier Pinheiro)/grafia atualizada/Inferno/XXI",
+     "revisao": 450807,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Inquéritos policiais",
+     "revisao": 414190,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Último Concerto/II",
+     "revisao": 48411,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Piolho Viajante/XVI",
+     "revisao": 47969,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/II/XV",
+     "revisao": 46263,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCLXXIX",
+     "revisao": 49412,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/CCXCVIII",
+     "revisao": 67193,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Resolução do IBGE 05 de 2002/Alagoas",
+     "revisao": 82468,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Mattheus/XV",
+     "revisao": 237908,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/III/XV",
+     "revisao": 249059,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O caso da viúva/I",
+     "revisao": 272578,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/LX",
+     "revisao": 114809,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1889/XXXVII",
+     "revisao": 110855,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/XLVII",
+     "revisao": 49212,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Marcos/III",
+     "revisao": 460088,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/V/III",
+     "revisao": 333233,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Dom Quixote/I/XXXI",
+     "revisao": 257343,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1889/XLII",
+     "revisao": 110861,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/VI/II",
+     "revisao": 333236,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CXIII",
+     "revisao": 51097,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/I Samuel/II",
+     "revisao": 197689,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O caso da viúva/IV",
+     "revisao": 272582,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Breve e verdadeira demonstração dos princípios e progressos do Governo que João António de Sá Pereira fez na Ilha da Madeira",
+     "revisao": 472150,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/II/XX",
+     "revisao": 46268,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Castelo Perigoso/LXIV",
+     "revisao": 229113,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Retirada da Laguna/XVII",
+     "revisao": 50492,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/LI",
+     "revisao": 66939,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Lucas/VIII",
+     "revisao": 197445,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Lei Municipal do Rio de Janeiro 4817 de 2008",
+     "revisao": 113917,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Esdras/VIII",
+     "revisao": 197535,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/V/VIII",
+     "revisao": 249121,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/V/XVI",
+     "revisao": 249129,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Vaqueano/XI",
+     "revisao": 251095,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCXL",
+     "revisao": 49449,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Abóbada",
+     "revisao": 67324,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Cartas de Nietzsche/1886",
+     "revisao": 272627,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Dom Quixote/I/XXII",
+     "revisao": 257334,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "As Pupilas do Senhor Reitor/XXIX",
+     "revisao": 248974,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CLXI",
+     "revisao": 49493,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tratado da Terra do Brasil/I/II",
+     "revisao": 443932,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Os Filhos do Padre Anselmo/XII",
+     "revisao": 85168,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/IV/V",
+     "revisao": 249075,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Filomena Borges",
+     "revisao": 46640,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Crime do Padre Amaro/Prefácio da Segunda Edição",
+     "revisao": 526374,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A mão e a luva/XIII",
+     "revisao": 337969,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CLXXXII",
+     "revisao": 51072,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Dama do Pé-de-Cabra/III/VI",
+     "revisao": 48628,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/XXX",
+     "revisao": 51225,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/XVIII",
+     "revisao": 198191,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CII",
+     "revisao": 49478,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Cemitério dos Vivos/I/III",
+     "revisao": 76258,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Ezequiel/XI",
+     "revisao": 195216,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/LII",
+     "revisao": 51141,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/IV/XVIII",
+     "revisao": 46329,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Último Concerto/VIII",
+     "revisao": 48417,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CCX",
+     "revisao": 51027,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/IV/IX",
+     "revisao": 249079,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/CVI",
+     "revisao": 114741,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Lei Orgânica do Município de Campo Mourão/Título II",
+     "revisao": 414777,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/VIII",
+     "revisao": 51183,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/XL",
+     "revisao": 51201,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Demônios (Aluísio Azevedo)/V",
+     "revisao": 345845,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Lágrimas Abençoadas/III/XI",
+     "revisao": 77075,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/I Crônicas/I",
+     "revisao": 197823,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Senhora/Posse/IX",
+     "revisao": 25667,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Uma Lágrima de Mulher/III/II",
+     "revisao": 48669,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Movimento da Independência/XV",
+     "revisao": 77478,
+     "licenca": [
+      "Categoria:Obras que entraram em domínio público pela lei 5988 de 1973",
+      "Predefinição:PD-old-60-BR"
+     ]
+    },
+    {
+     "titulo": "Tentação (Adolfo Caminha)/IV",
+     "revisao": 325874,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/IV/XXVI",
+     "revisao": 46337,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Movimento da Independência/X",
+     "revisao": 74145,
+     "licenca": [
+      "Categoria:Obras que entraram em domínio público pela lei 5988 de 1973",
+      "Predefinição:PD-old-60-BR"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/LIV",
+     "revisao": 67331,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/III/XIII",
+     "revisao": 249057,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Memória sobre a ilha Terceira/II/III",
+     "revisao": 348640,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Fé (artigo)",
+     "revisao": 414211,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Lei nº 8.987, de 13 de fevereiro de 1995/XII",
+     "revisao": 568507,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Castelo Perigoso/XXXV",
+     "revisao": 48318,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Lei Municipal de Jacareí 639 de 1961",
+     "revisao": 229488,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "O Coruja/II/VI",
+     "revisao": 316567,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/XVII",
+     "revisao": 49207,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CXLIX",
+     "revisao": 51105,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Profissão de Jacques Pedreira",
+     "revisao": 45391,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Divina Comédia (Xavier Pinheiro)/grafia atualizada/Paraíso/XVIII",
+     "revisao": 450873,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Decreto Legislativo da Assembleia Legislativa do Estado do Rio de Janeiro 113 de 1978",
+     "revisao": 182329,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Histórias maravilhosas da tradição popular portuguesa/O bom serviço recompensado",
+     "revisao": 561108,
+     "licenca": [
+      "Predefinição:PD-old-70"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/XCI",
+     "revisao": 218221,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida do Padre José de Anchieta/I/XIII",
+     "revisao": 59784,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Coríntios/VIII",
+     "revisao": 197113,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/CVII",
+     "revisao": 220553,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Harpa do Crente/V",
+     "revisao": 84522,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Êxodo/XVI",
+     "revisao": 392302,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Os Sertões/Expedição Moreira César/V",
+     "revisao": 33434,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCLIX",
+     "revisao": 49392,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Mattheus/XXI",
+     "revisao": 237914,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/CXVII",
+     "revisao": 220814,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/XCVIII",
+     "revisao": 114854,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CXXVI",
+     "revisao": 51121,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/II Crônicas/VI",
+     "revisao": 197725,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Mistério do Natal/XXII",
+     "revisao": 250587,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/I/VII",
+     "revisao": 46239,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Coruja/III/VI",
+     "revisao": 317022,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Dívida",
+     "revisao": 204053,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Retirada da Laguna/II",
+     "revisao": 50477,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Normalista/II",
+     "revisao": 251292,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/VI",
+     "revisao": 49239,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/LVII",
+     "revisao": 49272,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCLXXVII",
+     "revisao": 49416,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Dom Quixote/II/XLVII",
+     "revisao": 257398,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/XXI",
+     "revisao": 51216,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/I Reis/XVIII",
+     "revisao": 197574,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Genesis/XXXIII",
+     "revisao": 196972,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "A Pulseira de Ferro/X",
+     "revisao": 250631,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/CXXVI",
+     "revisao": 114781,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Último Concerto/X",
+     "revisao": 48420,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Numa e a Ninfa/I",
+     "revisao": 73272,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/XX",
+     "revisao": 114875,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Ensaio Acerca das Mulheres",
+     "revisao": 456578,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Produções satíricas e bocageanas de Bernardo de Guimarães",
+     "revisao": 259297,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/XLII",
+     "revisao": 211181,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Senhora/Posse/III",
+     "revisao": 25665,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CCCXLI",
+     "revisao": 49336,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Josué/XIX",
+     "revisao": 472358,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "No País dos Ianques/VII",
+     "revisao": 250542,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Serpente de Bronze",
+     "revisao": 465394,
+     "licenca": [
+      "Categoria:Obras que entraram em domínio público pela lei 5988 de 1973",
+      "Predefinição:DP-2",
+      "Predefinição:PD-old-60-BR"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/CXL",
+     "revisao": 198307,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "História do Brasil (Frei Vicente do Salvador)/I/IV",
+     "revisao": 249012,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/CXLI",
+     "revisao": 221541,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Senhora/Quitação/VIII",
+     "revisao": 25679,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Bom Crioulo/VII",
+     "revisao": 554131,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Homem/VI",
+     "revisao": 46619,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Jó/XXV",
+     "revisao": 197947,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Constituição de 1967 da República Federativa do Brasil/Título II/I",
+     "revisao": 418199,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/III/V/II",
+     "revisao": 568043,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CLIII",
+     "revisao": 49485,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/CCLXXXVI",
+     "revisao": 67181,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Viagens na Minha Terra (grafia de 1943)/III",
+     "revisao": 112933,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/IV/VI",
+     "revisao": 46317,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Levítico/V",
+     "revisao": 395228,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/CLXV",
+     "revisao": 49498,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/CLXXXVII",
+     "revisao": 67082,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Lei Federal do Brasil 11310 de 2006",
+     "revisao": 393576,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Mattheus/II",
+     "revisao": 195837,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "Os Retirantes/I/XIII",
+     "revisao": 251175,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/CXXXI",
+     "revisao": 198318,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Genesis/XXIII",
+     "revisao": 195825,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "O Piolho Viajante/XV",
+     "revisao": 47968,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Luxo e Vaidade/I",
+     "revisao": 116035,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Decreto Legislativo da Assembleia Legislativa do Estado do Rio de Janeiro 106 de 1978",
+     "revisao": 182310,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "História da Origem e Estabelecimento da Inquisição em Portugal (grafia atualizada-a)/Tomo II",
+     "revisao": 230273,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/CXXIV",
+     "revisao": 114778,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Castelo Perigoso/LXV",
+     "revisao": 48275,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CLXXIX",
+     "revisao": 51065,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "A Luneta Mágica/III/VII",
+     "revisao": 46306,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/C",
+     "revisao": 198265,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Dom Casmurro/LXXIII",
+     "revisao": 217183,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "A Mandinga/XIII",
+     "revisao": 43433,
+     "licenca": [
+      "Categoria:Obras que entraram em domínio público pela lei 5988 de 1973",
+      "Predefinição:PD-old-60-BR"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Efésios/V",
+     "revisao": 196923,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/LXXXVII",
+     "revisao": 114837,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Cantigas de Santa Maria/CCCXVII",
+     "revisao": 67212,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "A Harpa do Crente/III",
+     "revisao": 84511,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Atos/XI",
+     "revisao": 197479,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Jó/VII",
+     "revisao": 197914,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Eclesiastes/XII",
+     "revisao": 197035,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Oseias/I",
+     "revisao": 196837,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Decreto Federal do Brasil 6583 de 2008",
+     "revisao": 394941,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Apocalipse/XXI",
+     "revisao": 189912,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Lei Estadual da Bahia 12911 de 2013",
+     "revisao": 253784,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/XXXV",
+     "revisao": 114891,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Girândola de Amores/XVI",
+     "revisao": 45523,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/LXIX",
+     "revisao": 51154,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Memorial de Aires/1889/V",
+     "revisao": 110823,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Quincas Borba/LII",
+     "revisao": 114801,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Último Concerto/I",
+     "revisao": 48410,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "O Brasil Anedótico/XXV",
+     "revisao": 49199,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "João Ferreira de Almeida (1819)/Exodo",
+     "revisao": 220827,
+     "licenca": [
+      "Predefinição:DP-4"
+     ]
+    },
+    {
+     "titulo": "As Minas de Prata/III/I",
+     "revisao": 227564,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Literatura e Civilização em Portugal",
+     "revisao": 308874,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Vida Urbana",
+     "revisao": 314858,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Os Retirantes/III/IX",
+     "revisao": 251205,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/XLIV",
+     "revisao": 198205,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Salmos/CXLV",
+     "revisao": 198312,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CXXXII",
+     "revisao": 51126,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Lágrimas Abençoadas/III/XXVIII",
+     "revisao": 77092,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Histórias maravilhosas da tradição popular portuguesa/A menina fadada",
+     "revisao": 560261,
+     "licenca": [
+      "Predefinição:PD-old-70"
+     ]
+    },
+    {
+     "titulo": "Vida e Feitos D' El-Rey Dom João Segundo/CCXV",
+     "revisao": 51032,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Mateus/XXIII",
+     "revisao": 196998,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "Anais da Ilha Terceira/Aceitação",
+     "revisao": 78725,
+     "licenca": [
+      "Predefinição:DP-3"
+     ]
+    },
+    {
+     "titulo": "Lei Municipal do Rio de Janeiro 4917 de 2008",
+     "revisao": 344091,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    },
+    {
+     "titulo": "Tradução Brasileira da Bíblia/Apocalipse/XVII",
+     "revisao": 189908,
+     "licenca": [
+      "Predefinição:DP-1"
+     ]
+    },
+    {
+     "titulo": "A Pulseira de Ferro/VI",
+     "revisao": 250627,
+     "licenca": [
+      "Predefinição:DP-2"
+     ]
+    },
+    {
+     "titulo": "Constituição do Brasil de 1988 (2015)/III/VI",
+     "revisao": 333222,
+     "licenca": [
+      "Predefinição:DP-5"
+     ]
+    }
+   ]
+  },
+  "enpd.lm.gz": {
+   "nome": "ENPD",
+   "fonte": "https://en.wikisource.org",
+   "sha256": "baa74322c4cd843ef8d23e7d4eb1cc272631dfd4af6dee2b516a87031f364dd6",
+   "ordem": 6,
+   "ngramas": 1061212,
+   "paginas": [
+    {
+     "titulo": "The Navassa Island Riot/The Trial",
+     "revisao": 15457591,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Three Musketeers/Chapter 9",
+     "revisao": 13899200,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 5644",
+     "revisao": 3911462,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Charge of the Heavy Brigade",
+     "revisao": 13911900,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Fraternal Correction",
+     "revisao": 4396461,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Harper's Weekly/The Forestry Problem",
+     "revisao": 15305667,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Appletons' Cyclopædia of American Biography/Kobbé, William August",
+     "revisao": 12349565,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Jack and Jill (Alcott)/Chapter XVI.",
+     "revisao": 9035956,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Public Law 110-7",
+     "revisao": 13836182,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "America's Best Comics/22",
+     "revisao": 11261678,
+     "licenca": [
+      "Category:PD-US-no-renewal",
+      "Template:PD-US-no-renewal"
+     ]
+    },
+    {
+     "titulo": "Tragedy of an Elderly Gentleman: A.D. 3000/Act II",
+     "revisao": 12652363,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Black Cat/'Le Bretagne'",
+     "revisao": 13828976,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4688",
+     "revisao": 11577252,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Burdwan, Maharaja of; H.H. Sir Bija Chand Mahtab",
+     "revisao": 10962060,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Prince and Betty/Chapter 23",
+     "revisao": 5406054,
+     "licenca": [
+      "Category:PD-old-50-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Hunter, John Mark Somers",
+     "revisao": 10941938,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Archdiocese of Port-au-Prince",
+     "revisao": 4915812,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Reality of This Crisis",
+     "revisao": 5524746,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 12670",
+     "revisao": 1884931,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4912",
+     "revisao": 11574432,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "White-Jacket/Chapter LXXXIX",
+     "revisao": 3793954,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "How Six Men Got On in the World",
+     "revisao": 13846010,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Tolstoy letter to Ilia 3",
+     "revisao": 15879880,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Menorah Journal/Volume 17/November 1929",
+     "revisao": 14954498,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Wine",
+     "revisao": 759646,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Kosrae State Code/Title 8",
+     "revisao": 11646056,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Proclamation 7843",
+     "revisao": 11572105,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Hudson Observer/1921/Moynahan Tells Of Attack Made On Him By Gang",
+     "revisao": 14886846,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Charter of the Organization of African Unity",
+     "revisao": 13853759,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Simplicianus, St., bp. of Milan",
+     "revisao": 2212077,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Bunbury, Cecil Edward Francis",
+     "revisao": 10942889,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Review of Combatant Status Review Tribunal for Detainee ISN 766",
+     "revisao": 15747148,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Greyfriar's Bobby/Chapter VII",
+     "revisao": 3749063,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/P",
+     "revisao": 16269701,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Ancient Diocese of Chester (Cestrensis)",
+     "revisao": 9948417,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Mamertine Prison",
+     "revisao": 4398398,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/Prescott, Oliver",
+     "revisao": 11215131,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "Tomtom Tragedy",
+     "revisao": 14565496,
+     "licenca": [
+      "Category:PD-US-no-renewal",
+      "Template:PD-US-no renewal",
+      "Template:PD-US-no-renewal"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Son of God",
+     "revisao": 758867,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 667",
+     "revisao": 13894532,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Oregon Historical Quarterly/Volume 27/An Interview with the Late Hon. Binger Hermann of December 1, 1925",
+     "revisao": 16530117,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Gabriel Sionita",
+     "revisao": 4652501,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Great Events by Famous Historians/Volume 1/Theseus Founds Athens",
+     "revisao": 12439502,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Kinetic Theories of Gravitation/General Conclusions",
+     "revisao": 12778270,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Vice President Kamala Harris Statement on the Passing of Vice President Walter Mondale",
+     "revisao": 11207698,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Jean Dardel",
+     "revisao": 4448740,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Presidential Radio Address - 19 July 2008",
+     "revisao": 5219150,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Amorites",
+     "revisao": 1111175,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Olshausen, Theodor",
+     "revisao": 2191431,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Brefeld, Oskar",
+     "revisao": 3527604,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Finland, Grand Duchy of",
+     "revisao": 10546429,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Chesed",
+     "revisao": 4305636,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Rhymes of a Rolling Stone/Barb-Wire Bill",
+     "revisao": 4002357,
+     "licenca": [
+      "Category:PD-old-60-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Marvelous Land of Oz/Chapter 4",
+     "revisao": 5049296,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Roxana, The Fortunate Mistress/Chapter XVII",
+     "revisao": 3770392,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Social Security Number Fraud Prevention Act of 2017",
+     "revisao": 13839128,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "After the Storm (Arthur)/Chapter VI",
+     "revisao": 15848459,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Germination",
+     "revisao": 5523697,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Frontier Health and Quarantine Law of the People's Republic of China (1986)",
+     "revisao": 12446712,
+     "licenca": [
+      "Category:PD-CN",
+      "Template:PD-CN",
+      "Template:PD-PRC-exempt"
+     ]
+    },
+    {
+     "titulo": "Windsor Magazine/Volume 41/The Planter",
+     "revisao": 15913213,
+     "licenca": [
+      "Category:PD-old-70-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Lunette",
+     "revisao": 4610692,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Cup",
+     "revisao": 4305706,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Americanization of Edward Bok/Chapter 16",
+     "revisao": 3761618,
+     "licenca": [
+      "Category:PD-old-95-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Glen, Hon’ble Mr. Robert",
+     "revisao": 10942149,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 671",
+     "revisao": 13893417,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "The Huge Hunter/Chapter XII",
+     "revisao": 6831860,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Letter to Mary Boatman",
+     "revisao": 12773229,
+     "licenca": [
+      "Category:PD-CaliforniaGov",
+      "Template:PD-CaliforniaGov"
+     ]
+    },
+    {
+     "titulo": "The Todas",
+     "revisao": 14783087,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Results and Prospects/The Proletariat in Power and the Peasantry",
+     "revisao": 11339800,
+     "licenca": [
+      "Category:PD-US",
+      "Category:PD-anon-US",
+      "Template:PD-US",
+      "Template:PD-anon-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Statement by President Joe Biden on Emergency Use Authorization of the Johnson & Johnson COVID-19 Vaccine",
+     "revisao": 10968377,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Cast Upon the Breakers/Chapter XXXI",
+     "revisao": 3752880,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Dodgson, Charles Lutwidge",
+     "revisao": 4854087,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Boats of the Glen Carrig/Chapter 4",
+     "revisao": 3762276,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Shelterers in Wapping, Stepney, etc. Act 1724",
+     "revisao": 15738430,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Hierocles of Alexandria, a philosopher",
+     "revisao": 12648389,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "What's Wrong with the World/Chapter3.1",
+     "revisao": 1045651,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Crimson",
+     "revisao": 4305921,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Hunolt Sermons/Volume 1/Sermon 33",
+     "revisao": 12431402,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 690",
+     "revisao": 1877420,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/St. Edmund the Martyr",
+     "revisao": 4607944,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Message to the Hajj Pilgrims",
+     "revisao": 10865091,
+     "licenca": [
+      "Category:PD-Iran",
+      "Template:PD-Iran"
+     ]
+    },
+    {
+     "titulo": "Puerto Rico Federal Relations Act of 1950",
+     "revisao": 15747466,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Higher Learning In America: A Memorandum On the Conduct of Universities By Business Men/Chapter 1 II",
+     "revisao": 3814608,
+     "licenca": [
+      "Category:PD-old-96-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Legion of Merit - John McCain",
+     "revisao": 11448336,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Posthumous Memoirs of Talaat Pasha/Trying to avoid war",
+     "revisao": 6727199,
+     "licenca": [
+      "Category:PD-US",
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Yawcob Strauss and Other Poems/Dot Leedle Loweeza",
+     "revisao": 12442714,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/The Birthday Honours, 1915",
+     "revisao": 10940077,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Mozzetta",
+     "revisao": 4398769,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Short Biographical Dictionary of English Literature/Tennyson, Alfred, 1st Lord",
+     "revisao": 16325797,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Greek and Roman Biography and Mythology/Leonidas II.",
+     "revisao": 12469207,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Eusebius of Nicomedia",
+     "revisao": 4608797,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "In Search of the Castaways; or Captain Grant's Children/Chapter II",
+     "revisao": 3785365,
+     "licenca": [
+      "Category:PD-old",
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Greek and Roman Biography and Mythology/Tubulus 1.",
+     "revisao": 3618896,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Henry Weedall",
+     "revisao": 4448599,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Pennington, James Burn",
+     "revisao": 10940244,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Mutsuhito",
+     "revisao": 16093656,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Kloss, Georg Burkhard Franz",
+     "revisao": 2074867,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Zoological Illustrations/VolI-Pl58",
+     "revisao": 13904390,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "It sifts from Leaden Sieves—",
+     "revisao": 15200485,
+     "licenca": [
+      "Category:PD-old"
+     ]
+    },
+    {
+     "titulo": "United States Reports/Volume 68",
+     "revisao": 13889506,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Eyre, Edward",
+     "revisao": 4391473,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Nine-Power Treaty",
+     "revisao": 14596122,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Book of Daniel",
+     "revisao": 4394371,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Old Colony",
+     "revisao": 4914138,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Bird Book/Auks, Murres and Puffins",
+     "revisao": 14573054,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Adams, Brooks",
+     "revisao": 3031657,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Diocese of Como",
+     "revisao": 4919470,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Bendavid, Lazarus",
+     "revisao": 2505038,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Statement from President Joe Biden, 2025-01-20 A",
+     "revisao": 14805969,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Doctor’s Dilemma/Doubtful Character Borne by the Medical Profession",
+     "revisao": 3798433,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "From Peril to Progress",
+     "revisao": 3825388,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/Charles City",
+     "revisao": 10138274,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The Eight Strokes of the Clock/I",
+     "revisao": 3815717,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Black",
+     "revisao": 4306299,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "High from the earth I heard a bird",
+     "revisao": 15314188,
+     "licenca": [
+      "Category:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4853",
+     "revisao": 11574321,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Girl from Farris's/Chapter IV",
+     "revisao": 3765370,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Martin",
+     "revisao": 4654028,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Schmidt, Erich",
+     "revisao": 1965458,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Ordinance, together with Rules and Directions concerning Suspension from the Sacrament of the Lords Supper in cases of Ignorance and Scandall",
+     "revisao": 15718728,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Feast of the Most Holy Redeemer",
+     "revisao": 4451081,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Short Biographical Dictionary of English Literature/Murphy, Arthur",
+     "revisao": 1640806,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Executive Order 3255",
+     "revisao": 12440735,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Beach Plants",
+     "revisao": 4309625,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 1484",
+     "revisao": 13892501,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Lorna Doone/Chapter 28",
+     "revisao": 7354960,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Eugénie Grandet/Chapter XI",
+     "revisao": 3805464,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "What's Wrong with the World",
+     "revisao": 15484415,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Omoo/Chapter XXXI",
+     "revisao": 3754272,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Times/1941/Obituary/Frederick Sydney Parry",
+     "revisao": 13869045,
+     "licenca": [
+      "Category:PD-anon-80-1996",
+      "Template:PD-anon-1996"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Beck, Johann Tobias",
+     "revisao": 1971411,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Letter From the President to the Speaker of the House of Representatives and the President Pro Tempore of the Senate Regarding the War Powers Resolution",
+     "revisao": 12471046,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Cædmon's Hymn (Moore Bede)",
+     "revisao": 7235070,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Peter Aloys Gratz",
+     "revisao": 4399217,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "My Life and Work/8",
+     "revisao": 11261586,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Declaration from the Poor oppressed People of England",
+     "revisao": 10901426,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Fanny's First Play/Preface",
+     "revisao": 3798029,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Jacques Lemercier",
+     "revisao": 13588798,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Betty Bethune",
+     "revisao": 12682677,
+     "licenca": [
+      "Category:PD-old-99-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Presidential Radio Address - 16 July 2005",
+     "revisao": 4053962,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Consolidated Security, Disaster Assistance, and Continuing Appropriations Act, 2009/Division A",
+     "revisao": 1243721,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/Tennessee",
+     "revisao": 12462496,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Wright, Elizur",
+     "revisao": 16272704,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Letter to George Washington - May 28th, 1781",
+     "revisao": 13926416,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Administrative Instruction ST/AI/189",
+     "revisao": 16429987,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "A Dynamical Theory of the Electromagnetic Field",
+     "revisao": 11356624,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Improvement of the Mind/Life of the Author.",
+     "revisao": 4489167,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Steinheil, Louis Charles August",
+     "revisao": 2936693,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/South Bend",
+     "revisao": 4586165,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Roscelin",
+     "revisao": 4400021,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Dot and the Kangaroo/Chapter XIII",
+     "revisao": 3785083,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Murarman, Raja of; Bhagawathi Bakshh Singh",
+     "revisao": 10958925,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6867",
+     "revisao": 11572826,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Coterill, Cecil Bernard",
+     "revisao": 10942689,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Remarks by President Biden Marking the 150 Millionth COVID-19 Vaccine Shot",
+     "revisao": 11166992,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Local musician petitioning for a copyright law to protect songwriters",
+     "revisao": 14256736,
+     "licenca": [
+      "Category:PD-American Samoa",
+      "Template:PD-American Samoa"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6869",
+     "revisao": 11572770,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Ignace-Gaston Pardies",
+     "revisao": 4454315,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Presidential Memo - Government Contracting",
+     "revisao": 3824462,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/Greatrakes, Valentine",
+     "revisao": 11365308,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "United States Statutes at Large/Volume 34",
+     "revisao": 6826859,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Babylonia",
+     "revisao": 4651567,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "United States Reports/Volume 581",
+     "revisao": 9363145,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Modernism",
+     "revisao": 10930685,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Press Briefing by Press Secretary Robert Gibbs, January 26, 2009",
+     "revisao": 15775572,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 13549",
+     "revisao": 2019892,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Nucleus",
+     "revisao": 312388,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New York Times/1898/5/29/Germany Still Hostile",
+     "revisao": 14958816,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Complete Poetical Works of John Greenleaf Whittier/Rantoul",
+     "revisao": 15808384,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "A Critical Exposition of the Popular 'Jihád'/Chapter 8",
+     "revisao": 3807528,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Principles of Biology Vol. I/Chapter III.4",
+     "revisao": 11763947,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-Old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Diane and Her Friends/The Twelve Green Russian Garnets",
+     "revisao": 14919902,
+     "licenca": [
+      "Category:PD-old-95-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "After the Storm (Arthur)/Chapter XV",
+     "revisao": 15848468,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "A Short Account of the Destruction of the Indies/Chapter 14",
+     "revisao": 12444473,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Roberts, Sir Frederick Sleigh",
+     "revisao": 10940548,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Swinley, Major-General George",
+     "revisao": 10940993,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Archconfraternity",
+     "revisao": 4393444,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Presidents of the United States, 1789-1914/James K. Polk",
+     "revisao": 12438398,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Schultz, John Christian",
+     "revisao": 2792220,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5305",
+     "revisao": 11575636,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Christmas 200,000 B.C.",
+     "revisao": 15655502,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "\"Call to Renewal\" Keynote Address",
+     "revisao": 5535213,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "1922 Encyclopædia Britannica/Yuan Shih-k'ai",
+     "revisao": 3999459,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Errata",
+     "revisao": 10942274,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Compendium of Irish Biography/Browne, George",
+     "revisao": 10708413,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Greek and Roman Biography and Mythology/Cleanthes 3.",
+     "revisao": 5040179,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 12429",
+     "revisao": 1849317,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Somaschi",
+     "revisao": 4400339,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "William Penn",
+     "revisao": 15767637,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "International review of criminal policy - Nos. 43 and 44/Eighth United Nations Congress on the Prevention of Crime and the Treatment of Offenders",
+     "revisao": 13165973,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Huddersfield",
+     "revisao": 4162003,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Notes on My Books/Note to the First Edition",
+     "revisao": 13051887,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Om Mani Padme Hum",
+     "revisao": 4116406,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Munagala, Zemindar of; Sri Zubdatul Aqran Nayani Venkata Ranga Rao Garu",
+     "revisao": 10958923,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Malay Annals/Chapter 25",
+     "revisao": 5117246,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Francesca, Piero della",
+     "revisao": 244479,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Hildebert of Lavardin",
+     "revisao": 4397051,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Thugga",
+     "revisao": 4401191,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Hatton v. Wicks",
+     "revisao": 13900411,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Zwingli, Ulrich",
+     "revisao": 2111755,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Constitution of Sri Lanka/Chapter XVII",
+     "revisao": 3815141,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Lilith/Chapter XLVII",
+     "revisao": 3757347,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Liza of Lambeth/Chapter 7",
+     "revisao": 12944683,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Lattimore, Samuel Allan",
+     "revisao": 1993777,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Müller, Johannes von",
+     "revisao": 2909139,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Nicholas Tuite MacCarthy",
+     "revisao": 4450771,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Feast of the Most Precious Blood",
+     "revisao": 15221674,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Ancient Ballads and Legends of Hindustan/Sita",
+     "revisao": 9259061,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Stratonice, martyr at Cyzicum",
+     "revisao": 12648236,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Collier's New Encyclopedia (1921)/Hofmann, August Wilhelm",
+     "revisao": 2412314,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Brazil",
+     "revisao": 4918296,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Good Man Is Hard to Find",
+     "revisao": 16121990,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "New feet within my garden go—",
+     "revisao": 14419255,
+     "licenca": [
+      "Category:PD-old"
+     ]
+    },
+    {
+     "titulo": "A Prisoner in Fairyland/Chapter 14",
+     "revisao": 3745737,
+     "licenca": [
+      "Category:PD-old-70-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Confessor",
+     "revisao": 4652104,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Presidential Weekly Address - 12 March 2016",
+     "revisao": 6149529,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Jakob Wimpfeling",
+     "revisao": 4617446,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Toto v. Ensuar/Opinion of the Court",
+     "revisao": 11542042,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "The Meaning of the American Revolution",
+     "revisao": 13896416,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 2837",
+     "revisao": 12438630,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/St. Ladislaus",
+     "revisao": 4400653,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Weird Tales/Volume 31/Issue 6/Farewell to Eros",
+     "revisao": 13959224,
+     "licenca": [
+      "Category:PD-US-no-renewal-old-60",
+      "Template:PD-US-no-renewal"
+     ]
+    },
+    {
+     "titulo": "1922 Encyclopædia Britannica/Baruch, Bernard Mannes",
+     "revisao": 10596929,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "1922 Encyclopædia Britannica/Virgin Islands",
+     "revisao": 13112668,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Encyclopædia Britannica, Ninth Edition/Gregory",
+     "revisao": 5053043,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "No matter where the Saints abide",
+     "revisao": 15323105,
+     "licenca": [
+      "Category:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Fifth Form at St. Dominic's/Chapter XIII",
+     "revisao": 3815415,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "United Nations General Assembly Resolution A/69/51",
+     "revisao": 14127307,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5106",
+     "revisao": 11575286,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Searchlights on Health/The Murder of Innocents",
+     "revisao": 1242776,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Act of Congress admitting Oregon into Union",
+     "revisao": 15728364,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Kansas City Star/Throng at Smallpox Case",
+     "revisao": 15117707,
+     "licenca": [
+      "Category:PD-old-60-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Boston Cooking-School Cook Book/Chapter 29",
+     "revisao": 12758403,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Letter to Congressional Leaders on the Persian Gulf Crisis",
+     "revisao": 7170909,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Music (Owen)",
+     "revisao": 13883676,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Samson, a Welsh saint",
+     "revisao": 12674098,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Europe And The Faith/Chapter IX",
+     "revisao": 12613170,
+     "licenca": [
+      "Category:PD-old-70-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Awakening: The Resurrection/Chapter 40",
+     "revisao": 2472728,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Celebrating the 250th anniversary of Newark Academy",
+     "revisao": 15240535,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 1148",
+     "revisao": 1764784,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 12803",
+     "revisao": 2057464,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Miller; Sir John Ontario",
+     "revisao": 10958912,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Priory",
+     "revisao": 4654634,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Toys of Peace and Other Papers/A Bread and Butter Miss",
+     "revisao": 13126674,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "British King's message concerning Anglo-Irish Treaty",
+     "revisao": 15680777,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Kootenay River",
+     "revisao": 10140363,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Safety Match/Chapter 11",
+     "revisao": 11486714,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6893",
+     "revisao": 11572794,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Education",
+     "revisao": 10809060,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Diocese of Eichstätt",
+     "revisao": 4918069,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Book of Enoch (Charles)/Chapter 25",
+     "revisao": 13274588,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Howling Jim's Pal",
+     "revisao": 12069329,
+     "licenca": [
+      "Category:PD-old-60-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Zoonomia/I.VIII",
+     "revisao": 3816308,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "An Illustrated Flora of the Northern United States, Canada and the British Possessions/Angiospermae",
+     "revisao": 13889837,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Convention of Alessandria",
+     "revisao": 15706848,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Bright's Anglo-Saxon Reader/Cædmon's Genesis: The Offering of Isaac",
+     "revisao": 14883945,
+     "licenca": [
+      "Category:PD-old-99-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Forrest, Nathan Bedford",
+     "revisao": 237073,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "After the Storm (Arthur)/Chapter XXII",
+     "revisao": 15848474,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Daphne in Fitzroy Street/Chapter 1",
+     "revisao": 6074734,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Pope Sergius II",
+     "revisao": 4919888,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Gilhooley v. County of Union",
+     "revisao": 13900200,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 1134",
+     "revisao": 4714611,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 13253",
+     "revisao": 1948117,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Chambers's Twentieth Century Dictionary 1908/A Adhere",
+     "revisao": 12772830,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Fakr-ud-din Syed",
+     "revisao": 10942264,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Presidential Weekly Address - 27 April 2018",
+     "revisao": 7462209,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Blind Man and the Whelp",
+     "revisao": 12569545,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Encyclopædia Britannica, Ninth Edition/Lincoln (1.)",
+     "revisao": 13544513,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Zoological Illustrations/VolII-Pl75",
+     "revisao": 13904574,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Government of the United States",
+     "revisao": 13686533,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Explanations on the Draft Decision of the National People's Congress on Improving the Electoral System of the Hong Kong Special Administrative Region",
+     "revisao": 13907084,
+     "licenca": [
+      "Category:PD-CN",
+      "Template:PD-PRC-exempt"
+     ]
+    },
+    {
+     "titulo": "Finding the Welcome Stranger nugget",
+     "revisao": 6822700,
+     "licenca": [
+      "Category:PD-Australia",
+      "Category:PD-old",
+      "Template:PD-Australia",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Prairie (Cooper)/Chapter XXIV",
+     "revisao": 15070809,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Begbie, Major-General Elphinstone Waters",
+     "revisao": 10943090,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Century Magazine/Volume 88/Issue 4/The Extraordinary Adventures of Jacqueline",
+     "revisao": 14346171,
+     "licenca": [
+      "Category:PD-old-50-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/John Casey",
+     "revisao": 4651915,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "1922 Encyclopædia Britannica/Cons, Emma",
+     "revisao": 4000139,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "New Zealand Entomology/Hymenoptera",
+     "revisao": 16500515,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Nationalist and Leinster Times/1924/Very Rev. E. O'Leary, P.P., V.F., Portarlington",
+     "revisao": 10340630,
+     "licenca": [
+      "Category:PD-anon-US",
+      "Template:PD-anon-1996"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Wilson, William Herbert",
+     "revisao": 10941234,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Sea Wolves/Chapter 16",
+     "revisao": 11517002,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Spoils to the Victor",
+     "revisao": 12247757,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/James Ambrose Dominic Aylward",
+     "revisao": 3610085,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Pierre Brugière",
+     "revisao": 4399315,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Burton's Pilgrimage to El Medinah and Meccah",
+     "revisao": 14956801,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Wylder's Hand/Chapter LXVIII",
+     "revisao": 3820569,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Dionysia, virgin martyr at Lampsacus",
+     "revisao": 2211387,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Presidential Weekly Address - 24 January 2009",
+     "revisao": 5226861,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "A Kidnapped Santa Claus",
+     "revisao": 15399479,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Collier's New Encyclopedia (1921)/Lincoln (Rhode Island)",
+     "revisao": 4958869,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Sunset (magazine)/Volume 50",
+     "revisao": 15691716,
+     "licenca": [
+      "Category:PD-US-periodical",
+      "Template:PD-US-periodical"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4313",
+     "revisao": 13707468,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Abba, Father, Hear Thy Child",
+     "revisao": 12138066,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Rahim Shah, Mian",
+     "revisao": 10940350,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Zemira",
+     "revisao": 4300800,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Palanpur, Diwan of; H.H. Nawab Sir Sher Muhammad Khan Zorawur Khan",
+     "revisao": 10959010,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Yellow Bird",
+     "revisao": 316468,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Juan Carvajal (Carvagial)",
+     "revisao": 13482326,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Prairie (Cooper)/Chapter XXVII",
+     "revisao": 15070795,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Alchemy",
+     "revisao": 13193404,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Personal Memoirs of U. S. Grant/Chapter XL",
+     "revisao": 10390696,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 308",
+     "revisao": 1841606,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Archdiocese of Popayán",
+     "revisao": 4918104,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Ziba",
+     "revisao": 4300819,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The American Cyclopædia (1879)/Yankton (county)",
+     "revisao": 10138170,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Antheridium",
+     "revisao": 12470657,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Encyclopædia Britannica, Ninth Edition/George Washington",
+     "revisao": 13402131,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Aquarian Gospel of Jesus the Christ/Chapter 117",
+     "revisao": 11636137,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Monograph of Odontoglossum/tranche3",
+     "revisao": 4962728,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Arethas of Caesarea",
+     "revisao": 7035666,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Cimmerians",
+     "revisao": 6079239,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Fuertes, Estevan Antonio",
+     "revisao": 2474675,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6575",
+     "revisao": 11573387,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Fair Maid of Perth/Chapter XIV",
+     "revisao": 3814065,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Indians, American",
+     "revisao": 15074734,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6935",
+     "revisao": 11572850,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Navy is Ready",
+     "revisao": 10776636,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Thomas Arundell",
+     "revisao": 4418703,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Chinese Classics/Volume 1/Confucian Analects/X",
+     "revisao": 13426847,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:Pd-old"
+     ]
+    },
+    {
+     "titulo": "HKSAR V LAM WAI SAI AND OTHERS",
+     "revisao": 14027749,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "22nd Amendment to the United States Constitution",
+     "revisao": 15878358,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5861",
+     "revisao": 11576778,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Zundel v. the Attorney General of Canada and the Canadian Human Rights Commission",
+     "revisao": 15586474,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Stories of King Arthur and His Knights/Chapter 37",
+     "revisao": 2349546,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Jean Baptiste Marchand",
+     "revisao": 4610758,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Heroes Every Child Should Know",
+     "revisao": 15658885,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Academic Legion",
+     "revisao": 2182310,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Ladybird",
+     "revisao": 306895,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Address by Sergey Lavrov, Foreign Minister of the Russian Federation, at the 63rd Session of the UN General Assembly, 27 September 2008",
+     "revisao": 14755386,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Constitution of Fiji 1997",
+     "revisao": 13841582,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "United States v. Fuchs",
+     "revisao": 15751067,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Public Law 110-9",
+     "revisao": 13836186,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Pope Constantine",
+     "revisao": 4919986,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Lawless v. Jubelirer/Dissent Zappala",
+     "revisao": 11339678,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Template:PD-EdictGov",
+      "Template:PD-GovEdict"
+     ]
+    },
+    {
+     "titulo": "Executive Order 275",
+     "revisao": 12438068,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Spoils System",
+     "revisao": 3938705,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Standen, Bertram Prior",
+     "revisao": 11414090,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Executive Order 366-B",
+     "revisao": 1862163,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Psmith, Journalist/Chapter 26",
+     "revisao": 5341444,
+     "licenca": [
+      "Category:PD-old-50-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Suffolk Resolves",
+     "revisao": 12774834,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Russell, William",
+     "revisao": 296846,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "East Lynne/Chapter 18",
+     "revisao": 3797736,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Executive Order 493",
+     "revisao": 1817535,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Pickwick Papers",
+     "revisao": 3618758,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 665",
+     "revisao": 13900199,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Daphne in Fitzroy Street/Chapter 10",
+     "revisao": 6075345,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "George Washington's Seventh State of the Union Address",
+     "revisao": 14253876,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "In memory of Maheswary Velautham - 14 May 2008",
+     "revisao": 15744572,
+     "licenca": [
+      "Category:PD-author-release",
+      "Template:PD-author-release"
+     ]
+    },
+    {
+     "titulo": "Melody (Richards)/Chapter 10",
+     "revisao": 15026317,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Moths of the British Isles/Chapter 7",
+     "revisao": 11763905,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Protocol on the establishment of the trade representation of the Union of Soviet Socialist Republics in Jamaica",
+     "revisao": 15777514,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Proclamation 7472",
+     "revisao": 11573779,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5094",
+     "revisao": 11575339,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Iraq Study Group Report/Letter from the Co-Chairs",
+     "revisao": 15570624,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Mornings in Florence/The Second Morning",
+     "revisao": 3803541,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "Letter to the Human Rights Tribune - 10 June 2008",
+     "revisao": 15761218,
+     "licenca": [
+      "Category:PD-author-release",
+      "Template:PD-author-release"
+     ]
+    },
+    {
+     "titulo": "Harper's Weekly/The Military Ring",
+     "revisao": 15305724,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Diosdado Macapagal's Fourth State of the Nation Address",
+     "revisao": 13684667,
+     "licenca": [
+      "Category:PD-PhilGovDoc",
+      "Template:PD-PhilGovDoc"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Berthold of Reichenau",
+     "revisao": 4393765,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Improved apparatus for measuring gas",
+     "revisao": 15679253,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "One Day in Peace",
+     "revisao": 12778752,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Iliad and Odyssey of Homer (Cowper)/Volume 1/The Iliad/Book VI",
+     "revisao": 13916276,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Sonnet 72 (Shakespeare)",
+     "revisao": 9200242,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Deerslayer/Chapter 20",
+     "revisao": 15070820,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Masona, bp. of Merida",
+     "revisao": 12674049,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Experimental researches in electricity/New electrical state or condition of matter",
+     "revisao": 11273097,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5728",
+     "revisao": 11576210,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 12629",
+     "revisao": 1884930,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Leichhardt, Ludwig",
+     "revisao": 2846501,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Sentiment of the Sword",
+     "revisao": 15804986,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 7779",
+     "revisao": 11572006,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Dictionary of Christian Biography and Literature to the End of the Sixth Century/Diocletian, emperor",
+     "revisao": 12648135,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/St. Vindicianus",
+     "revisao": 4400816,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Matthew, Gospel according to",
+     "revisao": 6923052,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Bier",
+     "revisao": 4306173,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Rajaratna Mudaliar, Pakam",
+     "revisao": 10940374,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Synnada",
+     "revisao": 4410558,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Boehm von Bawerk, Eugen",
+     "revisao": 2046426,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Nineteen Articles (1911)",
+     "revisao": 15646236,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 6613",
+     "revisao": 11573385,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Monotheism",
+     "revisao": 4398727,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5200",
+     "revisao": 11575428,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Great Events by Famous Historians/Volume 1/The Foundation of Rome",
+     "revisao": 12612018,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Malte-Brun, Konrad",
+     "revisao": 6040062,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Wolf, the Fox, and the Shepherd",
+     "revisao": 12569725,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Environmental Defense Fund v. Thomas",
+     "revisao": 15750773,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Collier's New Encyclopedia (1921)/Clemens, Samuel Langhorne",
+     "revisao": 3736137,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4366",
+     "revisao": 12735029,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Girba",
+     "revisao": 4396747,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Italian Hours/Florentine Notes, part VII",
+     "revisao": 13898731,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "A Dictionary of All Religions and Religious Denominations/Greek Church",
+     "revisao": 11195609,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The Mad King/Chapter XIV",
+     "revisao": 14902356,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Léon Ménard",
+     "revisao": 4654125,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Sarvothama Rao, Canchi",
+     "revisao": 10940671,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Flavias",
+     "revisao": 4396269,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Oscar Wilde, His Life and Confessions/Chapter 5",
+     "revisao": 12447913,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Augustin von Alfeld",
+     "revisao": 4538794,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Jean Lejeune",
+     "revisao": 13538208,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Mozambique",
+     "revisao": 4398765,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Times/1931/Obituary/Laurence Arthur Burd",
+     "revisao": 12650232,
+     "licenca": [
+      "Category:PD-anon-80-1996",
+      "Template:PD-anon-1996"
+     ]
+    },
+    {
+     "titulo": "Apportionment Act 1870",
+     "revisao": 12272890,
+     "licenca": [
+      "Category:PD-UKGov",
+      "Template:PD-UKGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Lützow, Ludwig Adolf Wilhelm, Baron of",
+     "revisao": 3260323,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Collier's New Encyclopedia (1921)/Charles City",
+     "revisao": 7192405,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Zoonomia/II.IV.II.IV",
+     "revisao": 3816106,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Psmith, Journalist/Chapter 5",
+     "revisao": 5337135,
+     "licenca": [
+      "Category:PD-old-50-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Government Organization Law (The Government Organic Law) Ordinance No. 1 of the First Year of Tatung (1932)",
+     "revisao": 13302240,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Category:PD-USGov",
+      "Template:PD-EdictGov",
+      "Template:PD-GovEdict",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Putnam, George Palmer",
+     "revisao": 3083590,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Swahili",
+     "revisao": 4255798,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Representative Men/Swedenborg; or, the Mystic",
+     "revisao": 12779012,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 4695",
+     "revisao": 11577299,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Principles of Masonic Law/Chapter XXIII",
+     "revisao": 3795654,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Gnetaceæ",
+     "revisao": 15491092,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Zoological Illustrations/VolI-Pl23",
+     "revisao": 13903565,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Presidential Radio Address - 6 December 2003",
+     "revisao": 4053761,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5871",
+     "revisao": 12862413,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "A Joy For Ever/Note 7",
+     "revisao": 3808665,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:PD-old-100"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Sosthenes",
+     "revisao": 6000989,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Neginah",
+     "revisao": 147983,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 7451",
+     "revisao": 11573763,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Capitolias",
+     "revisao": 4394507,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Synoptics",
+     "revisao": 10930482,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/A (letter)",
+     "revisao": 3426678,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "London to Ladysmith via Pretoria/11",
+     "revisao": 12445338,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Boyhood/Chapter I",
+     "revisao": 3806779,
+     "licenca": [
+      "Category:PD-US",
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Patents Act, 1970/Chapter 7",
+     "revisao": 1910955,
+     "licenca": [
+      "Category:PD-EdictGov",
+      "Category:PD-INGov",
+      "Template:PD-EdictGov",
+      "Template:PD-GovEdict",
+      "Template:PD-INGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Bigamy (in Civil Jurisprudence)",
+     "revisao": 5009772,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Christadelphian Instructor/Questions for Children Under 8",
+     "revisao": 3708032,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Leave It to Psmith/Psmith Accepts Employment",
+     "revisao": 13166016,
+     "licenca": [
+      "Category:PD-old-50-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Krüger, Paul",
+     "revisao": 4332022,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Presidential Radio Address - 20 March 1993",
+     "revisao": 4061503,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The New Student's Reference Work/Yosemite",
+     "revisao": 15861617,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Proclamation 7884",
+     "revisao": 11572147,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 1616",
+     "revisao": 13904010,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/South Dakota",
+     "revisao": 4542892,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Drums of the Fore and Aft",
+     "revisao": 15683441,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Diocese of Orvieto",
+     "revisao": 4919547,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Charter of 1 Edward II for Piers de Gaveston, Earl of Cornwall, 1307",
+     "revisao": 3065844,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old",
+      "Template:Pd-old"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 798",
+     "revisao": 13903511,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "A Short Biographical Dictionary of English Literature/Taylor, Philip Meadows",
+     "revisao": 1641520,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Horse Transportation Safety Act of 2009",
+     "revisao": 15750749,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Philip Dru: Administrator/Chapter XXIII",
+     "revisao": 11631961,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Robert E. Lee's Farewell Address to the Army of Northern Virginia",
+     "revisao": 12676764,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-Old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Collier's New Encyclopedia (1921)/Madison, James",
+     "revisao": 12441929,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 207",
+     "revisao": 13890761,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Executive Order 232",
+     "revisao": 1814373,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 13076",
+     "revisao": 1894224,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Executive Order 1496",
+     "revisao": 1733816,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "United Nations Security Council Resolution 2002",
+     "revisao": 13904485,
+     "licenca": [
+      "Category:PD-UN",
+      "Template:PD-UN"
+     ]
+    },
+    {
+     "titulo": "Proclamation 9651",
+     "revisao": 7039844,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Parochial Mass",
+     "revisao": 4612376,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Executive Order 758",
+     "revisao": 1895304,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Kohl, Johann Georg",
+     "revisao": 11724201,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1906)/Munn, Orson Desaix",
+     "revisao": 2022514,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Book of the Thousand Nights and One Night/Story of the Physician Douban",
+     "revisao": 12779632,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD-old",
+      "Template:PD/US",
+      "Template:Pd-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Patrick Henry O'Rorke",
+     "revisao": 4399133,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Chambers's Twentieth Century Dictionary 1908/N Nicknack",
+     "revisao": 12478270,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Scott, Ross",
+     "revisao": 10940699,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Easton's Bible Dictionary (1897)/Nebo",
+     "revisao": 146085,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Proclamation 5228",
+     "revisao": 11575533,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Life of Abraham Lincoln (Holland)/Chapter VI",
+     "revisao": 3806523,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Harry S. Truman's Fourth State of the Union Address",
+     "revisao": 14253983,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Bacher, Wilhelm",
+     "revisao": 2061118,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The New York Times/1900/6/3/Mr. Winston Churchill's Capture",
+     "revisao": 14033158,
+     "licenca": [
+      "Category:PD-old-60-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "North China Herald/The Sino-Japanese Clash",
+     "revisao": 15794985,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Bakewell, James Herbert",
+     "revisao": 10943167,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Omoo/Chapter LXI",
+     "revisao": 3754303,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Diocese of Fano",
+     "revisao": 4919481,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "An Outcast of the Islands/Author's Note",
+     "revisao": 1675827,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Essence of Aesthetic/Chapter II",
+     "revisao": 13166178,
+     "licenca": [
+      "Category:PD-old-70-US",
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Encyclopedia Americana (1920)/Abanah",
+     "revisao": 7491098,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "A Cap of Lead across the sky",
+     "revisao": 15323034,
+     "licenca": [
+      "Category:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Saxe-Meiningen",
+     "revisao": 10583602,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Roughing It/Chapter XVI",
+     "revisao": 16257257,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The Indian Biographical Dictionary (1915)/Reynolds, George Bernard",
+     "revisao": 10940519,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Executive Order 13673",
+     "revisao": 6994702,
+     "licenca": [
+      "Category:PD-USGov",
+      "Category:PD-USGov-POTUS",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "The Goose-Girl (Grimm/Taylor)",
+     "revisao": 13459213,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Antonio Francesco Vezzosi",
+     "revisao": 4393348,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Florens Radewyns",
+     "revisao": 4615436,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Jewish State (1896 translation)/The Jewish Question",
+     "revisao": 3741661,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Patrick Sarsfield",
+     "revisao": 10010442,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "The Three Musketeers/Chapter 61",
+     "revisao": 13897509,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Under Western Eyes/Part First",
+     "revisao": 1044591,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Oregon Historical Quarterly/Volume 27/Number 3",
+     "revisao": 12968354,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Cornelius van Zierikzee",
+     "revisao": 4394957,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Ode to Ethiopia",
+     "revisao": 12330693,
+     "licenca": [
+      "Category:PD-old",
+      "Template:PD-old"
+     ]
+    },
+    {
+     "titulo": "Catholic Encyclopedia (1913)/Andrea Gallandi",
+     "revisao": 4652514,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Misinforming a Nation/Chapter 06",
+     "revisao": 12441516,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Presidential Weekly Address - 5 September 2009",
+     "revisao": 5226889,
+     "licenca": [
+      "Category:PD-USGov",
+      "Template:PD-USGov"
+     ]
+    },
+    {
+     "titulo": "Commonwealth of Australia Gazette/2022",
+     "revisao": 14645774,
+     "licenca": [
+      "Category:PD-AustraliaGov",
+      "Template:PD-AustraliaGov"
+     ]
+    },
+    {
+     "titulo": "The Stolen Body",
+     "revisao": 15424837,
+     "licenca": [
+      "Category:PD-old-75-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "Of a Happy Life/Preface",
+     "revisao": 10797119,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Manalive/Chapter I",
+     "revisao": 3754654,
+     "licenca": [
+      "Category:PD-old-80-US",
+      "Template:PD-US",
+      "Template:PD/US"
+     ]
+    },
+    {
+     "titulo": "The New International Encyclopædia/Chamberlain, Joshua Lawrence",
+     "revisao": 4142157,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "1922 Encyclopædia Britannica/California",
+     "revisao": 12462225,
+     "licenca": [
+      "Category:PD-US",
+      "Template:PD-US"
+     ]
+    },
+    {
+     "titulo": "Licensing of the Press Act 1662",
+     "revisao": 15064469,
+     "licenca": [
+      "Category:PD-UKGov",
+      "Template:PD-UKGov"
+     ]
+    }
+   ]
+  }
+ }
+}
