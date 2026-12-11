@@ -293,6 +293,13 @@ uv run python -m leitorum_di
   `leitorum-lm/1` em `motor/models/`, exportado por `EXP-059/harness/exportar.py`). Paridade com o experimento
   em 3.980 de 3.980 linhas (`paridade.py`); +4,6 s e pico 1.518 MB na página sintética de 29 linhas / pior
   caso; trava de memória do backend 2.304 → 2.560 MB.
+- **EXP-060 concluído em 2026-12-10** ([report](./experiments/EXP-060-mais-portugues-em-dominio-publico/report.md)):
+  mais 4,9 M de caracteres de português em domínio público (878 páginas novas do Wikisource; PTPD2 com 7,1 M) e
+  β até 5, sobre o leitor do site. **O motor fica como está:** o candidato que cabe em 300 MB (D2-k2, poda
+  k = 2, α 0,3, β 2) dá BRESSAY 21,3 % (Dp 21,1 %, H1 refutada), GNHK 11,6 % (12,5 %), autor 52,0 % (53,4 %),
+  com 192 MB e 1,7 s de carga (Dp: 289 MB, 2,5 s). Sem poda, o texto triplicado rende só 0,47 ponto no BRESSAY
+  e passa da memória (368 MB); β 4–5 pioram tudo. O modelo de língua está perto do teto do texto aberto; o
+  que separa o site do R1 é o leitor.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

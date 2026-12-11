@@ -1,6 +1,6 @@
 # Plano: EXP-060 — Mais português em domínio público para o modelo de língua do site
 
-**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-10 · **Status:** `APPROVED` (2026-12-10)
+**Spec:** [spec.md](./spec.md) · **Data:** 2026-12-10 · **Status:** `DONE` (2026-12-10, [relatório](./report.md))
 
 ## Contexto técnico
 

@@ -58,6 +58,10 @@
 > público (Wikisource PT e EN): BRESSAY 29,3 % → 21,1 %, GNHK 15,1 % → 12,5 %, autor 57,3 % → 53,4 %, com
 > 289 MB e ~1,6 s por página. Decisão: vai ao site por uma spec própria do Leitorum
 > ([report](../../experiments/EXP-059-modelo-de-lingua-no-leitor-do-site/report.md)).
+>
+> **EXP-060 (2026-12-10):** triplicar o português em domínio público (7,1 M de caracteres) rende só 0,47 ponto
+> no BRESSAY sem poda e nada dentro do orçamento de memória; o motor fica como está. O modelo de língua chegou
+> perto do teto do texto aberto ([report](../../experiments/EXP-060-mais-portugues-em-dominio-publico/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
