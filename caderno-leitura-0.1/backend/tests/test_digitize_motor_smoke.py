@@ -76,3 +76,75 @@ def test_motor_rejects_unverified_reader(tmp_path):
     )
     assert completed.returncode == 3
     assert json.loads(completed.stdout) == {"ok": False, "reason": "integrity_failed"}
+
+
+# --- feature 124: modelo de língua na leitura ----------------------------------------------------------------
+
+
+def config_copy(tmp_path, change=None):
+    """Cópia do ``config.json`` do motor em ``tmp_path``, com os caminhos dos modelos de língua absolutos."""
+    config = json.loads(get_motor_config().read_text(encoding="utf-8"))
+    base = get_motor_config().parent
+    for entry in config.get("language_model", {}).get("models", []):
+        entry["file"] = str((base / entry["file"]).resolve())
+    if change:
+        change(config)
+    path = tmp_path / "config.json"
+    path.write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def motor_with(config_path, *arguments):
+    return subprocess.run(
+        [str(get_motor_python()), "-I", "-m", "leitorum_motor", *arguments, "--config", str(config_path)],
+        capture_output=True,
+        timeout=180,
+        creationflags=_creation_flags(),
+    )
+
+
+def test_motor_check_reports_language_models():
+    completed = motor("check")
+    assert completed.returncode == 0, completed.stderr
+    block = json.loads(completed.stdout)["engine"]["language_model"]
+    assert [m["key"] for m in block["models"]] == ["PT", "EN"]
+    assert (block["alpha"], block["beta"], block["width"]) == (0.5, 3.0, 8)
+
+
+def test_motor_rejects_language_model_with_wrong_sha256(tmp_path):
+    def wrong(config):
+        config["language_model"]["models"][1]["sha256"] = "0" * 64
+
+    completed = motor_with(config_copy(tmp_path, wrong), "check")
+    assert completed.returncode == 3
+    assert json.loads(completed.stdout) == {"ok": False, "reason": "integrity_failed"}
+
+
+def test_motor_rejects_unverified_language_model(tmp_path):
+    def unverified(config):
+        config["language_model"]["models"][0]["license_status"] = "NEEDS VALIDATION"
+
+    completed = motor_with(config_copy(tmp_path, unverified), "check")
+    assert completed.returncode == 3
+
+
+@needs_memory
+def test_motor_reads_with_and_without_language_model(tmp_path):
+    page = tmp_path / "pagina.png"
+    synthetic_page(page)
+    results = {}
+    for name, change in (("com", None), ("sem", lambda config: config.pop("language_model"))):
+        out = tmp_path / f"leitura-{name}.json"
+        folder = tmp_path / name
+        folder.mkdir()
+        completed = motor_with(config_copy(folder, change), "read", "--image", str(page), "--out", str(out))
+        assert completed.returncode == 0, completed.stderr
+        results[name] = json.loads(out.read_text(encoding="utf-8"))
+    assert "language_model" in results["com"]["engine"]
+    assert "language_model" not in results["sem"]["engine"]
+    for result in results.values():
+        assert result["schema"] == "leitorum-motor/1"
+        assert len(result["lines"]) >= 3
+        assert all(0 <= line["confidence"] <= 1 for line in result["lines"])
+    # a confiança é a do caminho guloso nos dois casos (FR-005)
+    assert [ln["confidence"] for ln in results["com"]["lines"]] == [ln["confidence"] for ln in results["sem"]["lines"]]

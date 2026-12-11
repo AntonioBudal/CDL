@@ -9,6 +9,11 @@ pipeline do ADR-008) sem mudança de lógica de leitura. Diferenças em relaçã
 * as linhas saem já em ordem de leitura, com ``text``, ``confidence`` e ``bbox``.
 
 Sem rede e sem correção lexical (research R6 da feature 086).
+
+Feature 124: com o bloco ``language_model`` no ``config.json``, cada linha é decodificada por busca em feixe
+com dois modelos de língua (português e inglês, só texto em domínio público), ficando a leitura de maior
+pontuação (EXP-059 do ``document-intelligence/``). A confiança continua a do caminho guloso. Sem o bloco, a
+leitura é a gulosa de antes.
 """
 
 from __future__ import annotations
@@ -25,6 +30,7 @@ from typing import Any
 import cv2
 import numpy as np
 
+from . import lm
 from .geometry import box_points, crop_line, reading_order
 from .merge import MergeParams, merge_lines
 
@@ -33,6 +39,7 @@ DEFAULT_CONFIG = PACKAGE.parent / "config.json"  # motor/config.json (instalaç�
 SCHEMA = "leitorum-motor/1"
 MIN_HEIGHT = 32
 MAX_SCALE = 4
+LM_MASS, LM_MAX_CHARS = 0.999, 10  # poda das colunas antes do feixe (EXP-057)
 
 
 class IntegrityError(Exception):
@@ -72,6 +79,24 @@ def ctc_greedy(probs: np.ndarray, characters: list[str]) -> tuple[str, float]:
             confidences.append(float(probs[position, token]))
         previous = token
     return "".join(text), float(np.mean(confidences)) if confidences else 0.0
+
+
+def prune_columns(probs: np.ndarray, characters: list[str]) -> list:
+    """Saída do leitor (T × C) → colunas ``(p_branco, [(letra, p), ...])`` com as letras que, com o branco,
+    somam 99,9 % (no máximo 10), arredondadas a 7 casas como no experimento."""
+    frames = []
+    for column in probs:
+        blank = float(column[0])
+        top = np.argpartition(-column[1:], LM_MAX_CHARS)[:LM_MAX_CHARS] + 1
+        top = top[np.argsort(-column[top], kind="stable")]
+        mass, kept = blank, []
+        for index in top:
+            if mass >= LM_MASS:
+                break
+            kept.append((characters[int(index)], round(float(column[index]), 7)))
+            mass += float(column[index])
+        frames.append((round(blank, 7), kept))
+    return frames
 
 
 def median_height(lines: list[dict[str, Any]]) -> float | None:
@@ -123,12 +148,31 @@ def model_paths(config: dict[str, Any]) -> tuple[Path, Path]:
     return detector, reader
 
 
+def language_model_paths(config: dict[str, Any]) -> list[tuple[str, Path, dict[str, Any]]]:
+    """``(chave, caminho, entrada)`` de cada modelo de língua, na ordem do ``config.json`` (vazio sem o bloco)."""
+    block = config.get("language_model")
+    if not block:
+        return []
+    out = []
+    for entry in block["models"]:
+        path = Path(entry["file"])
+        if not path.is_absolute():
+            path = Path(config["_base"]) / path
+        out.append((entry["key"], path, entry))
+    return out
+
+
 def verify(config: dict[str, Any]) -> tuple[Path, Path]:
-    """Confere licença, existência e SHA-256 dos modelos; levanta ``IntegrityError``."""
+    """Confere licença, existência e SHA-256 dos modelos (e dos de língua); levanta ``IntegrityError``."""
     if config["reader"].get("license_status") != "VERIFIED":
         raise IntegrityError("leitor sem licença verificada")
     detector, reader = model_paths(config)
-    for path, expected in ((detector, config["detector"]["sha256"]), (reader, config["reader"]["sha256"])):
+    checks = [(detector, config["detector"]["sha256"]), (reader, config["reader"]["sha256"])]
+    for _, path, entry in language_model_paths(config):
+        if entry.get("license_status") != "VERIFIED":
+            raise IntegrityError("modelo de língua sem licença verificada")
+        checks.append((path, entry["sha256"]))
+    for path, expected in checks:
         if not path.is_file():
             raise IntegrityError(f"modelo ausente: {path.name}")
         if sha256(path) != expected:
@@ -137,7 +181,7 @@ def verify(config: dict[str, Any]) -> tuple[Path, Path]:
 
 
 def describe(config: dict[str, Any]) -> dict[str, Any]:
-    return {
+    out = {
         "name": "leitorum-motor",
         "version": metadata.version("leitorum-motor"),
         "detector": "PP-OCRv6 small (rapidocr " + metadata.version("rapidocr") + ")",
@@ -145,6 +189,15 @@ def describe(config: dict[str, Any]) -> dict[str, Any]:
         "reader_sha256": config["reader"]["sha256"],
         "license_status": config["reader"]["license_status"],
     }
+    block = config.get("language_model")
+    if block:
+        out["language_model"] = {
+            "models": [{"key": m["key"], "name": m["name"], "sha256": m["sha256"]} for m in block["models"]],
+            "alpha": block["alpha"],
+            "beta": block["beta"],
+            "width": block["width"],
+        }
+    return out
 
 
 class PagePipeline:
@@ -161,12 +214,26 @@ class PagePipeline:
         meta = self._rec.get_modelmeta().custom_metadata_map
         self._characters = ["blank", *meta["character"].splitlines(), " "]
         self._extra = int(config.get("right_margin", 640))
+        self._lms: dict[str, lm.CharLM] = {}
+        block = config.get("language_model")
+        if block:
+            size = lm.alphabet_size(self._characters)
+            try:
+                self._lms = {key: lm.load(path, size) for key, path, _ in language_model_paths(config)}
+            except lm.FormatError as error:
+                raise IntegrityError("modelo de língua inválido") from error
+            self._alpha, self._beta = float(block["alpha"]), float(block["beta"])
+            self._width = int(block["width"])
 
     def _read(self, crop: np.ndarray) -> tuple[str, float]:
         """Leitura direta pelo ONNX Runtime, com a margem à direita do EXP-014."""
         feed = {self._rec.get_inputs()[0].name: rec_input(crop, self._extra)}
         probs = self._rec.run(None, feed)[0][0]
-        return ctc_greedy(probs, self._characters)
+        text, confidence = ctc_greedy(probs, self._characters)
+        if self._lms:
+            frames = prune_columns(probs, self._characters)
+            text, _ = lm.select(frames, self._lms, self._alpha, self._beta, self._width)
+        return text, confidence
 
     def _detect(self, image: np.ndarray) -> list[dict[str, Any]]:
         detected = self._engine(image, use_det=True, use_cls=False, use_rec=False)

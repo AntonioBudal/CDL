@@ -32,7 +32,8 @@ def main(argv: list[str] | None = None) -> int:
         config = load_config(args.config)
         if args.command == "check":
             verify(config)
-            print(json.dumps({"ok": True, "engine": describe(config)}, ensure_ascii=False))
+            # ASCII: o stdout do Windows não é UTF-8 e os nomes dos modelos de língua têm acentos (feature 124)
+            print(json.dumps({"ok": True, "engine": describe(config)}))
             return EXIT_OK
         result = PagePipeline(config).read(args.image)
         Path(args.out).write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")

@@ -336,7 +336,7 @@ def test_windows_low_commit_is_refused_and_logged(client, motor, monkeypatch, wi
     assert "low_memory" in caplog.text
     assert "commit" in caplog.text
     assert "1024 MB" in caplog.text
-    assert "2304 MB" in caplog.text
+    assert "2560 MB" in caplog.text
 
 
 def test_min_free_env_applies_to_commit(client, motor, monkeypatch, windows_memory):
@@ -347,7 +347,7 @@ def test_min_free_env_applies_to_commit(client, motor, monkeypatch, windows_memo
 
 def test_default_min_free_is_peak_plus_reserve(monkeypatch):
     monkeypatch.delenv("LEITORUM_DIGITIZE_MIN_FREE_MB", raising=False)
-    assert get_digitize_min_free_bytes() == 2304 * MB
+    assert get_digitize_min_free_bytes() == 2560 * MB
 
 
 def test_engine_failure_logs_exit_code_and_type(client, motor, caplog):
