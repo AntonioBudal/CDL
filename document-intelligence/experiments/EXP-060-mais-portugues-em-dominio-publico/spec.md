@@ -1,7 +1,8 @@
 # EXP-060 — Mais português em domínio público para o modelo de língua do site
 
 * **Criado em:** 2026-12-10
-* **Status:** `APPROVED` pelo usuário em 2026-12-10, com o download da §5 ("aprovado")
+* **Status:** `DONE` em 2026-12-10 ([relatório](./report.md)); aprovado pelo usuário em 2026-12-10, com o
+  download da §5 ("aprovado")
 * **Origem:**
   * o [EXP-059](../EXP-059-modelo-de-lingua-no-leitor-do-site/report.md) levou o modelo de língua em domínio
     público ao leitor do site (feature 124 do Leitorum): BRESSAY 29,3 % → 21,1 %;
