@@ -34,8 +34,9 @@ Comandos no [README](README.md#testes).
 * Mensagem **em português**, curta e descritiva: `feature — …`, `correção — …`, `docs — …`, `teste — …`.
   No subprojeto: `EXP-0NN(document-inteligence) …`.
 * **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha
-  "Generated with …". O histórico anterior a 2026-12-11 não é reescrito
-  ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)).
+  "Generated with …" ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)). Em 2026-12-11 o histórico foi
+  reescrito para tirar a coautoria dos commits antigos ([ADR-003](docs/adr/ADR-003-reescrita-do-historico-sem-coautoria.md)); hash antigo citado
+  em algum lugar se acha no [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md).
 * Nunca versionar `.claude/`, `query`, `stop`, bancos (`*.db`), backups (`*.zip`) nem `.env`.
 
 Convenção completa: [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-GIT.md).

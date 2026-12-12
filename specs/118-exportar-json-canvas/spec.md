@@ -16,7 +16,7 @@ completas). **Sem migração.**
 
 | Ponto | Situação | Onde |
 |---|---|---|
-| Quadro na tela | **Removido** em 2026-10-12 (commit `7398da2`, ~9 mil linhas: quadro, mapa e árvore); o `ROADMAP-0.9` registrou que não volta | `docs/contexto/ROADMAP-0.9.md` |
+| Quadro na tela | **Removido** em 2026-10-12 (commit `9316ae8`, ~9 mil linhas: quadro, mapa e árvore); o `ROADMAP-0.9` registrou que não volta | `docs/contexto/ROADMAP-0.9.md` |
 | Dados que sobraram | Posição/tamanho/cor de cada estudo no quadro (`study_canvas_nodes`), molduras (`canvas_frames`: título, cor, posição, tamanho) e relações entre estudos (`study_relations`: tipo e descrição) | `models/study_canvas_node.py`, `canvas_frame.py`, `study_relation.py` |
 | Exportar | Livro e estudo em Markdown/TXT pelo modal "Exportar anotações" | `components/ExportModal.vue`, `services/export_service.py` |
 

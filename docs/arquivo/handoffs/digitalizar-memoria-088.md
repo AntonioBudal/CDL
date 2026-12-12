@@ -7,11 +7,11 @@
 
 - Diagnóstico com página sintética: o motor estava instalado e íntegro, mas o backend recusava toda leitura com
   `503 low_memory`. Ele exigia 2048 MB de RAM física livre, e a máquina fica em ~1,1–1,4 GB.
-- Feature 088 (`specs/088-memoria-digitalizacao/`), commit `5d39298`:
+- Feature 088 (`specs/088-memoria-digitalizacao/`), commit `023491c`:
   - no Windows, a trava passou a medir a memória comprometível (`ullAvailPageFile`), com mínimo de 2304 MB;
   - o log passou a registrar o motivo da recusa e o código/tipo de saída do motor;
   - o teste do motor real deixou de ser pulado.
-- O `main` do checkout principal avançou por fast-forward até `5d39298`, a pedido do usuário. Sem push.
+- O `main` do checkout principal avançou por fast-forward até `023491c`, a pedido do usuário. Sem push.
 - Um segundo relato (404 em `/api/digitize/status` pelo leitorum.com) veio do servidor ligado desde 18/10,
   anterior à 086. O processo não tinha a rota.
 

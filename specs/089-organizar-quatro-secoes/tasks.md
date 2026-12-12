@@ -52,7 +52,7 @@ Caminhos relativos à raiz do repositório (`C:\Users\User\caderno`):
 
   Conferir os SHA-256 depois da cópia.
 - [X] T004 Criar `L/backend/app/services/organizer/engine.py`.
-  - É uma cópia de `DI/experiments/EXP-023/harness/organizer.py` (commit `58dac1e`).
+  - É uma cópia de `DI/experiments/EXP-023/harness/organizer.py` (commit `891b0a9`).
   - Única mudança: um cabeçalho de origem. Nenhuma alteração de lógica.
   - Criar também o `__init__.py`.
 - [X] T005 Criar `L/backend/app/services/organizer/loader.py`:
@@ -301,4 +301,4 @@ dados fictícios):**
   - **Teste:** `tests/theme-contrast-tokens.test.mjs` confere os pares de contraste dos 10 temas a partir do
     `palettes.css`. Ele falha com as cores antigas.
 - **Achado à parte:** o laço de redirecionamento do primeiro acesso sem login (`REQUIRE_AUTH=false` com o dono sem
-  senha) foi corrigido em 29/10/2026 (commit `209964c`).
+  senha) foi corrigido em 29/10/2026 (commit `b005319`).

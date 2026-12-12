@@ -47,7 +47,7 @@ Para assegurar a entrega pontual e a estabilidade arquitetural, os seguintes pon
 
 - **Novas Rotas de Navegação:** Nenhuma rota nova será registrada em `router/index.ts`. O trabalho aprimora as 25 rotas existentes.
 - **Novas Migrações Alembic ou Alterações no Banco de Dados:** O schema ativo no SQLite permanece intacto. Nenhuma coluna ou tabela nova será introduzida.
-- **Reintrodução de MapView, CanvasView ou TreeView:** As visualizações de grafos experimentais removidas no commit `7398da2` não serão restauradas. O acervo mantém seu foco funcional em `StudyGridView` e `StudyListView`.
+- **Reintrodução de MapView, CanvasView ou TreeView:** As visualizações de grafos experimentais removidas no commit `9316ae8` não serão restauradas. O acervo mantém seu foco funcional em `StudyGridView` e `StudyListView`.
 - **Novas Paletas de Cores ou 11º Tema:** O sistema mantém exatamente os 10 temas canônicos estabelecidos, focando apenas em assegurar contraste perfeito entre eles.
 - **Bibliotecas Externas de UI Pesadas:** Proibida a inclusão de frameworks utilitários volumosos que aumentem o bundle. Toda a estilização apoia-se em CSS moderno e componentes nativos Vue 3.
 

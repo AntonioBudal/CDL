@@ -83,8 +83,10 @@ As seções acima registram a convenção da emissão da 0.5. Por decisões post
 - **Prefixos:** além de `feature — …`, valem `correção — …`, `docs — …` e `teste — …`. No subprojeto
   `document-intelligence/`: `EXP-0NN(document-inteligence) …`.
 - **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated
-  with …" ([ADR-001](../adr/ADR-001-commits-sem-coautoria-de-ia.md)). Os 248 commits anteriores a 2026-12-11 que
-  têm a linha ficam como estão: o histórico publicado não é reescrito.
+  with …" ([ADR-001](../adr/ADR-001-commits-sem-coautoria-de-ia.md)). Em 2026-12-11 a `main` foi reescrita para tirar
+  a linha dos 248 commits antigos, sem mudar árvores, autores nem datas
+  ([ADR-003](../adr/ADR-003-reescrita-do-historico-sem-coautoria.md)). Hash antigo → novo:
+  [MAPA-DE-HASHES-2026-12-11](MAPA-DE-HASHES-2026-12-11.md).
 - **Versão:** SemVer 2.0.0 desde a F0.12.01, com fonte única em `caderno-leitura-0.1/VERSION`
   ([ROADMAP-0.12](ROADMAP-0.12.md), [CHANGELOG](../../CHANGELOG.md)).
 - **Push:** só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.

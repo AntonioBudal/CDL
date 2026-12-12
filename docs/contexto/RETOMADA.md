@@ -668,7 +668,7 @@ Com a conclusão da Feature 10 (F10), **todas as dez features do Roadmap 0.5 (F0
    - Compilação de produção do frontend (`npm run build`) concluída com sucesso.
    - Preservação estrita e integridade do banco de produção (`backend/data/caderno.db`), com testes operando hermeticamente em diretórios temporários (`tmp_path`).
 6. **Commit Atômico:**
-   - Commit `a4a81fe`: `feature — segurança de autenticação, abuso e infraestrutura`.
+   - Commit `5dfe98f`: `feature — segurança de autenticação, abuso e infraestrutura`.
 
 ---
 
@@ -1095,7 +1095,7 @@ em `backend\data\caderno.db`; manter por pelo menos 30 dias.
 - Banco no HD continua em `0030`; nenhuma chave instalada; `D:\Leitorum\vault` não existe ainda.
 
 ### Ambiente real (B023–B025, concluído em 28/10/2026)
-- **Ajuste antes da B023** (commit `50db4fe`): a chave passou a ser protegida pelo DPAPI no escopo da máquina,
+- **Ajuste antes da B023** (commit `89ac356`): a chave passou a ser protegida pelo DPAPI no escopo da máquina,
   porque o serviço `Leitorum` (NSSM) roda como `LocalSystem`. O `.env` fixa
   `LEITORUM_MEDIA_KEY_FILE=C:\Users\User\AppData\Local\Leitorum\media-master.key`.
 - **B023:** o usuário criou a chave; o código de recuperação ficou só com ele.
@@ -1161,7 +1161,7 @@ Spec aprovada com as recomendações Q1 a Q5:
 - **C:** adaptador dormente até 30 estudos revisados.
 
 ### Fatia A — organizador v2 (implementada em 28/10/2026)
-1. `app/services/organizer/engine_v2.py`: cópia literal do `organizer_v2.py` do EXP-025 (commit `f8ab9e0`). São
+1. `app/services/organizer/engine_v2.py`: cópia literal do `organizer_v2.py` do EXP-025 (commit `cd22f1f`). São
    as 4 pistas de referência lidas do próprio artefato (`extra_cues`). O `engine.py` não mudou.
 2. `loader.py` carrega `organizer-v2.json` (SHA-256 `9f6530a3…8aee`) e responde `version: "2"`. Um artefato com
    pistas diferentes das conhecidas dá `integrity_failed`.
@@ -1181,7 +1181,7 @@ Spec aprovada com as recomendações Q1 a Q5:
 1. **Migração `0033_organizer_feedback`:** as tabelas `organizer_feedback` (um registro por estudo, `CASCADE` por
    estudo e por usuário) e `organizer_user_state` (vazia até a fatia C).
 2. **Diff:** `app/services/organizer/feedback_signal.py`, cópia literal do `diff_signal.py` do EXP-024 (commit
-   `070c9e8`).
+   `6a543a5`).
 3. **Montagem do registro:** `app/services/organizer/feedback.py`, com seções e texto lido vindos do banco.
    - **Proteções:** só o dono, até 10 minutos depois de criar o estudo, um registro por estudo; teto de 256 KB e de
      80 linhas lidas.
@@ -1201,7 +1201,7 @@ Spec aprovada com as recomendações Q1 a Q5:
    - **lição:** pedidos de parada e reinício do serviço podem não chegar. Conferir sempre pelo log do NSSM.
 
 ### Fatia C — adaptador dormente (implementada em 28/10/2026)
-1. **Referência no EXP-025 (F05, commit `c8a5082`):**
+1. **Referência no EXP-025 (F05, commit `58f83a4`):**
    - `adapter_v2.py`: E1 + E2 + gating sobre o v2, sem `T_user`, *replay* nem portão-sombra, mais a guarda dos
      últimos 20 registros;
    - medição no teste do EXP-024 (Macro-F1 médio):
@@ -1632,11 +1632,11 @@ Spec aprovada com as recomendações Q1 a Q5:
 
 ## Fecho do lote 2 do 0.10 (2026-11-07)
 
-- **Features:** F0.10.05 (`e6ad68f`), F0.10.06 (`da4a675`), F0.10.07 (`d17ee7e`), F0.10.08 (`1ab3ae8`), F0.10.10
-  (`f7dbc58`). Não há F0.10.09. **Roadmap 0.10 concluído.**
+- **Features:** F0.10.05 (`8c9ab60`), F0.10.06 (`f6f40ff`), F0.10.07 (`a68676d`), F0.10.08 (`e4460e0`), F0.10.10
+  (`bfa97e4`). Não há F0.10.09. **Roadmap 0.10 concluído.**
 - **Suítes:** `npm test` 749/749 e `pytest` completo 788 aprovados e 4 pulados (sozinho, banco descartável,
   `LEITORUM_SECONDARY_BACKUP_DIR=""`, `LEITORUM_STORAGE_ROOT=""`); build ok.
-- **Falha antiga corrigida em commit próprio** (`0214933`): quatro testes de código-fonte (`theme-contrast-tokens`,
+- **Falha antiga corrigida em commit próprio** (`d5ed7ad`): quatro testes de código-fonte (`theme-contrast-tokens`,
   `dashboard-theme-contrast`, `feature-077-shell-mobile`, `friends`) falhavam quando o arquivo lido estava com CRLF
   — no checkout principal, o `DigitizeNotebookView.vue` passou a sair com CRLF depois do merge. Novo
   `tests/helpers/normalize-eol.mjs`, importado por eles.
@@ -1761,11 +1761,11 @@ Spec aprovada com as recomendações Q1 a Q5:
 
 ## Fecho do lote 1 do 0.11 (2026-11-09)
 
-- **Features:** F0.11.01 (`e433f23`, migração 0034), F0.11.02 (`22b3b32`, migração 0035), F0.11.03 (`a5354c4`),
-  F0.11.04 (`3480a4a`, migração 0036), F0.11.05 (`b1db1e9`).
+- **Features:** F0.11.01 (`5be8409`, migração 0034), F0.11.02 (`2346f2c`, migração 0035), F0.11.03 (`ebfc8cd`),
+  F0.11.04 (`99031d2`, migração 0036), F0.11.05 (`222df58`).
 - **Suítes:** `npm test` 774/774 (no checkout principal) e `pytest` completo 825 aprovados e 4 pulados (sozinho, banco
   descartável); build ok.
-- **Falha de feature anterior, em commit próprio** (`fd2c5fc`): o `alembic check` (`test_migration_matches_models`)
+- **Falha de feature anterior, em commit próprio** (`6b6de66`): o `alembic check` (`test_migration_matches_models`)
   acusou a `0035`: a chave estrangeira de `inbox_captures.chapter_id` foi criada sem nome (`ADD COLUMN ... REFERENCES`),
   e o SQLite só guarda o nome de chave declarada na tabela. A migração passou a usar o modo batch (recria
   `inbox_captures`, que nenhuma tabela referencia) com `fk_inbox_captures_chapter_id_chapters`. Ela ainda não tinha sido
@@ -1901,7 +1901,7 @@ Spec aprovada com as recomendações Q1 a Q5:
   intermitente** de feature anterior (086, `test_client_disconnect_kills_engine_and_cleans`): a desconexão simulada
   pela contagem de chamadas chegava antes de o motor falso subir quando a máquina estava carregada (a suíte levou 20
   minutos, o dobro do normal). O produto estava certo; o teste passou a desconectar só depois que o motor gravou o
-  rastro. Commit próprio `9a93645`; conferido 8 vezes seguidas; arquivo de digitalização inteiro 37/37 duas vezes.
+  rastro. Commit próprio `24aa302`; conferido 8 vezes seguidas; arquivo de digitalização inteiro 37/37 duas vezes.
 - Roadmap 0.11 concluído: F0.11.01 a F0.11.11. Em 2026-11-14 o usuário migrou o banco ativo até a 0039 (snapshot
   validado em `D:\Leitorum\backups\`, a raiz de armazenamento) e reiniciou o serviço, que funciona. (Antes: sem as
   migrações 0034 a 0039, procedimento do
@@ -1924,7 +1924,7 @@ Spec aprovada com as recomendações Q1 a Q5:
   (0.1 a 0.12, escrita à mão dos documentos do projeto, com fontes no cabeçalho do arquivo).
 - **Testes:** `test_app_version.py` (2) e `feature-114-versoes.test.mjs` (4: SemVer, utilitário, histórico ordenado com
   `alpha.N` = entregas, rodapé sem link e nenhum menu apontando para a tela); vizinhos verdes; build ok. Navegador:
-  rodapé com dica `0.12.0-alpha.1+0c8658c`, botão de 46 px no Sobre, tela com 12 roadmaps, `noindex`, contraste ≥
+  rodapé com dica `0.12.0-alpha.1+d71e42c`, botão de 46 px no Sobre, tela com 12 roadmaps, `noindex`, contraste ≥
   5,11:1 nos 10 temas, 375 e 1024 px sem rolagem lateral.
 
 ## F0.12.02 — Estudos publicados na web (2026-11-14)
@@ -1975,7 +1975,7 @@ Spec aprovada com as recomendações Q1 a Q5:
   vizinhos verdes; build ok. Navegador (arquivos fictícios): Goodreads com prévia (livro já existente casado por
   título/autor, novo com ISBN), atualizar + criar + resenha; Readwise na tela de leitor digital; contraste ≥ 4,76:1 nos
   10 temas; 375 px sem rolagem lateral, seletores de 46 px.
-- **Correção à parte** (`9f8d3ac`): a classe `visually-hidden` era usada sem definição em telas antigas
+- **Correção à parte** (`546cfaa`): a classe `visually-hidden` era usada sem definição em telas antigas
   (`EreaderImportView`, `CaptureItemCard`) e o texto para leitor de tela aparecia; agora é global em `style.css`.
 
 ## F0.12.04 — Feeds RSS, Atom e JSON (2026-11-15)

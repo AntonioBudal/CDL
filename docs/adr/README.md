@@ -15,5 +15,6 @@ Status possíveis: `PROPOSED`, `ACCEPTED`, `REJECTED`, `DEPRECATED`, `SUPERSEDED
 
 | ID | Título | Status | Origem | Data |
 | :--- | :--- | :--- | :--- | :--- |
-| [ADR-001](ADR-001-commits-sem-coautoria-de-ia.md) | Commits e PRs sem coautoria de IA; o histórico anterior não é reescrito | ACCEPTED | [spec 125](../../specs/125-organizacao-da-documentacao/spec.md) | 2026-12-11 |
+| [ADR-001](ADR-001-commits-sem-coautoria-de-ia.md) | Commits e PRs sem coautoria de IA; o histórico anterior não é reescrito | ACCEPTED (histórico: SUPERSEDED por ADR-003) | [spec 125](../../specs/125-organizacao-da-documentacao/spec.md) | 2026-12-11 |
 | [ADR-002](ADR-002-agents-fora-do-git.md) | Pasta `.agents/` fora do Git | ACCEPTED | [spec 125](../../specs/125-organizacao-da-documentacao/spec.md) | 2026-12-11 |
+| [ADR-003](ADR-003-reescrita-do-historico-sem-coautoria.md) | Histórico reescrito sem a coautoria de IA | ACCEPTED | [spec 126](../../specs/126-reescrita-do-historico-sem-coautoria/spec.md) | 2026-12-11 |

@@ -44,7 +44,7 @@ Caminhos relativos a `C:\Users\User\caderno`:
 ## Phase 3: Motor e carga (plan-A §1 e §2) — US1, FR-001 a FR-004
 
 - [x] A005 Criar `L/backend/app/services/organizer/engine_v2.py` como cópia de `E25/harness/organizer_v2.py`.
-  - **cabeçalho:** cópia literal do commit `f8ab9e0`; não editar sem repetir no experimento e regenerar o fixture;
+  - **cabeçalho:** cópia literal do commit `cd22f1f`; não editar sem repetir no experimento e regenerar o fixture;
   - **adaptações, só estas:**
     - o import passa a ser `from app.services.organizer import engine as org`;
     - saem o `sys.path` e o `ARTIFACT`;
