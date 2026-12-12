@@ -2,6 +2,7 @@
 
 * **Criado em:** 2026-12-11
 * **Status:** `APPROVED` pelo usuário em 2026-12-11 ("Aprovado o EXP-062"), com o download de amostras do §5.
+  Concluído em 2026-12-11: `coleta_encerrada` ([report](./report.md)).
 * **Frente:** coleta web + rotulador próprio, benchmark 1 de 3:
   * **EXP-062, descoberta (este);**
   * EXP-063, pré-rotulagem e protótipo do rotulador;

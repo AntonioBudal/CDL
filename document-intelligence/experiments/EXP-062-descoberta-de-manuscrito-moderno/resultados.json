@@ -1,0 +1,95 @@
+{
+ "experimento": "EXP-062",
+ "nota": "só números, licenças e nomes de fontes; sem imagem nem texto",
+ "limite_pagina_impressa": 0.9838,
+ "limite_linha_spec": {
+  "q": 0.99,
+  "limite": 0.9991,
+  "linhas": 1000,
+  "por_conjunto": {
+   "validacao": 0.978,
+   "validacao_gnhk": 0.9995
+  },
+  "mediana": 0.8821
+ },
+ "impresso_sintetico": {
+  "linhas": 300,
+  "limite": 0.9991,
+  "acima_do_limite": 113,
+  "fracao_separada": 0.3767,
+  "mediana": 0.9979,
+  "percentis": {
+   "0.05": 0.9838,
+   "0.25": 0.9923,
+   "0.5": 0.9979,
+   "0.75": 0.9996
+  }
+ },
+ "fontes": [
+  {
+   "nome": "ia-pt-1900",
+   "situacao": "APPROVED",
+   "paginas_no_escopo": 12204,
+   "paginas_amostradas": 30,
+   "impressas": 27,
+   "linhas_detectadas_media": 49.1,
+   "uteis_por_pagina_media": 1.4,
+   "fracao_paginas_com_uteis": 0.067,
+   "aproveitamento": 0.028,
+   "media": 17085.6,
+   "baixo": 0.0,
+   "alto": 41493.6,
+   "pessoas_metadados": 37,
+   "pessoas": 2,
+   "gb": 9.5,
+   "licencas": {
+    "CC BY-NC-ND": 108,
+    "CC BY-NC-SA": 19,
+    "domínio público": 146,
+    "CC0": 7,
+    "CC BY-SA": 1,
+    "CC BY": 7,
+    "CC BY-ND": 6,
+    "CC BY-NC": 2
+   }
+  },
+  {
+   "nome": "commons-pt-1900",
+   "situacao": "APPROVED",
+   "paginas_no_escopo": 250,
+   "paginas_amostradas": 30,
+   "impressas": 5,
+   "linhas_detectadas_media": 20.5,
+   "uteis_por_pagina_media": 2.97,
+   "fracao_paginas_com_uteis": 0.333,
+   "aproveitamento": 0.145,
+   "media": 741.7,
+   "baixo": 208.3,
+   "alto": 1366.7,
+   "pessoas_metadados": 119,
+   "pessoas": 39,
+   "gb": 0.29,
+   "licencas": {
+    "CC0": 10,
+    "domínio público": 103,
+    "CC BY-SA": 127,
+    "CC BY": 10,
+    "outra: PDM-owner": 1,
+    "outra: No restrictions": 1,
+    "outra: Attribution": 7
+   }
+  }
+ ],
+ "portao": {
+  "linhas_baixo": 208.3,
+  "pessoas": 39,
+  "gb": 0.29,
+  "fontes": [
+   "commons-pt-1900"
+  ],
+  "G1": false,
+  "G2": false,
+  "G3": true,
+  "decisao": "coleta_encerrada"
+ }
+}

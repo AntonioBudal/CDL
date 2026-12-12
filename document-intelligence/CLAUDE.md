@@ -306,6 +306,14 @@ uv run python -m leitorum_di
   21,1 % do Dp (−0,49; a regra pedia −1,0; nenhuma semente passa sozinha), GNHK 11,5 % (12,5 %), autor 51,2 %
   (53,4 %). Os ganhos do Emuru e do modelo de língua se sobrepõem (1,2 ponto no guloso, 0,5 com o feixe). Com
   dados abertos e licença limpa, o site está perto do teto; falta manuscrito em português com licença.
+- **EXP-062 concluído em 2026-12-11** ([report](./experiments/EXP-062-descoberta-de-manuscrito-moderno/report.md)):
+  frente de coleta web, benchmark 1 de 3. Validações congeladas em `splits/validacao-v1.json` (BRESSAY val 500 +
+  GNHK val 500, ids e SHA-256; teste em `tests/splits/`). Levantamento de manuscrito em português de 1900 em
+  diante com licença no item (Internet Archive, Commons, Zenodo, BBM, CE-DOHS) e triagem de 60 páginas com o
+  motor. **Coleta na internet encerrada:** limite de baixo de 208 linhas úteis (portão 6.000) e 39 pessoas
+  (50); o IA é quase todo impresso (27 de 30 páginas) e o Commons pequeno (250 arquivos). A regra de impresso
+  por linha não separava (38 %); passou a ser por página (mediana ≥ 0,9838). O EXP-063 (rotulador) fica só com
+  LdoD, TraPrInq e eventuais respostas de licença.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

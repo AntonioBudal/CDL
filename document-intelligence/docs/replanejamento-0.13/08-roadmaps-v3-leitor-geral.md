@@ -67,6 +67,11 @@
 > língua, fica 0,49 ponto à frente do motor no BRESSAY (a regra pedia 1,0); o motor fica como está. O próximo
 > salto depende de manuscrito em português com licença para produto
 > ([report](../../experiments/EXP-061-leitor-approved-com-modelo-de-lingua/report.md)).
+>
+> **EXP-062 (2026-12-11):** manuscrito moderno em português com licença no item, sem transcrição, não existe em
+> volume nos canais abertos: 208 linhas úteis no limite de baixo (portão 6.000), 39 pessoas. A coleta na
+> internet acaba; o rotulador fica para LdoD, TraPrInq e respostas de licença
+> ([report](../../experiments/EXP-062-descoberta-de-manuscrito-moderno/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
