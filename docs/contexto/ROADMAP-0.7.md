@@ -1,5 +1,9 @@
 # Roadmap 0.7 — A Experiência de Estudos do Leitorum
 
+> **Situação real (2026-12-11):** roadmap fechado (versão `0.7.0`, atribuída na F0.12.01); último commit em 2026-10-09. As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 **Data oficial de emissão:** 2026-10-03  
 **Status do Roadmap:** Planejamento Arquitetural Concluído. Pronto para Ciclo Spec Kit (`speckit-specify` → `speckit-implement`).  
 **Regra Geral de Governança:** Todas as quinze features (**F 0.7.1 a F 0.7.15**) estão estritamente **NÃO INICIADAS**. Nenhuma linha de código será escrita fora do fluxo formal do GitHub Spec Kit, respeitando a convenção **1 Feature = 1 Commit Atômico**.

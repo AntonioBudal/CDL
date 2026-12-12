@@ -1,12 +1,18 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-11-09, no fecho do lote 1 do 0.11 (conversa em worktree, levada ao `main`).
-**Para quem:** cada conversa nova de lote (0.10, 0.11, 0.12). Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
-de mexer em código. Ao encerrar, atualize este arquivo e `caderno-leitura-0.1/docs/contexto/RETOMADA.md`.
+**Atualizado em:** 2026-12-11, na organização da documentação (spec 125). Antes: 2026-11-16, no fecho do 0.12.
+**Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
+de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
+Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ---
 
 ## 1. Onde estamos
+
+- **Em 2026-12-11:** versão `0.12.0`. O Roadmap 0.12 fechou em 2026-11-16 (abaixo). Depois dele entrou a spec **124**
+  (modelo de língua na digitalização, `4179ebc`, 2026-12-10), sem subir a versão (**a confirmar** se vira `0.12.1`).
+  A spec **125** organizou a documentação. Próximo roadmap de produto: a definir pelo usuário. Os roadmaps 0.13 a
+  0.16 estão só planejados, em `document-intelligence/docs/replanejamento-0.13/`.
 
 - **Plano mestre** de 2026-11-01, renumerado para **0.10, 0.11 e 1.0** (os números 0.8 e 0.9 já eram roadmaps
   entregues), com prazo de 15/11/2026. O 0.10 e o 0.11 foram entregues até 2026-11-14; nesse dia o usuário renomeou o
@@ -68,7 +74,7 @@ carregada, ela chegava antes de o motor falso subir; corrigido só no teste, em 
 
 **Roadmap 0.11 concluído** (F0.11.01 a .11). Próximo: **Roadmap 0.12** (abaixo), a começar pela spec 114.
 
-### Roadmap 0.12 (antigo "1.0": comunidade, ecossistema e versões) — nada iniciado
+### Roadmap 0.12 (antigo "1.0": comunidade, ecossistema e versões) — fechado em 2026-11-16
 
 Em 2026-11-14 o usuário renomeou o Roadmap 1.0 para **0.12** (a 1.0 ainda está longe) e acrescentou, como primeira
 feature, a versão no rodapé e a tela escondida "Evolução das versões". Detalhes, ordem e convenção de versão
@@ -97,12 +103,15 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
 ## 2. Como trabalhamos (decisões do usuário em vigor)
 
 - **Spec Kit:** spec, plano e tarefas **juntos** em `specs/NNN-*/`, uma aprovação por feature; depois, executar até o
-  fim sem parar em checkpoints. Próximo número livre de spec: **124**.
+  fim sem parar em checkpoints. Próximo número livre de spec: **126**.
 - **Testes:** suítes completas (`npm test` e `pytest` inteiro) **a cada 5 features**; entre elas, `npm run build` e os
   testes novos da feature. Falha de feature anterior vai em **commit próprio**.
 - **Commit** logo depois do build (vale mesmo contra o AGENTS.md §6, por decisão do usuário). Mensagem em português,
-  curta: `feature — …`, `correção — …`, `docs — …`, com a linha `Co-Authored-By` de sempre.
-- **Push** só quando o usuário pedir. Nunca commitar `query`, `stop` nem `.claude/`.
+  curta: `feature — …`, `correção — …`, `docs — …`. **Sem `Co-Authored-By` de IA** nem linha "Generated with …"
+  em commits e PRs, desde 2026-12-11 (`docs/adr/ADR-001-commits-sem-coautoria-de-ia.md`); o histórico anterior não
+  é reescrito.
+- **Push** só quando o usuário pedir. Nunca commitar `query`, `stop`, `.claude/` nem `.agents/` (fora do Git desde a
+  spec 125).
 - **Versão (desde a F0.12.01):** SemVer 2.0.0, fonte única em `caderno-leitura-0.1/VERSION`. Ao concluir cada feature
   do roadmap em andamento, no mesmo commit: subir o `alpha.N` em `VERSION`, `frontend/package.json` e
   `frontend/package-lock.json` (as duas entradas) e marcar `done: true` em `frontend/src/data/versionHistory.ts` (o
@@ -168,7 +177,7 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
   banco antes de checar o administrador. Corrigido; testes em `test_security_privileged_access.py`.
 - **097, isolamento do banco nos testes** (`specs/097-isolamento-banco-testes/`, renumerada de 086): `conftest.py`
   com banco temporário e guarda em `sqlite3.connect` e `sqlite3.dbapi2.connect`; 11 testes-guarda.
-- Handoffs das conversas laterais, mantidos para consulta: `docs/contexto/handoffs/`.
+- Handoffs das conversas laterais, mantidos para consulta: `docs/arquivo/handoffs/` (antes em `docs/contexto/handoffs/`).
 
 ## 5. Pendências e pontos a conferir
 

@@ -1,5 +1,9 @@
 # Roadmap 0.3 — Gestão, Visualização e Produtividade
 
+> **Situação real (2026-12-11):** roadmap fechado em 2026-09-19 (versão `0.3.0`, atribuída na F0.12.01). As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 Data: 2026-09-15. **Nenhuma tarefa começou.** Os requisitos e recomendações abaixo são planejamento de transição. Código legado ou propostas anteriores não atribuem avanço.
 
 ## Quadro oficial

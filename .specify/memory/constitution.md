@@ -31,7 +31,7 @@ Este documento estabelece as regras fundacionais, restrições arquiteturais e d
    - `speckit.tasks`: Decomposição em tarefas atômicas e sequenciadas.
    - `speckit.analyze`: Verificação de conformidade com esta Constituição.
    - `speckit.implement`: Execução das alterações sob demanda do usuário.
-3. **Regra de Estado do Roadmap:** As dez tarefas do Roadmap 0.3 (T01 a T10) estão estritamente **NÃO INICIADAS**. A presença de rascunhos, patches ou código prévio não valida avanço de entrega.
+3. **Regra de Estado do Roadmap:** O estado das features fica registrado em `docs/contexto/HANDOFF.md` (e o histórico em `docs/HISTORICO-ROADMAPS.md`). Nenhuma feature é marcada como iniciada ou concluída sem o ciclo Spec Kit aprovado pelo usuário. A presença de rascunhos, patches ou código prévio não valida avanço de entrega. *(Emenda 1.1.0: a redação original fixava as tarefas T01 a T10 da 0.3 como não iniciadas, estado vencido desde 2026-09-19.)*
 
 ### V. Resiliência Operacional, Transações e Migrações Seguras
 1. **Backup Pré-Migração:** Antes de qualquer migração de schema arriscada, um backup consistente do acervo deve ser gerado e validado.
@@ -63,4 +63,4 @@ Este documento estabelece as regras fundacionais, restrições arquiteturais e d
 2. **Emendas:** Emendas a esta Constituição devem ser registradas em documento de histórico de decisões com a justificativa técnica.
 3. **Auditoria:** Todo fechamento de ciclo ou entrega de feature deve validar o cumprimento dos artigos aqui dispostos antes do aceite final.
 
-**Versão:** 1.0.0 | **Ratificado:** 2026-09-15 | **Autoridade:** Tech Lead Caderno de Leitura
+**Versão:** 1.1.0 | **Ratificado:** 2026-09-15 | **Última emenda:** 2026-12-11 (IV.3, [spec 125](../../specs/125-organizacao-da-documentacao/spec.md)) | **Autoridade:** Tech Lead Caderno de Leitura

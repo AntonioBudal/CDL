@@ -1,6 +1,10 @@
 <USER_REQUEST>
 # Leitorum — Especificação Técnica de Execução: Roadmap 0.8
 
+> **Situação real (2026-12-11):** roadmap fechado (versão `0.8.0`, atribuída na F0.12.01); último commit em 2026-10-12. As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 **Documento de Engenharia e Design System para o Antigravity**
 
 **Versão do Documento:** 1.1.0-EXEC

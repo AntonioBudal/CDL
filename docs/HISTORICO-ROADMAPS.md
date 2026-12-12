@@ -1,9 +1,38 @@
 # Histórico de Roadmaps e Convenção de Versionamento Git
 
-**Projeto:** Caderno de Leitura (CDL)  
+**Projeto:** Leitorum (antigo Caderno de Leitura, CDL)  
 **Repositório Oficial:** [https://github.com/AntonioBudal/CDL](https://github.com/AntonioBudal/CDL)  
 **Remote:** `https://github.com/AntonioBudal/CDL.git`  
-**Data:** 19 de setembro de 2026  
+**Data:** 19 de setembro de 2026; atualizado em 2026-12-11 (§0, versões 0.5 em diante e §2, [spec 125](../specs/125-organizacao-da-documentacao/spec.md))  
+
+---
+
+## 0. Visão geral (atualizado em 2026-12-11)
+
+Levantado pelo `git log` (mensagens `versão …`, `feature — …`, `docs — fecho …`), pelas pastas `specs/`, pelo
+`caderno-leitura-0.1/VERSION`, pela linha do tempo `frontend/src/data/versionHistory.ts` (F0.12.01) e pelo
+[HANDOFF](contexto/HANDOFF.md). O que não pôde ser confirmado fica marcado **a confirmar com o usuário**.
+
+| Roadmap | Tema | Emitido | Fechado | Features | Specs | Situação |
+| :--- | :--- | :--- | :--- | ---: | :--- | :--- |
+| 0.1 | Base inicial | 2026-09-10 | 2026-09-10 (`485b29a`) | 8 tarefas | — | Fechado |
+| 0.2 | Acesso em rede e aparência | 2026-09-15 | 2026-09-15 (`bad8099`) | — | — | Fechado |
+| [0.3](contexto/ROADMAP-0.3.md) | Gestão, visualização e produtividade | 2026-09-15 | 2026-09-19 (`3d7fb06`) | 10 | 001–016 | Fechado |
+| [0.4](contexto/ROADMAP-0.4.md) | Navegação espacial e relações | 2026-09-19 | 2026-09-19 (`89dc0cd`) | 10 | 017–026 (027 **a confirmar**) | Fechado |
+| [0.5](contexto/ROADMAP-0.5.md) | Multiusuário e social | 2026-09-20 | **a confirmar** (último commit 2026-09-26, `82e08c1`) | 10 | 028–039 | Fechado |
+| [0.6](contexto/ROADMAP-0.6.md) | Leitura ativa e presença pública | 2026-09-27 | **a confirmar** (último commit 2026-10-03, `a4a81fe`) | 10 | 040–049 | Fechado |
+| [0.7](contexto/ROADMAP-0.7.md) | A experiência de estudos | 2026-10-03 | **a confirmar** (último commit 2026-10-09, `68e3094`) | 15 | 050–064 | Fechado |
+| [0.8](contexto/ROADMAP-0.8.md) | Curadoria editorial de cada área | 2026-10-10 | **a confirmar** (último commit 2026-10-12, `97f76b7`) | 10 | 065–081 (mapeamento **a confirmar**) | Fechado |
+| [0.9](contexto/ROADMAP-0.9.md) | Revisão de interface e estabilização | 2026-10-18 | **a confirmar** | 5 | 082–085 | Fechado na linha do tempo; F05 "não iniciada" no documento, **a confirmar** |
+| avulsas | Digitalização, armazenamento e cofre | 2026-10-27 | 2026-10-28 | 6 | 086–091 | Entregues fora do Roadmap 0.9 |
+| 0.10 | Redesenho, segurança e ergonomia | 2026-11-01 | 2026-11-07 | 10 | 092–102 | Fechado (`0.10.0`) |
+| 0.11 | Motores de estudo | 2026-11-09 | 2026-11-14 | 11 | 103–113 | Fechado (`0.11.0`) |
+| [0.12](contexto/ROADMAP-0.12.md) | Comunidade, ecossistema e versões (antigo "1.0") | 2026-11-14 | 2026-11-16 | 10 | 114–123 | Fechado (`0.12.0`) |
+| pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | 2026-12-10 (`4179ebc`) | 1 | 124 | Entregue; versão **a confirmar** (`VERSION` segue `0.12.0`) |
+| 0.13–0.16 | Leitor geral de manuscritos | 2026-11-16 (v2) e 2026-11-20 (v3) | — | — | — | Planejados no [document-intelligence](../document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md); por ora só experimentos `EXP-0xx` |
+
+O 0.10 e o 0.11 não têm documento `ROADMAP-0.x.md` próprio: o plano mestre de 2026-11-01 e as tabelas de
+entrega estão no [HANDOFF](contexto/HANDOFF.md) §1.
 
 ---
 
@@ -27,10 +56,10 @@ Esta seção documenta com rigor e transparência as evidências materiais encon
 
 ### Versão 0.2 — Acesso em Rede e Aparência
 - **Evidências encontradas:**
-  - Relatório de auditoria inicial de 15/09/2026 em `docs/contexto/AUDITORIA-INICIAL.md`.
+  - Relatório de auditoria inicial de 15/09/2026 em `docs/arquivo/AUDITORIA-INICIAL.md`.
   - Registro de retomada em `docs/contexto/RETOMADA.md` (sessão de 15/09/2026).
   - Cabeçalho `a/` do patch de transição `infra-0.3.patch` (criado em 13/09/2026) que atesta a versão `0.2.0-alpha.1`.
-  - Documento de transição `LEIA-ME-TRANSICAO.md` confirmando a base estável pré-0.3.
+  - Documento de transição `docs/arquivo/LEIA-ME-TRANSICAO.md` confirmando a base estável pré-0.3.
 - **Componentes identificados:**
   - Inicializador `iniciar.py` ampliado com flags `--host`, `--port`, `--ip` e impressão de QR Code ASCII no terminal para pareamento de celulares e tablets na rede local/Tailscale.
   - Script executável `INICIAR-REDE.cmd`.
@@ -84,6 +113,56 @@ Esta seção documenta com rigor e transparência as evidências materiais encon
     - Iconografia vetorial Lucide integrada e erradicação de emojis / alusões a IA (F09)
   - Cobertura de testes: 223 testes de frontend aprovados (`npm test`), 199 testes de backend aprovados (`pytest`), compilação de produção Vite limpa em 3.26s.
 - **Grau de confiança:** **100% (Código Atual Íntegro e Validado)**.
+
+---
+
+### Versões 0.5 a 0.9 — 1 commit por feature
+
+A partir da 0.5, cada feature entrou com seu próprio commit `feature — …` (§2). Os documentos `ROADMAP-0.5` a
+`ROADMAP-0.9` guardam o planejamento original, com as linhas "NÃO INICIADA" da emissão; um aviso no topo de cada
+um aponta para esta tabela. A linha do tempo da F0.12.01 dá os cinco roadmaps como fechados, mas sem data de
+fecho registrada.
+
+- **0.5 — Multiusuário e social** (emitido em 2026-09-20; specs 028–039; commits `cc48f16` a `82e08c1`): contas
+  locais e Google, sincronização, perfil, amizades, compartilhamento, administração, notificações e segurança da
+  conta. A troca de nome para Leitorum (`c6fb645`) aconteceu neste período.
+- **0.6 — Leitura ativa e presença pública** (2026-09-27; specs 040–049; `6381323` a `a4a81fe`).
+- **0.7 — A experiência de estudos** (2026-10-03; specs 050–064; `7f389d9` a `68e3094`).
+- **0.8 — Curadoria editorial de cada área** (2026-10-10; specs 065–081; `2a3c0f9` a `97f76b7`). O roadmap teve
+  subitens (0.8.10, 0.8.13.5, 0.8.14, 0.8.15); o mapeamento exato das specs às features está **a confirmar**.
+- **0.9 — Revisão de interface e estabilização** (2026-10-18; specs 082–085; F01 a F04 em `c4281b9`,
+  `2bf2dc1`, `91d1721`, `8c0c3d9`). A F05 (acessibilidade e cores) consta como "NÃO INICIADA" no documento; as
+  correções de contraste de todos os temas (2026-10-29) podem tê-la cumprido, **a confirmar com o usuário**.
+
+### Entregas avulsas (2026-10-27 e 28)
+
+Pedidas pelo usuário fora do Roadmap 0.9 (registro na [RETOMADA](contexto/RETOMADA.md)): digitalizar caderno
+(086), autorização antes do backup (087), trava de memória da digitalização (088), organizar nas 4 seções (089),
+armazenamento no HD, cofre e cotas (090) e organizador v2 (091).
+
+### Versões 0.10 a 0.12 — plano mestre de 2026-11-01
+
+O plano mestre de 2026-11-01 foi numerado 0.10, 0.11 e 1.0, com prazo de 15/11/2026. Em 2026-11-14 o usuário
+renomeou o "1.0" para **0.12**, porque a 1.0 ainda está longe. Entregas, commits e resultados das suítes de cada
+lote: [HANDOFF](contexto/HANDOFF.md) §1.
+
+- **0.10 — Redesenho, segurança e ergonomia:** 2026-11-01 a 2026-11-07, specs 092–102.
+- **0.11 — Motores de estudo:** 2026-11-09 a 2026-11-14, specs 103–113.
+- **0.12 — Comunidade, ecossistema e versões:** 2026-11-14 a 2026-11-16, specs 114–123. A F0.12.01 adotou o
+  SemVer 2.0.0, com fonte única em `caderno-leitura-0.1/VERSION`, e deu número às versões anteriores.
+
+### Depois do 0.12
+
+- **Modelo de língua na digitalização** (spec 124, `4179ebc`, 2026-12-10): veio do EXP-059 do
+  `document-intelligence/`. Não subiu a versão; se ela vira `0.12.1` ou entra no próximo roadmap está **a
+  confirmar**.
+
+### Planejados: 0.13 a 0.16
+
+Planejados no subprojeto (`document-intelligence/docs/replanejamento-0.13/`; versão v3, "leitor geral", de
+2026-11-20): 0.13 régua e coleta multi-pessoa, 0.14 leitor geral v1, 0.14.5 coleta pelo próprio Leitorum, 0.15
+leitor geral v2, léxico e ordem, 0.16 fórmulas, zonas e LDF 2.1. Até 2026-12-11 o trabalho seguiu só como
+experimentos (`EXP-0xx`); nenhuma feature de produto desses roadmaps foi aberta.
 
 ---
 
@@ -142,3 +221,17 @@ Nenhuma feature é commitada diretamente. O fluxo segue o ciclo completo:
   - `feature — autenticação local`
   - `feature — sincronização em nuvem`
   - `feature — perfil do leitor`
+
+### Prática em vigor (atualizado em 2026-12-11)
+
+O ciclo de 10 passos acima é o da emissão da 0.5. Por decisões posteriores do usuário (registradas no
+[HANDOFF](contexto/HANDOFF.md) §2 e no [CONTRIBUTING](../CONTRIBUTING.md)):
+
+- spec, plano e tarefas são escritos **juntos** e aprovados numa vez só; a execução segue até o aceite;
+- o commit sai logo depois do build; as suítes completas (`pytest` e `npm test`) rodam **a cada 5 features**, e
+  falha de feature anterior vai em commit próprio;
+- além de `feature — …`, valem `correção — …`, `docs — …` e `teste — …`; no subprojeto,
+  `EXP-0NN(document-inteligence) …`;
+- desde 2026-12-11, commits e PRs **não levam `Co-Authored-By` de IA** nem a linha "Generated with …"
+  ([ADR-001](adr/ADR-001-commits-sem-coautoria-de-ia.md)); o histórico anterior não é reescrito;
+- desde a F0.12.01, a versão segue o SemVer 2.0.0 ([CHANGELOG](../CHANGELOG.md)).

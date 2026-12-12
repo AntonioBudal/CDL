@@ -36,3 +36,8 @@ dist/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Ferramentas de agentes (geradas localmente; ver docs/adr/ADR-002-agents-fora-do-git.md)
+.agents/
+caderno-leitura-0.1/.agents/
+caderno-leitura-0.1/.specify/
