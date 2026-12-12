@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# Hook commit-msg do Leitorum (spec 127). Ativar uma vez por clone:
+#   git config core.hooksPath .githooks
+# Padrão: AGENTS.md §6 e docs/contexto/CONVENCAO-GIT.md.
+
+arquivo="$1"
+# Primeira linha que não é comentário nem vazia.
+assunto=$(grep -v '^#' "$arquivo" | sed '/^[[:space:]]*$/d' | head -n 1 | tr -d '\r')
+
+recusar() {
+  {
+    echo "Mensagem fora do padrão do Leitorum: $1"
+    echo ""
+    echo "  App: feature — …  |  correção — …  |  docs — …  |  teste — …   (travessão —, em português)"
+    echo "  DI:  EXP-0NN(document-inteligence) …  |  F-DI-NN.NN(document-inteligence) …  |  docs(document-inteligence) …"
+    echo ""
+    echo "Ajuste pequeno da mesma tarefa ainda local entra no mesmo commit (git commit --amend)."
+  } >&2
+  exit 1
+}
+
+[ -n "$assunto" ] || recusar "assunto vazio"
+
+if grep -qiE '^Co-Authored-By:.*(claude|anthropic|copilot|openai|chatgpt|gemini)' "$arquivo" \
+   || grep -qiE '(Generated with|Gerado com) .*(Claude|Copilot|ChatGPT|Gemini)' "$arquivo"; then
+  recusar "coautoria ou assinatura de IA não entra em commits (ADR-001)"
+fi
+
+# Mensagens que o próprio git gera.
+if printf '%s' "$assunto" | grep -qE '^(Merge |Revert "|fixup! |squash! |amend! )'; then
+  exit 0
+fi
+
+if printf '%s' "$assunto" | grep -qE '^(feature|correção|docs|teste) — [^ ].*$'; then
+  exit 0
+fi
+
+if printf '%s' "$assunto" | grep -qE '^(EXP-[0-9]{3}[A-Z]?|F-DI-[0-9]+\.[0-9]+|docs)\(document-inteligence\) [^ ].*$'; then
+  exit 0
+fi
+
+recusar "\"$assunto\""

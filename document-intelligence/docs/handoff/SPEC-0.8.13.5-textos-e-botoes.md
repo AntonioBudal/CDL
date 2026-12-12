@@ -2,7 +2,7 @@
 
 * **Preparado por:** Claude Code, em 2026-10-12, a partir do pedido do usuário ("Textos mais botões").
 * **Destino:** insumo para o Antigravity rodar `speckit.specify`. Não altera código.
-* **Base:** leitura (sem alteração) de `caderno-leitura-0.1/frontend/src/` no commit `e7a3875`. Análise **estática**:
+* **Base:** leitura (sem alteração) de `caderno-leitura-0.1/frontend/src/` no commit `1ff9746`. Análise **estática**:
   nada foi renderizado. Os casos listados na seção 4 são **candidatos calculados**, não defeitos vistos em tela.
 * **Posição no roadmap:** entra entre a 0.8.13 (`078-conteudo-responsivo`) e a 0.8.14 (visualizações móveis).
 * **Numeração em `specs/`:** a próxima pasta livre é `079`, mas `.specify/feature.json` e o contrato

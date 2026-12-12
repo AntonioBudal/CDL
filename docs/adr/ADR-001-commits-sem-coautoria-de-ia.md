@@ -10,7 +10,7 @@
 
 ## 1. Contexto e problema
 
-De 2026-09-30 (`2349e77`) até 2026-12-11, os commits feitos com agentes levavam a linha
+De 2026-09-30 (`fe2461a`) até 2026-12-11, os commits feitos com agentes levavam a linha
 `Co-Authored-By: Claude …`: 248 dos 330 commits (230 com "Opus 5.5" e 18 com "Fable 5.1"). Por causa dela, o
 GitHub mostra o Claude como coautor de cada um desses commits e na lista de contribuidores do repositório. A regra
 de pôr a linha estava no `docs/contexto/HANDOFF.md` §2. O usuário pediu para tirar o Claude como contribuidor.

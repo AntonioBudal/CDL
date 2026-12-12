@@ -10,7 +10,7 @@ Cada item traz a decisão, o motivo e as alternativas descartadas.
 
 **Decisão**: o código fica em `backend/app/services/organizer/`, em Python puro, e roda dentro do processo do
 backend. Dois módulos:
-- **`engine.py`**: cópia da implementação de referência do EXP-023 (`harness/organizer.py`, commit `891b0a9`),
+- **`engine.py`**: cópia da implementação de referência do EXP-023 (`harness/organizer.py`, commit `c6a9f67`),
   sem mudança de lógica. O cabeçalho registra a origem.
 - **`loader.py`**:
   - carrega o artefato uma vez, sob um lock;

@@ -80,7 +80,7 @@ Caminhos relativos a `C:\Users\User\caderno`:
   `F05(document-inteligence) [EXP-025] adaptador de referencia (E1+E2+gating sobre o v2)`.
 
   **Resultado:**
-  - commit `58f83a4`;
+  - commit `e483caa`;
   - auditoria aprovada com 3 ressalvas, todas atendidas: os arquivos da F05 versionados junto com o benchmark, as
     metas da H5 registradas e páginas de **validação** nos testes e na paridade;
   - fixture `bef19d26…`, determinístico.

@@ -256,7 +256,7 @@ escuro e E-Ink, só com teclado.
 
 ## 6. Assumptions & Dependencies
 
-- A pipeline e o artefato vêm do EXP-023 (commit `891b0a9`), na configuração aceita no ADR-010:
+- A pipeline e o artefato vêm do EXP-023 (commit `c6a9f67`), na configuração aceita no ADR-010:
   - decodificação só por custo de troca ponderado pela coesão;
   - transição e propagação desligadas.
 

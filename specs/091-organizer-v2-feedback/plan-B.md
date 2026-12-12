@@ -4,7 +4,7 @@
 
 **Base**:
 - [spec.md](spec.md): US2 e US4; FR-005 a FR-010 e FR-016; SC-002, SC-003, SC-006 e SC-007; decisões Q2, Q4 e Q5;
-- referência do diff: `document-intelligence/experiments/EXP-024/harness/diff_signal.py` (commit `88f86c3`).
+- referência do diff: `document-intelligence/experiments/EXP-024/harness/diff_signal.py` (commit `282562c`).
 
 **Status**: Concluído em 2026-10-28 ([tasks-B.md](tasks-B.md), B001 a B027). O banco do D: está em `0033`, e o primeiro
 registro real foi conferido só por contagens. Desvio: teto de 80 linhas lidas em vez de 400 (B008).

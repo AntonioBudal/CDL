@@ -19,16 +19,16 @@ Levantado pelo `git log` (mensagens `versão …`, `feature — …`, `docs — 
 | 0.2 | Acesso em rede e aparência | 2026-09-15 | 2026-09-15 (`bad8099`) | — | — | Fechado |
 | [0.3](contexto/ROADMAP-0.3.md) | Gestão, visualização e produtividade | 2026-09-15 | 2026-09-19 (`3d7fb06`) | 10 | 001–016 | Fechado |
 | [0.4](contexto/ROADMAP-0.4.md) | Navegação espacial e relações | 2026-09-19 | 2026-09-19 (`89dc0cd`) | 10 | 017–026 (027 **a confirmar**) | Fechado |
-| [0.5](contexto/ROADMAP-0.5.md) | Multiusuário e social | 2026-09-20 | **a confirmar** (último commit 2026-09-26, `82e08c1`) | 10 | 028–039 | Fechado |
-| [0.6](contexto/ROADMAP-0.6.md) | Leitura ativa e presença pública | 2026-09-27 | **a confirmar** (último commit 2026-10-03, `5dfe98f`) | 10 | 040–049 | Fechado |
-| [0.7](contexto/ROADMAP-0.7.md) | A experiência de estudos | 2026-10-03 | **a confirmar** (último commit 2026-10-09, `8a77352`) | 15 | 050–064 | Fechado |
-| [0.8](contexto/ROADMAP-0.8.md) | Curadoria editorial de cada área | 2026-10-10 | **a confirmar** (último commit 2026-10-12, `a6ab7d1`) | 10 | 065–081 (mapeamento **a confirmar**) | Fechado |
+| [0.5](contexto/ROADMAP-0.5.md) | Multiusuário e social | 2026-09-20 | **a confirmar** (último commit 2026-09-26, `b460d5c`) | 10 | 028–039 | Fechado |
+| [0.6](contexto/ROADMAP-0.6.md) | Leitura ativa e presença pública | 2026-09-27 | **a confirmar** (último commit 2026-10-03, `ce87e88`) | 10 | 040–049 | Fechado |
+| [0.7](contexto/ROADMAP-0.7.md) | A experiência de estudos | 2026-10-03 | **a confirmar** (último commit 2026-10-09, `fd74459`) | 15 | 050–064 | Fechado |
+| [0.8](contexto/ROADMAP-0.8.md) | Curadoria editorial de cada área | 2026-10-10 | **a confirmar** (último commit 2026-10-12, `32b8201`) | 10 | 065–081 (mapeamento **a confirmar**) | Fechado |
 | [0.9](contexto/ROADMAP-0.9.md) | Revisão de interface e estabilização | 2026-10-18 | **a confirmar** | 5 | 082–085 | Fechado na linha do tempo; F05 "não iniciada" no documento, **a confirmar** |
 | avulsas | Digitalização, armazenamento e cofre | 2026-10-27 | 2026-10-28 | 6 | 086–091 | Entregues fora do Roadmap 0.9 |
 | 0.10 | Redesenho, segurança e ergonomia | 2026-11-01 | 2026-11-07 | 10 | 092–102 | Fechado (`0.10.0`) |
 | 0.11 | Motores de estudo | 2026-11-09 | 2026-11-14 | 11 | 103–113 | Fechado (`0.11.0`) |
 | [0.12](contexto/ROADMAP-0.12.md) | Comunidade, ecossistema e versões (antigo "1.0") | 2026-11-14 | 2026-11-16 | 10 | 114–123 | Fechado (`0.12.0`) |
-| pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | 2026-12-10 (`2c10152`) | 1 | 124 | Entregue; versão **a confirmar** (`VERSION` segue `0.12.0`) |
+| pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | 2026-12-10 (`70f46e5`) | 1 | 124 | Entregue; versão **a confirmar** (`VERSION` segue `0.12.0`) |
 | 0.13–0.16 | Leitor geral de manuscritos | 2026-11-16 (v2) e 2026-11-20 (v3) | — | — | — | Planejados no [document-intelligence](../document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md); por ora só experimentos `EXP-0xx` |
 
 O 0.10 e o 0.11 não têm documento `ROADMAP-0.x.md` próprio: o plano mestre de 2026-11-01 e as tabelas de
@@ -123,15 +123,15 @@ A partir da 0.5, cada feature entrou com seu próprio commit `feature — …` (
 um aponta para esta tabela. A linha do tempo da F0.12.01 dá os cinco roadmaps como fechados, mas sem data de
 fecho registrada.
 
-- **0.5 — Multiusuário e social** (emitido em 2026-09-20; specs 028–039; commits `cc48f16` a `82e08c1`): contas
+- **0.5 — Multiusuário e social** (emitido em 2026-09-20; specs 028–039; commits `cc48f16` a `b460d5c`): contas
   locais e Google, sincronização, perfil, amizades, compartilhamento, administração, notificações e segurança da
-  conta. A troca de nome para Leitorum (`c6fb645`) aconteceu neste período.
-- **0.6 — Leitura ativa e presença pública** (2026-09-27; specs 040–049; `6381323` a `5dfe98f`).
-- **0.7 — A experiência de estudos** (2026-10-03; specs 050–064; `f35a5d0` a `8a77352`).
-- **0.8 — Curadoria editorial de cada área** (2026-10-10; specs 065–081; `80b2e64` a `a6ab7d1`). O roadmap teve
+  conta. A troca de nome para Leitorum (`9424214`) aconteceu neste período.
+- **0.6 — Leitura ativa e presença pública** (2026-09-27; specs 040–049; `8d4d4e3` a `ce87e88`).
+- **0.7 — A experiência de estudos** (2026-10-03; specs 050–064; `9d9b5d9` a `fd74459`).
+- **0.8 — Curadoria editorial de cada área** (2026-10-10; specs 065–081; `3a80b80` a `32b8201`). O roadmap teve
   subitens (0.8.10, 0.8.13.5, 0.8.14, 0.8.15); o mapeamento exato das specs às features está **a confirmar**.
-- **0.9 — Revisão de interface e estabilização** (2026-10-18; specs 082–085; F01 a F04 em `3e7bd70`,
-  `34c047b`, `6e2ab93`, `b66eda0`). A F05 (acessibilidade e cores) consta como "NÃO INICIADA" no documento; as
+- **0.9 — Revisão de interface e estabilização** (2026-10-18; specs 082–085; F01 a F04 em `81e7e87`,
+  `45eba17`, `07930a6`, `898d604`). A F05 (acessibilidade e cores) consta como "NÃO INICIADA" no documento; as
   correções de contraste de todos os temas (2026-10-29) podem tê-la cumprido, **a confirmar com o usuário**.
 
 ### Entregas avulsas (2026-10-27 e 28)
@@ -153,7 +153,7 @@ lote: [HANDOFF](contexto/HANDOFF.md) §1.
 
 ### Depois do 0.12
 
-- **Modelo de língua na digitalização** (spec 124, `2c10152`, 2026-12-10): veio do EXP-059 do
+- **Modelo de língua na digitalização** (spec 124, `70f46e5`, 2026-12-10): veio do EXP-059 do
   `document-intelligence/`. Não subiu a versão; se ela vira `0.12.1` ou entra no próximo roadmap está **a
   confirmar**.
 

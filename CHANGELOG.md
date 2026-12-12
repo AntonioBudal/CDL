@@ -27,6 +27,9 @@ a do último commit do roadmap, marcada com "(último commit)".
 - Histórico do Git reescrito sem a linha `Co-Authored-By` de IA nos 248 commits que a tinham. Árvores, autores e
   datas não mudaram; os hashes de 303 commits mudaram e estão no
   [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md) ([spec 126](specs/126-reescrita-do-historico-sem-coautoria/spec.md)).
+- Mensagens de commit padronizadas no formato atual (128 renomeadas) e 15 micro-commits unidos ao anterior, de 332
+  para 317 commits, sem mudar nenhum arquivo; hook `.githooks/commit-msg` para os próximos commits
+  ([spec 127](specs/127-padronizar-historico-de-commits/spec.md), [ADR-004](docs/adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
 
 ## [0.12.0] - 2026-11-16
 

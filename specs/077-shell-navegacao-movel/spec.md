@@ -14,7 +14,7 @@ Esta feature restaura a barra de navegação inferior no smartphone, limpa o cab
 ### User Story 1 - Navegação Móvel por Barra Inferior (Priority: P1)
 Como leitor acessando o caderno no smartphone (< 768px), quero ter uma barra de navegação fixa na parte inferior da tela com 5 destinos simétricos e alvos de toque confortáveis, para alternar rapidamente entre as áreas de estudo sem poluição visual no topo.
 
-**Why this priority**: P-01 é um defeito crítico que quebrou a navegação móvel desde o commit 80b2e64, acumulando abas no cabeçalho e reservando espaço vazio em `#app`.
+**Why this priority**: P-01 é um defeito crítico que quebrou a navegação móvel desde o commit 3a80b80, acumulando abas no cabeçalho e reservando espaço vazio em `#app`.
 
 **Independent Test**: Abrir qualquer tela autenticada em 375px; verificar que a barra inferior fixa está visível com 5 itens de no mínimo 44×44px, com indicador ativo na rota atual e sem rolagem horizontal no cabeçalho superior.
 

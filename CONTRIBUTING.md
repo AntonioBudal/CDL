@@ -32,11 +32,15 @@ Comandos no [README](README.md#testes).
 
 * **1 feature = 1 commit**, logo depois do build.
 * Mensagem **em português**, curta e descritiva: `feature — …`, `correção — …`, `docs — …`, `teste — …`.
-  No subprojeto: `EXP-0NN(document-inteligence) …`.
+  No subprojeto: `EXP-0NN(document-inteligence) …`, `F-DI-NN.NN(document-inteligence) …`, `docs(document-inteligence) …`.
+* **Sem micro-commits:** ajuste pequeno da mesma tarefa ainda local entra no mesmo commit (`git commit --amend`).
+* **Hook:** ative uma vez por clone com `git config core.hooksPath .githooks`; ele recusa mensagem fora do padrão e
+  coautoria de IA ([ADR-004](docs/adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
 * **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha
   "Generated with …" ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)). Em 2026-12-11 o histórico foi
   reescrito para tirar a coautoria dos commits antigos ([ADR-003](docs/adr/ADR-003-reescrita-do-historico-sem-coautoria.md)); hash antigo citado
-  em algum lugar se acha no [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md).
+  em algum lugar se acha no [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md), que também cobre a padronização das
+  mensagens do mesmo dia.
 * Nunca versionar `.claude/`, `query`, `stop`, bancos (`*.db`), backups (`*.zip`) nem `.env`.
 
 Convenção completa: [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-GIT.md).

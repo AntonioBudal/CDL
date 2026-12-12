@@ -381,4 +381,4 @@ dados fictícios):**
   - **Teste:** `tests/theme-contrast-tokens.test.mjs` confere os pares de contraste dos 10 temas a partir do
     `palettes.css`. Ele falha com as cores antigas.
 - **Achado à parte:** o laço de redirecionamento do primeiro acesso sem login (`REQUIRE_AUTH=false` com o dono sem
-  senha) foi corrigido em 29/10/2026 (commit `b005319`).
+  senha) foi corrigido em 29/10/2026 (commit `82ae304`).

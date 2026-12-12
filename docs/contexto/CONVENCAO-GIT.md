@@ -80,13 +80,22 @@ As seções acima registram a convenção da emissão da 0.5. Por decisões post
   ([FLUXO-SPECKIT](FLUXO-SPECKIT.md)).
 - **Quando commitar:** logo depois de `npm run build` e dos testes novos da feature. As suítes completas (`pytest` e
   `npm test`) rodam a cada 5 features; falha de feature anterior vai em commit próprio.
-- **Prefixos:** além de `feature — …`, valem `correção — …`, `docs — …` e `teste — …`. No subprojeto
-  `document-intelligence/`: `EXP-0NN(document-inteligence) …`.
+- **Prefixos:** além de `feature — …`, valem `correção — …`, `docs — …` e `teste — …` (travessão `—`, tipo em
+  minúsculas). No subprojeto `document-intelligence/`: `EXP-0NN(document-inteligence) …` (o ID do experimento vem
+  primeiro; letra opcional, como `EXP-028A`), `F-DI-NN.NN(document-inteligence) …` e `docs(document-inteligence) …`.
+  Um experimento costuma ter dois commits: a spec e o resultado, com o achado depois de dois-pontos.
+- **Sem micro-commits:** ajuste pequeno da mesma tarefa ainda local (lint, docstring, status do roadmap,
+  complemento de registro) entra no mesmo commit (`git commit --amend` ou um stage só), sem misturar assuntos e sem
+  agrupar por data. Depois do push, a correção vai em commit próprio.
+- **Hook:** `.githooks/commit-msg` recusa mensagem fora do padrão e coautoria de IA. Ative uma vez por clone:
+  `git config core.hooksPath .githooks`. `--no-verify` só em emergência
+  ([ADR-004](../adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
 - **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated
   with …" ([ADR-001](../adr/ADR-001-commits-sem-coautoria-de-ia.md)). Em 2026-12-11 a `main` foi reescrita para tirar
   a linha dos 248 commits antigos, sem mudar árvores, autores nem datas
   ([ADR-003](../adr/ADR-003-reescrita-do-historico-sem-coautoria.md)). Hash antigo → novo:
-  [MAPA-DE-HASHES-2026-12-11](MAPA-DE-HASHES-2026-12-11.md).
+  [MAPA-DE-HASHES-2026-12-11](MAPA-DE-HASHES-2026-12-11.md). No mesmo dia as mensagens antigas foram padronizadas e
+  15 micro-commits unidos ao anterior (de 332 para 317 commits; [ADR-004](../adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
 - **Versão:** SemVer 2.0.0 desde a F0.12.01, com fonte única em `caderno-leitura-0.1/VERSION`
   ([ROADMAP-0.12](ROADMAP-0.12.md), [CHANGELOG](../../CHANGELOG.md)).
 - **Push:** só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.

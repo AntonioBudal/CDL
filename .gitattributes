@@ -1,0 +1,2 @@
+# Hooks rodam em bash: sempre LF (spec 127)
+.githooks/* text eol=lf
