@@ -1,6 +1,7 @@
-# Regras para Agentes — Caderno de Leitura
+# Regras para Agentes — Leitorum
 
-Este arquivo define regras estritas para qualquer agente de IA que atue neste repositório.
+Este arquivo define regras estritas para qualquer agente de IA que atue neste repositório. O Leitorum é o antigo
+Caderno de Leitura (CDL). Visão geral no [README](README.md); como trabalhar no [CONTRIBUTING](CONTRIBUTING.md).
 
 ## 1. Preservação de Dados e Privacidade
 - **NUNCA** leia, exiba, resuma ou envie textos do acervo do usuário, notas pessoais, respostas importadas ou conteúdo do banco de dados para o chat ou para serviços externos.
@@ -12,23 +13,27 @@ Este arquivo define regras estritas para qualquer agente de IA que atue neste re
 - Todo teste automatizado ou script de validação DEVE utilizar bancos descartáveis em diretórios temporários (`tmp_path`).
 - Scripts e instaladores nunca devem ser executados sem antes auditar o código e garantir o isolamento total dos dados de produção.
 
-## 3. Estado do Roadmap e Versão 0.5
-- **REGRA DE ESTADO:** Todas as dez features (F01 a F10) da versão 0.5 estão estritamente **NÃO INICIADAS**.
-- A presença de patches, rascunhos, código preliminar ou arquivos de contexto NÃO altera o status de nenhuma feature.
-- Nenhuma feature pode ser marcada como iniciada ou concluída sem a execução delimitada e autorizada pelo usuário através do ciclo Spec Kit.
+## 3. Estado do Projeto
+- **Fonte do estado vivo:** [docs/contexto/HANDOFF.md](docs/contexto/HANDOFF.md). Leia-o antes de mexer em código. Histórico de todos os roadmaps: [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md); versões: [CHANGELOG.md](CHANGELOG.md).
+- Em 2026-12-11: versão `0.12.0`, Roadmap 0.12 fechado em 2026-11-16, spec 124 entregue depois dele, próximo roadmap de produto a definir. Os roadmaps 0.13 a 0.16 estão só planejados, no `document-intelligence/`.
+- As linhas "NÃO INICIADA" dos documentos `ROADMAP-0.x.md` e de `docs/arquivo/` são do planejamento original e não descrevem o estado atual.
+- **REGRA DE ESTADO:** a presença de patches, rascunhos, código preliminar ou arquivos de contexto NÃO altera o status de nenhuma feature. Nenhuma feature é marcada como iniciada ou concluída sem o ciclo Spec Kit aprovado pelo usuário.
 
 ## 4. Fluxo de Trabalho (Spec-Driven Development)
-- O fluxo oficial de desenvolvimento utiliza o GitHub Spec Kit integrado ao Antigravity (`agy`).
-- Siga a sequência delimitada: Especificação (`speckit.specify`) → Esclarecimento (`speckit.clarify`) → Plano Técnico (`speckit.plan`) → Tarefas (`speckit.tasks`) → Análise (`speckit.analyze`) → Implementação (`speckit.implement`).
-- Não implemente funcionalidades sem planejamento e aprovação prévia de cada fatia.
+- O fluxo oficial usa o GitHub Spec Kit. Detalhes em [docs/contexto/FLUXO-SPECKIT.md](docs/contexto/FLUXO-SPECKIT.md).
+- Spec, plano e tarefas são escritos **juntos** em `specs/NNN-nome/` e aprovados pelo usuário numa vez só. Depois da aprovação, a execução segue até o aceite, parando só em bloqueio real.
+- Não implemente funcionalidades sem essa aprovação.
+- O subprojeto `document-intelligence/` tem regras próprias no `AGENTS.md` e no `CLAUDE.md` dele.
+
 ## 5. Arquitetura e Restrições de Plataforma
 - **Stack:** Python 3.13 (FastAPI, SQLAlchemy 2, Alembic, Uvicorn), Vue 3 (TypeScript, Vite, Tailwind/CSS), SQLite local (modo WAL).
 - **Ambiente:** Windows local (PowerShell, caminhos com espaços e acentos, preservação de quebras de linha CRLF/LF).
 - O servidor roda em processo único local através de `iniciar.py`, atendendo tanto PC quanto dispositivos móveis em rede privada/Tailscale.
 
 ## 6. Convenção de Versionamento Git
-- **Até a versão 0.4:** O histórico consolida 1 commit por marco de Roadmap (0.1, 0.2, 0.3 e 0.4).
-- **A partir da versão 0.5:** Cada feature implementada através do ciclo Spec Kit DEVE gerar seu próprio commit individual e atômico (**1 Feature = 1 Commit**).
-- O commit da feature só deve ser criado após a validação completa das suítes de testes (`npm test`, `pytest`, `npm run build`).
-- As mensagens de commit devem ser sempre em português, curtas, simples e descritivas (ex.: `feature — base multiusuário`).
-- Para detalhes históricos e diretrizes, consulte [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md).
+- **Até a versão 0.4:** o histórico consolida 1 commit por marco de Roadmap (0.1, 0.2, 0.3 e 0.4).
+- **A partir da versão 0.5:** cada feature implementada pelo ciclo Spec Kit gera seu próprio commit (**1 Feature = 1 Commit**), logo depois de `npm run build` e dos testes novos. As suítes completas (`pytest` e `npm test`) rodam a cada 5 features; falha de feature anterior vai em commit próprio.
+- Mensagens sempre em português, curtas, simples e descritivas: `feature — …`, `correção — …`, `docs — …`, `teste — …`.
+- **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated with …". Decisão do usuário em 2026-12-11 ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)); o histórico anterior não é reescrito.
+- Push só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.
+- Detalhes: [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-GIT.md) e [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md).

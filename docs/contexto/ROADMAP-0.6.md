@@ -1,5 +1,9 @@
 # Roadmap 0.6 — Leitorum
 
+> **Situação real (2026-12-11):** roadmap fechado (versão `0.6.0`, atribuída na F0.12.01); último commit em 2026-10-03. As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 **Data oficial de emissão:** 2026-09-27  
 **Status do Roadmap:** Planejado para desenvolvimento com o GitHub Spec Kit (`speckit`).  
 **Regra Geral de Estado:** Todas as dez features (**F0.6.1 a F0.6.10**) estão estritamente **NÃO INICIADAS**.  

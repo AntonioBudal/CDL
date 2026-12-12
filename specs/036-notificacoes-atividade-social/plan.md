@@ -1,6 +1,6 @@
 # Implementation Plan: F09 — Notificações e Atividade Social
 
-**Branch**: `036-notificacoes-atividade-social` | **Date**: 2026-09-26 | **Spec**: [specs/036-notificacoes-atividade-social/spec.md](specs/036-notificacoes-atividade-social/spec.md)
+**Branch**: `036-notificacoes-atividade-social` | **Date**: 2026-09-26 | **Spec**: [specs/036-notificacoes-atividade-social/spec.md](spec.md)
 
 **Input**: Feature specification from `specs/036-notificacoes-atividade-social/spec.md`
 

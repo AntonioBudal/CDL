@@ -1,5 +1,9 @@
 # Roadmap 0.4 — Visualização, Navegação Espacial e Interação do Conhecimento
 
+> **Situação real (2026-12-11):** roadmap fechado em 2026-09-19 (versão `0.4.0`, atribuída na F0.12.01). As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 **Data oficial de emissão:** 2026-09-19  
 **Status do Roadmap:** Planejado para desenvolvimento com o GitHub Spec Kit (`speckit`).  
 **Regra Geral de Estado:** Todas as dez features (**F01 a F10**) estão estritamente **NÃO INICIADAS**.  

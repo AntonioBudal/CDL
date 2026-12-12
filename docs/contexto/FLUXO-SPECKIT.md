@@ -1,5 +1,22 @@
 # Transição para GitHub Spec Kit e Antigravity
 
+## Fluxo em vigor (atualizado em 2026-12-11)
+
+O guia abaixo é o da transição de 15/09/2026, mantido como registro: as frases sobre as tarefas da 0.3 "NÃO
+INICIADAS" e sobre a primeira rodada não valem mais. O fluxo hoje, por decisões do usuário:
+
+1. **Spec, plano e tarefas juntos** numa pasta nova `specs/NNN-nome/` (próximo número livre no
+   [HANDOFF](HANDOFF.md) §2), seguindo os modelos de `.specify/templates/`.
+2. **Uma aprovação do usuário** para os três. Dúvidas abertas vão numa seção "Clarifications" da spec, cada uma
+   com a recomendação do agente.
+3. **Execução até o aceite**, fase a fase, parando só em bloqueio real (decisão do usuário, licença, disco, RAM).
+4. **Testes e commit** conforme a [convenção Git](CONVENCAO-GIT.md) (seção 2.1): build e testes novos a cada
+   feature, suítes completas a cada 5, 1 feature = 1 commit, sem coautoria de IA.
+
+As skills do Antigravity (`.agents/`) ficam fora do Git desde a spec 125; ver o [CONTRIBUTING](../../CONTRIBUTING.md) §7.
+
+---
+
 Guia consultado em 2026-09-15. As instruções locais da ferramenta instalada prevalecem sobre exemplos incompatíveis com sua versão.
 
 A primeira rodada integra contexto e faz auditoria. As dez tarefas da 0.3 permanecem NÃO INICIADAS; não executar a operação de implementação nessa rodada.

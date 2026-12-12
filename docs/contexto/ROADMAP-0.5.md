@@ -1,5 +1,9 @@
 # Roadmap 0.5 — Multiusuário, Backend, CRUD e Social
 
+> **Situação real (2026-12-11):** roadmap fechado (versão `0.5.0`, atribuída na F0.12.01); último commit em 2026-09-26. As linhas "NÃO INICIADA" deste documento são do
+> planejamento original e não descrevem o estado atual. Entregas, datas e specs:
+> [histórico dos roadmaps](../HISTORICO-ROADMAPS.md).
+
 **Data oficial de emissão:** 2026-09-20  
 **Status do Roadmap:** Planejado para desenvolvimento com o GitHub Spec Kit (`speckit`).  
 **Regra Geral de Estado:** Todas as dez features (**F01 a F10**) estão estritamente **NÃO INICIADAS**.  
@@ -464,4 +468,4 @@ A partir do Roadmap 0.5, vigora a seguinte regra estrita de versionamento:
    - `feature — notificações e atividade social`
    - `feature — segurança, auditoria e ciclo de vida da conta`
 
-Consulte [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-GIT.md) e [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md) para diretrizes detalhadas.
+Consulte [docs/contexto/CONVENCAO-GIT.md](CONVENCAO-GIT.md) e [docs/HISTORICO-ROADMAPS.md](../HISTORICO-ROADMAPS.md) para diretrizes detalhadas.

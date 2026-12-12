@@ -2,8 +2,9 @@
  * F0.12.01 (spec 114): linha do tempo das versões do Leitorum, escrita à mão a partir dos documentos do projeto
  * (nada do acervo do usuário).
  *
- * Fontes: docs/HISTORICO-ROADMAPS.md (0.1–0.4), docs/contexto/ROADMAP-0.3.md … ROADMAP-0.9.md (data de emissão e lista de
- * features), docs/contexto/HANDOFF.md (0.10 e 0.11, com datas de fecho), docs/contexto/ROADMAP-0.12.md (0.12).
+ * Fontes: docs/HISTORICO-ROADMAPS.md (visão geral de 0.1 a 0.12), docs/contexto/ROADMAP-0.3.md … ROADMAP-0.9.md (data de
+ * emissão e lista de features), docs/contexto/HANDOFF.md (0.10 e 0.11, com datas de fecho), docs/contexto/ROADMAP-0.12.md
+ * (0.12). O CHANGELOG.md da raiz resume as mesmas versões.
  * "started" é a data de emissão do roadmap (ou do commit de marco, na 0.1 e na 0.2); "closed", quando o documento a
  * registra. Ao concluir cada feature do 0.12, marcar `done: true` e subir o `alpha.N` em VERSION (HANDOFF §2).
  */
