@@ -98,6 +98,11 @@ As seções acima registram a convenção da emissão da 0.5. Por decisões post
   15 micro-commits unidos ao anterior (de 332 para 317 commits; [ADR-004](../adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
 - **Versão:** SemVer 2.0.0 desde a F0.12.01, com fonte única em `caderno-leitura-0.1/VERSION`
   ([ROADMAP-0.12](ROADMAP-0.12.md), [CHANGELOG](../../CHANGELOG.md)).
+- **Tags:** cada versão tem uma *tag* anotada `vX.Y.Z` no commit que a fecha, com a seção do `CHANGELOG` como
+  mensagem, e a mesma nota em `docs/releases/vX.Y.Z.md`, que vira a *Release* no GitHub. No fecho de uma versão:
+  commit de fecho, nota, `git tag -a vX.Y.Z -F docs/releases/vX.Y.Z.md --cleanup=whitespace` e, com o aceite,
+  `git push origin vX.Y.Z`. As 12 primeiras (0.1.0 a 0.12.0) foram marcadas depois, em 2026-12-12; as de 0.5 a 0.9
+  são aproximadas ([notas](../releases/README.md), [spec 128](../../specs/128-tags-e-releases-das-versoes/spec.md)).
 - **Push:** só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.
 
 ---

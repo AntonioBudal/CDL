@@ -51,6 +51,10 @@ Convenção completa: [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-G
 roadmap, cada feature concluída sobe o `alpha.N` no mesmo commit; ao fechar, `0.MINOR.0`. Detalhes no
 [ROADMAP-0.12](docs/contexto/ROADMAP-0.12.md) e registro no [CHANGELOG](CHANGELOG.md).
 
+Ao fechar uma versão, crie a *tag* anotada `vX.Y.Z` no commit de fecho, com a nota em `docs/releases/vX.Y.Z.md`
+(a seção do `CHANGELOG`), e publique a *Release* com o mesmo texto ([notas das versões](docs/releases/README.md),
+[convenção](docs/contexto/CONVENCAO-GIT.md)).
+
 ## 5. Push e banco
 
 * **Push** só quando o usuário pedir.

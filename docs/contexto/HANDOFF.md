@@ -13,7 +13,8 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
   (modelo de língua na digitalização, `70f46e5`, 2026-12-10), sem subir a versão (**a confirmar** se vira `0.12.1`).
   A spec **125** organizou a documentação, a **126** reescreveu o histórico sem a coautoria de IA e a **127**
   padronizou as mensagens de commit e ligou o hook `.githooks/commit-msg` (hashes antigos no mapa
-  `docs/contexto/MAPA-DE-HASHES-2026-12-11.md`). Próximo roadmap de produto: a definir pelo usuário. Os roadmaps 0.13 a
+  `docs/contexto/MAPA-DE-HASHES-2026-12-11.md`). A **128** (2026-12-12) marcou as versões com *tags* anotadas
+  `v0.1.0`…`v0.12.0` e notas em `docs/releases/`. Próximo roadmap de produto: a definir pelo usuário. Os roadmaps 0.13 a
   0.16 estão só planejados, em `document-intelligence/docs/replanejamento-0.13/`.
 
 - **Plano mestre** de 2026-11-01, renumerado para **0.10, 0.11 e 1.0** (os números 0.8 e 0.9 já eram roadmaps

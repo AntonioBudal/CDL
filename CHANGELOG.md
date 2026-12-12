@@ -30,6 +30,8 @@ a do último commit do roadmap, marcada com "(último commit)".
 - Mensagens de commit padronizadas no formato atual (128 renomeadas) e 15 micro-commits unidos ao anterior, de 332
   para 317 commits, sem mudar nenhum arquivo; hook `.githooks/commit-msg` para os próximos commits
   ([spec 127](specs/127-padronizar-historico-de-commits/spec.md), [ADR-004](docs/adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)).
+- *Tags* anotadas `v0.1.0` a `v0.12.0` no commit de fecho de cada versão (0.5 a 0.9 aproximadas) e notas em
+  `docs/releases/`, para as *Releases* do GitHub ([spec 128](specs/128-tags-e-releases-das-versoes/spec.md)).
 
 ## [0.12.0] - 2026-11-16
 
