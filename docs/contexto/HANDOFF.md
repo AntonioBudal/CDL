@@ -10,8 +10,9 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 ## 1. Onde estamos
 
 - **Em 2026-12-11:** versão `0.12.0`. O Roadmap 0.12 fechou em 2026-11-16 (abaixo). Depois dele entrou a spec **124**
-  (modelo de língua na digitalização, `4179ebc`, 2026-12-10), sem subir a versão (**a confirmar** se vira `0.12.1`).
-  A spec **125** organizou a documentação. Próximo roadmap de produto: a definir pelo usuário. Os roadmaps 0.13 a
+  (modelo de língua na digitalização, `2c10152`, 2026-12-10), sem subir a versão (**a confirmar** se vira `0.12.1`).
+  A spec **125** organizou a documentação, e a **126** reescreveu o histórico sem a coautoria de IA (hashes
+  antigos no mapa `docs/contexto/MAPA-DE-HASHES-2026-12-11.md`). Próximo roadmap de produto: a definir pelo usuário. Os roadmaps 0.13 a
   0.16 estão só planejados, em `document-intelligence/docs/replanejamento-0.13/`.
 
 - **Plano mestre** de 2026-11-01, renumerado para **0.10, 0.11 e 1.0** (os números 0.8 e 0.9 já eram roadmaps
@@ -28,21 +29,21 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 | Feature | Situação | Commit | Spec |
 |---|---|---|---|
-| F0.10.01 Header leve e variante neutra de botão (`.quiet`) | Concluída | `4a6759a` | `specs/092-header-leve-botao-neutro/` |
-| F0.10.02 Endurecimento de segurança (CSP, origem, noindex, security.txt, `secure_delete`) | Concluída | `e06b925` | `specs/093-endurecimento-seguranca/` |
-| F0.10.02.5 Capa, contraste e gerenciamento de capítulos (emergência) | Concluída | `2b69b80`, `9477f80` | `specs/094-correcoes-capa-capitulos/` |
-| F0.10.03 Painel de Sistema (commit, revisão do banco, integridade, backups) | Concluída | `fdad9c4` | `specs/095-painel-sistema-soberania/` |
-| F0.10.04 Revisão: baldes, sessões 5/10/15, gaveta de contexto | Concluída | `d410760` | `specs/096-revisao-baldes-sessao/` |
-| F0.10.05 Destaques: cópia ABNT (NBR 10520:2023 e 6023), citação literal × texto do leitor | Concluída | `e6ad68f` | `specs/098-destaques-abnt-tipografia/` |
-| F0.10.06 Importar: dados da obra na faixa, prévia da referência em 3 escopos (`referenceScopes.ts`) | Concluída | `da4a675` | `specs/099-importar-metadados-referencias/` |
-| F0.10.07 Amigos: leituras e estudos em comum no perfil (`/api/users/{username}/in-common`) | Concluída | `d17ee7e` | `specs/100-amigos-em-comum/` |
-| F0.10.08 Landing: Desafio F12 (endereços contatados e CSP ao vivo) e custo com fontes e datas | Concluída | `1ab3ae8` | `specs/101-landing-confianca-f12/` |
-| F0.10.10 Correções reservadas (6 itens aprovados em 2026-11-07) | Concluída | `f7dbc58` | `specs/102-correcoes-reservadas-010/` |
+| F0.10.01 Header leve e variante neutra de botão (`.quiet`) | Concluída | `0cf6bb8` | `specs/092-header-leve-botao-neutro/` |
+| F0.10.02 Endurecimento de segurança (CSP, origem, noindex, security.txt, `secure_delete`) | Concluída | `a043d05` | `specs/093-endurecimento-seguranca/` |
+| F0.10.02.5 Capa, contraste e gerenciamento de capítulos (emergência) | Concluída | `0c852cd`, `baaf025` | `specs/094-correcoes-capa-capitulos/` |
+| F0.10.03 Painel de Sistema (commit, revisão do banco, integridade, backups) | Concluída | `0d65c28` | `specs/095-painel-sistema-soberania/` |
+| F0.10.04 Revisão: baldes, sessões 5/10/15, gaveta de contexto | Concluída | `3641c68` | `specs/096-revisao-baldes-sessao/` |
+| F0.10.05 Destaques: cópia ABNT (NBR 10520:2023 e 6023), citação literal × texto do leitor | Concluída | `8c9ab60` | `specs/098-destaques-abnt-tipografia/` |
+| F0.10.06 Importar: dados da obra na faixa, prévia da referência em 3 escopos (`referenceScopes.ts`) | Concluída | `f6f40ff` | `specs/099-importar-metadados-referencias/` |
+| F0.10.07 Amigos: leituras e estudos em comum no perfil (`/api/users/{username}/in-common`) | Concluída | `a68676d` | `specs/100-amigos-em-comum/` |
+| F0.10.08 Landing: Desafio F12 (endereços contatados e CSP ao vivo) e custo com fontes e datas | Concluída | `e4460e0` | `specs/101-landing-confianca-f12/` |
+| F0.10.10 Correções reservadas (6 itens aprovados em 2026-11-07) | Concluída | `bfa97e4` | `specs/102-correcoes-reservadas-010/` |
 
 Inbox e Lixeira do plano já estavam atendidas pelo código (auditoria de 2026-11-01); só conferir se surgir dúvida.
 O **lote 1** (F0.10.01 a .04) fechou com as suítes completas em 2026-11-03. O **lote 2** (F0.10.05 a .10; não há
 F0.10.09) fechou em 2026-11-07: `npm test` 749/749, `pytest` completo 788 aprovados e 4 pulados, build ok; a
-única falha antiga (testes sensíveis a CRLF) foi corrigida em commit próprio (`0214933`).
+única falha antiga (testes sensíveis a CRLF) foi corrigida em commit próprio (`d5ed7ad`).
 
 ### Roadmap 0.11 (motores)
 
@@ -61,7 +62,7 @@ F0.10.09) fechou em 2026-11-07: `npm test` 749/749, `pytest` completo 788 aprova
 | F0.11.11 Cadernos de síntese com transclusão (`![[…]]` de estudo, seção e destaque; exportação; pacote da conta) | Concluída (migração `0039`) | `specs/113-cadernos-sintese/` |
 
 Lote 1 do 0.11 fechado em 2026-11-09: `npm test` 774/774, `pytest` 825 aprovados e 4 pulados, build ok; correção da
-chave estrangeira da 0035 em commit próprio (`fd2c5fc`).
+chave estrangeira da 0035 em commit próprio (`6b6de66`).
 
 Lote 2 do 0.11 (F0.11.06 a .10) fechado em 2026-11-12: `npm test` 796/796, `pytest` 854 aprovados e 4 pulados,
 build ok; nenhuma falha de feature anterior.
@@ -69,7 +70,7 @@ build ok; nenhuma falha de feature anterior.
 Lote 3 do 0.11 (F0.11.11) fechado em 2026-11-14: `npm test` 799/799, `pytest` 858 aprovados e 4 pulados (depois
 da correção abaixo), build ok. A suíte completa acusou 1 falha intermitente de feature anterior (086):
 `test_client_disconnect_kills_engine_and_cleans` simulava a desconexão pela contagem de chamadas e, com a máquina
-carregada, ela chegava antes de o motor falso subir; corrigido só no teste, em commit próprio (`9a93645`), e conferido
+carregada, ela chegava antes de o motor falso subir; corrigido só no teste, em commit próprio (`24aa302`), e conferido
 8 vezes seguidas sem falha.
 
 **Roadmap 0.11 concluído** (F0.11.01 a .11). Próximo: **Roadmap 0.12** (abaixo), a começar pela spec 114.
@@ -103,13 +104,14 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
 ## 2. Como trabalhamos (decisões do usuário em vigor)
 
 - **Spec Kit:** spec, plano e tarefas **juntos** em `specs/NNN-*/`, uma aprovação por feature; depois, executar até o
-  fim sem parar em checkpoints. Próximo número livre de spec: **126**.
+  fim sem parar em checkpoints. Próximo número livre de spec: **127**.
 - **Testes:** suítes completas (`npm test` e `pytest` inteiro) **a cada 5 features**; entre elas, `npm run build` e os
   testes novos da feature. Falha de feature anterior vai em **commit próprio**.
 - **Commit** logo depois do build (vale mesmo contra o AGENTS.md §6, por decisão do usuário). Mensagem em português,
   curta: `feature — …`, `correção — …`, `docs — …`. **Sem `Co-Authored-By` de IA** nem linha "Generated with …"
-  em commits e PRs, desde 2026-12-11 (`docs/adr/ADR-001-commits-sem-coautoria-de-ia.md`); o histórico anterior não
-  é reescrito.
+  em commits e PRs, desde 2026-12-11 (`docs/adr/ADR-001-commits-sem-coautoria-de-ia.md`). O histórico foi limpo em
+  2026-12-11 com push forçado (`docs/adr/ADR-003-reescrita-do-historico-sem-coautoria.md`); hash antigo → novo em
+  `docs/contexto/MAPA-DE-HASHES-2026-12-11.md`.
 - **Push** só quando o usuário pedir. Nunca commitar `query`, `stop`, `.claude/` nem `.agents/` (fora do Git desde a
   spec 125).
 - **Versão (desde a F0.12.01):** SemVer 2.0.0, fonte única em `caderno-leitura-0.1/VERSION`. Ao concluir cada feature
@@ -173,7 +175,7 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
 
 ## 4. Integrado ao `main` em 2026-11-07 (vindo de conversas laterais)
 
-- **087, autorização antes de gerar backup** (`a6b520a`): `/api/backup` e `/api/backup/bundle` geravam a cópia do
+- **087, autorização antes de gerar backup** (`b8a3cc6`): `/api/backup` e `/api/backup/bundle` geravam a cópia do
   banco antes de checar o administrador. Corrigido; testes em `test_security_privileged_access.py`.
 - **097, isolamento do banco nos testes** (`specs/097-isolamento-banco-testes/`, renumerada de 086): `conftest.py`
   com banco temporário e guarda em `sqlite3.connect` e `sqlite3.dbapi2.connect`; 11 testes-guarda.

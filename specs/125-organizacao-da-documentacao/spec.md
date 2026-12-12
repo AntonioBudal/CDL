@@ -40,7 +40,7 @@ Quem abre o repositório hoje encontra:
   * cabeçalhos dos `ROADMAP-0.5` a `0.9`: "Todas as features … NÃO INICIADAS";
 * **cópias divergentes** do mesmo documento em três lugares (raiz, `docs/contexto/` e
   `caderno-leitura-0.1/docs/contexto/`), e as specs 001–016 em dois lugares;
-* **a linha `Co-Authored-By: Claude …`** em 248 dos 330 commits (desde `33c293f`, 2026-09-30), o que faz o GitHub
+* **a linha `Co-Authored-By: Claude …`** em 248 dos 330 commits (desde `2349e77`, 2026-09-30), o que faz o GitHub
   mostrar o Claude como coautor;
 * **a pasta `.agents/`** versionada duas vezes (raiz e `caderno-leitura-0.1/`).
 
@@ -57,19 +57,19 @@ Fontes: `git log` (mensagens `versão …`, `feature — …`, `docs — fecho �
 | 0.3 | Gestão, visualização e produtividade | 2026-09-15 | 2026-09-19 (`3d7fb06`) | 10 | 001–016 | Fechado |
 | 0.4 | Navegação espacial e relações | 2026-09-19 | 2026-09-19 (`89dc0cd`) | 10 | 017–026 (027 **a confirmar**) | Fechado |
 | 0.5 | Multiusuário e social | 2026-09-20 | **a confirmar** (último commit 2026-09-26, `82e08c1`) | 10 | 028–039 | Fechado (`versionHistory.ts`) |
-| 0.6 | Leitura ativa e presença pública | 2026-09-27 | **a confirmar** (último commit 2026-10-03, `a4a81fe`) | 10 | 040–049 | Fechado |
-| 0.7 | A experiência de estudos | 2026-10-03 | **a confirmar** (último commit 2026-10-09, `68e3094`) | 15 | 050–064 | Fechado |
-| 0.8 | Curadoria editorial de cada área | 2026-10-10 | **a confirmar** (último commit 2026-10-12, `97f76b7`) | 10 | 065–081 (**mapeamento exato a confirmar**) | Fechado |
+| 0.6 | Leitura ativa e presença pública | 2026-09-27 | **a confirmar** (último commit 2026-10-03, `5dfe98f`) | 10 | 040–049 | Fechado |
+| 0.7 | A experiência de estudos | 2026-10-03 | **a confirmar** (último commit 2026-10-09, `8a77352`) | 15 | 050–064 | Fechado |
+| 0.8 | Curadoria editorial de cada área | 2026-10-10 | **a confirmar** (último commit 2026-10-12, `a6ab7d1`) | 10 | 065–081 (**mapeamento exato a confirmar**) | Fechado |
 | 0.9 | Revisão de interface e estabilização | 2026-10-18 | **a confirmar** | 5 | 082–085 | Fechado em `versionHistory.ts`; F01–F04 concluídas no documento, **F05 "NÃO INICIADA" no documento — a confirmar** se as correções de contraste de 2026-10-29 a cumpriram |
 | avulsas | Digitalização, armazenamento, cofre | 2026-10-27 a 10-28 | — | 6 | 086–091 | Entregues "fora do Roadmap 0.9" (RETOMADA) |
 | 0.10 | Redesenho, segurança e ergonomia | 2026-11-01 | 2026-11-07 | 10 | 092–102 | Fechado (`0.10.0`) |
 | 0.11 | Motores de estudo | 2026-11-09 | 2026-11-14 | 11 | 103–113 | Fechado (`0.11.0`) |
 | 0.12 | Comunidade, ecossistema e versões (antigo "1.0") | 2026-11-14 | 2026-11-16 | 10 | 114–123 | Fechado (`0.12.0`) |
-| pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | — | 1 | 124 | Entregue (`4179ebc`); **versão a confirmar** (`VERSION` continua `0.12.0`) |
+| pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | — | 1 | 124 | Entregue (`2c10152`); **versão a confirmar** (`VERSION` continua `0.12.0`) |
 | 0.13–0.16 | Leitor geral (régua, coleta, leitor v1/v2, fórmulas) | 2026-11-16 (v2), 2026-11-20 (v3) | — | — | — | Planejados em `document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md`; trabalho em curso só como experimentos do DI. **Se o 0.13 conta como "em andamento", a confirmar** |
 
 **Divergência com o que se dizia:** a nota "o projeto está na 0.12, sem prazo" ficou para trás. O 0.12 foi fechado
-em 2026-11-16 (`443fdbc`, `docs — fecho do Roadmap 0.12`), e o próximo roadmap de produto ainda não foi definido.
+em 2026-11-16 (`c523685`, `docs — fecho do Roadmap 0.12`), e o próximo roadmap de produto ainda não foi definido.
 
 ---
 
@@ -226,7 +226,7 @@ O GitHub mostra o Claude como coautor de cada commit com a linha `Co-Authored-By
 
 **Riscos da opção B:**
 
-1. **Todos os hashes mudam** a partir de `33c293f` (2026-09-30), ou seja, quase todo o histórico. 96 linhas em 49
+1. **Todos os hashes mudam** a partir de `2349e77` (2026-09-30), ou seja, quase todo o histórico. 96 linhas em 49
    documentos citam hashes curtos, e o HANDOFF, as specs e a memória do agente usam esses hashes. Eles teriam de ser
    trocados pelo mapa que o `filter-repo` gera.
 2. **Force-push na `main`.** Qualquer clone, worktree (`.claude/worktrees/*`) ou branch remoto

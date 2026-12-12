@@ -52,7 +52,7 @@ detectores nesse benchmark, brutos e com uma fusão de fragmentos calibrada fora
 
 ## 5. Evidência
 
-Benchmark do commit `74c34ea`, árvore limpa, divisões oficiais de teste (172 fotos, 185 páginas). Calibração em
+Benchmark do commit `f53d877`, árvore limpa, divisões oficiais de teste (172 fotos, 185 páginas). Calibração em
 conjuntos separados (treino do GNHK, validação do BRESSAY).
 
 * `ppocr-det`: precisão 0,793 e revocação 0,832 no GNHK; cobertura de 95 % da área das linhas.

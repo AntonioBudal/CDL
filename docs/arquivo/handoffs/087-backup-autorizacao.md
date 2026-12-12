@@ -11,7 +11,7 @@ Conversa encerrada em 2026-11-07. Worktree `.claude/worktrees/vigilant-swartz-c1
 
 ## Pendente
 
-- **A 087 NÃO está no `main`.** Ela existe só no branch `claude/vigilant-swartz-c1e0ef`, sem push nem PR. Em 2026-11-07 o `main` (`d410760`) ainda tem o defeito em `backups.py`. É preciso mesclar ou cherry-pick `aa31118`.
+- **A 087 NÃO está no `main`.** Ela existe só no branch `claude/vigilant-swartz-c1e0ef`, sem push nem PR. Em 2026-11-07 o `main` (`3641c68`) ainda tem o defeito em `backups.py`. É preciso mesclar ou cherry-pick `aa31118`.
 - O `main` avançou desde então. `specs/088-*` e `specs/089-*` já existem, mas o número 087 continua livre no `main`, então a pasta `specs/087-backup-autorizacao-antes-da-geracao/` não deve colidir.
 
 ## Cuidados

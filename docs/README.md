@@ -23,6 +23,7 @@
 | [AMBIENTE-E-VALIDACAO.md](contexto/AMBIENTE-E-VALIDACAO.md) | Windows, testes, armazenamento no HD, backups, migração |
 | [FLUXO-SPECKIT.md](contexto/FLUXO-SPECKIT.md) | Fluxo do Spec Kit |
 | [CONVENCAO-GIT.md](contexto/CONVENCAO-GIT.md) | Commits e versionamento |
+| [MAPA-DE-HASHES-2026-12-11.md](contexto/MAPA-DE-HASHES-2026-12-11.md) | Hash antigo → novo da reescrita do histórico (spec 126) |
 | [TEMAS-E-SISTEMA-VISUAL.md](contexto/TEMAS-E-SISTEMA-VISUAL.md) | Temas e sistema visual da interface |
 | `ROADMAP-0.3.md` a `ROADMAP-0.12.md` | Planejamento de cada roadmap (o 0.10 e o 0.11 estão no HANDOFF) |
 

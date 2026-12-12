@@ -5,7 +5,7 @@
 **Base**:
 - [spec.md](spec.md): US1, FR-001 a FR-004 (só `engine.version`), SC-001 e SC-007; decisão Q1;
 - [ADR-011](../../document-intelligence/docs/adr/ADR-011-organizer-v2-estatico.md) `ACCEPTED`;
-- referência: `document-intelligence/experiments/EXP-025/harness/organizer_v2.py` (commit `f8ab9e0`).
+- referência: `document-intelligence/experiments/EXP-025/harness/organizer_v2.py` (commit `cd22f1f`).
 
 **Status**: Concluído em 2026-10-28 ([tasks-A.md](tasks-A.md), A001 a A015): o serviço real responde `version "2"`.
 

@@ -1,6 +1,7 @@
 # ADR-001: Commits e PRs sem coautoria de IA; o histórico anterior não é reescrito
 
-* **Status:** ACCEPTED
+* **Status:** ACCEPTED para os commits novos. A parte "o histórico anterior não é reescrito" foi SUPERSEDED por
+  [ADR-003](ADR-003-reescrita-do-historico-sem-coautoria.md) em 2026-12-11.
 * **Data:** 2026-12-11
 * **Decisores:** Usuário, por proposta do agente
 * **Origem:** [spec 125](../../specs/125-organizacao-da-documentacao/spec.md), §4
@@ -9,7 +10,7 @@
 
 ## 1. Contexto e problema
 
-De 2026-09-30 (`33c293f`) até 2026-12-11, os commits feitos com agentes levavam a linha
+De 2026-09-30 (`2349e77`) até 2026-12-11, os commits feitos com agentes levavam a linha
 `Co-Authored-By: Claude …`: 248 dos 330 commits (230 com "Opus 5.5" e 18 com "Fable 5.1"). Por causa dela, o
 GitHub mostra o Claude como coautor de cada um desses commits e na lista de contribuidores do repositório. A regra
 de pôr a linha estava no `docs/contexto/HANDOFF.md` §2. O usuário pediu para tirar o Claude como contribuidor.

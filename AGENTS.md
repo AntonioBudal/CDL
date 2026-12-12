@@ -34,6 +34,6 @@ Caderno de Leitura (CDL). Visão geral no [README](README.md); como trabalhar no
 - **Até a versão 0.4:** o histórico consolida 1 commit por marco de Roadmap (0.1, 0.2, 0.3 e 0.4).
 - **A partir da versão 0.5:** cada feature implementada pelo ciclo Spec Kit gera seu próprio commit (**1 Feature = 1 Commit**), logo depois de `npm run build` e dos testes novos. As suítes completas (`pytest` e `npm test`) rodam a cada 5 features; falha de feature anterior vai em commit próprio.
 - Mensagens sempre em português, curtas, simples e descritivas: `feature — …`, `correção — …`, `docs — …`, `teste — …`.
-- **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated with …". Decisão do usuário em 2026-12-11 ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)); o histórico anterior não é reescrito.
+- **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated with …". Decisão do usuário em 2026-12-11 ([ADR-001](docs/adr/ADR-001-commits-sem-coautoria-de-ia.md)); o histórico foi limpo da coautoria em 2026-12-11 ([ADR-003](docs/adr/ADR-003-reescrita-do-historico-sem-coautoria.md)), e os hashes antigos estão no [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md).
 - Push só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.
 - Detalhes: [docs/contexto/CONVENCAO-GIT.md](docs/contexto/CONVENCAO-GIT.md) e [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md).

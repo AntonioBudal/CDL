@@ -75,7 +75,7 @@ Nada é promovido a produto.
 
 ## 5. Evidência Empírica do Experimento
 
-Benchmark do commit `8bf4e5f`, árvore limpa; pipeline e parâmetros idênticos aos dos ADR-002 e ADR-003.
+Benchmark do commit `d4aaa35`, árvore limpa; pipeline e parâmetros idênticos aos dos ADR-002 e ADR-003.
 
 | Métrica | Sintético | GNHK (fotos) | BRESSAY (português) |
 | :--- | ---: | ---: | ---: |

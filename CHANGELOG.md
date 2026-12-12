@@ -24,6 +24,9 @@ a do último commit do roadmap, marcada com "(último commit)".
 - Documentação reorganizada: README, CHANGELOG e CONTRIBUTING na raiz, cópias duplicadas removidas, documentos
   históricos em `docs/arquivo/` e a pasta `.agents/` fora do Git
   ([spec 125](specs/125-organizacao-da-documentacao/spec.md)).
+- Histórico do Git reescrito sem a linha `Co-Authored-By` de IA nos 248 commits que a tinham. Árvores, autores e
+  datas não mudaram; os hashes de 303 commits mudaram e estão no
+  [mapa](docs/contexto/MAPA-DE-HASHES-2026-12-11.md) ([spec 126](specs/126-reescrita-do-historico-sem-coautoria/spec.md)).
 
 ## [0.12.0] - 2026-11-16
 
