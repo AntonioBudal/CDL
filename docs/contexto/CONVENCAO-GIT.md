@@ -72,6 +72,25 @@ As mensagens de commit das features devem seguir as seguintes regras:
 
 ---
 
+## 2.1 Regras em vigor (atualizado em 2026-12-11)
+
+As seções acima registram a convenção da emissão da 0.5. Por decisões posteriores do usuário:
+
+- **Fluxo:** spec, plano e tarefas são escritos juntos e aprovados numa vez só; a execução segue até o aceite
+  ([FLUXO-SPECKIT](FLUXO-SPECKIT.md)).
+- **Quando commitar:** logo depois de `npm run build` e dos testes novos da feature. As suítes completas (`pytest` e
+  `npm test`) rodam a cada 5 features; falha de feature anterior vai em commit próprio.
+- **Prefixos:** além de `feature — …`, valem `correção — …`, `docs — …` e `teste — …`. No subprojeto
+  `document-intelligence/`: `EXP-0NN(document-inteligence) …`.
+- **Sem coautoria de IA:** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated
+  with …" ([ADR-001](../adr/ADR-001-commits-sem-coautoria-de-ia.md)). Os 248 commits anteriores a 2026-12-11 que
+  têm a linha ficam como estão: o histórico publicado não é reescrito.
+- **Versão:** SemVer 2.0.0 desde a F0.12.01, com fonte única em `caderno-leitura-0.1/VERSION`
+  ([ROADMAP-0.12](ROADMAP-0.12.md), [CHANGELOG](../../CHANGELOG.md)).
+- **Push:** só quando o usuário pedir. Nunca versionar `.claude/`, `.agents/`, `query` nem `stop`.
+
+---
+
 ## 3. Segurança e Preservação de Dados
 - O banco de dados ativo de produção (`backend/data/caderno.db`), backups (`.db`, `.zip`) e imagens de capa pessoais são estritamente privados e **NUNCA** devem ser adicionados ao versionamento Git.
 - Antes de qualquer commit, certifique-se de que o `.gitignore` mantém a blindagem de dados e que `git status` não apresenta artefatos privados em staging.
