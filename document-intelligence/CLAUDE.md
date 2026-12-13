@@ -314,6 +314,15 @@ uv run python -m leitorum_di
   (50); o IA é quase todo impresso (27 de 30 páginas) e o Commons pequeno (250 arquivos). A regra de impresso
   por linha não separava (38 %); passou a ser por página (mediana ≥ 0,9838). O EXP-063 (rotulador) fica só com
   LdoD, TraPrInq e eventuais respostas de licença.
+- **Licenças da BFL e do BRESSAY autorizadas pelos autores em 2026-12-12**
+  ([mensagens e respostas](./docs/replanejamento-0.13/mensagens-de-licenca.md)): os dois grupos responderam sim
+  ao uso pedido pelo usuário (treinar o leitor e distribuir o modelo de graça no Leitorum, sem fins comerciais,
+  sem redistribuir imagens e transcrições, com citação na documentação e na tela "Sobre"). No catálogo,
+  `ufpr-bfl` (11.923 linhas) e `upe-bressay` (fonte nova, ainda sem itens) passaram a `APPROVED`, com os
+  e-mails como evidência em `D:\Leitorum-DI\evidencias\licencas\` (fora do Git). A receita R1 (BFL + GNHK) e o
+  treino do BRESSAY podem ir a um modelo do produto; o teste e a validação congelados continuam fora de
+  qualquer treino. **Compromisso:** o grupo do BRESSAY pediu para saber quando o aplicativo e os pesos saírem,
+  com as taxas obtidas no BRESSAY. FLY (CLUL) segue sem resposta.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
@@ -321,7 +330,7 @@ uv run python -m leitorum_di
   - **Ritmo fatiado (usuário, 2026-09-30):** nos próximos experimentos e features, produza **um artefato por vez** e aguarde a revisão antes do seguinte (Specify → aprovação → Plan → aprovação → Tasks → aprovação). Na execução, desde 2026-10-07 **não é preciso parar a cada checkpoint**: siga pelas fases com o próprio julgamento e pare só no aceite final ou em bloqueio real (licença em aberto, disco acima do teto, RAM insuficiente, decisão do usuário).
   - Commits: `EXP-0NN(document-inteligence) …`, `F-DI-NN.NN(document-inteligence) …` ou `docs(document-inteligence) …`, sem micro-commits; o hook `.githooks/commit-msg` confere. Regra completa no [AGENTS.md do Leitorum](../AGENTS.md) §6 ([ADR-004](../docs/adr/ADR-004-padrao-de-commits-e-historico-padronizado.md)). O padrão antigo `FNN(document-inteligence) [EXP-0NN] …` (2026-09-30) foi convertido no histórico em 2026-12-11.
   - **Sem coautoria de IA (usuário, 2026-12-11):** commits e PRs não levam `Co-Authored-By` de assistentes de IA nem a linha "Generated with …". O histórico foi limpo em 2026-12-11 ([ADR-003 do Leitorum](../docs/adr/ADR-003-reescrita-do-historico-sem-coautoria.md)).
-  - Exceções de licença em vigor (só uso experimental local, nunca produto): pesos do TrOCR small e dataset BRESSAY, ambos `LICENSE STATUS: NEEDS VALIDATION`. A exceção do BRESSAY foi estendida ao EXP-007 em 2026-10-12 e ao EXP-008 e seguintes (por delegação do usuário) em 2026-10-13. Conteúdo do BRESSAY nunca vai para o Git.
+  - Exceções de licença em vigor (só uso experimental local, nunca produto): pesos do TrOCR small e dataset BRESSAY, ambos `LICENSE STATUS: NEEDS VALIDATION`. A exceção do BRESSAY foi estendida ao EXP-007 em 2026-10-12 e ao EXP-008 e seguintes (por delegação do usuário) em 2026-10-13. Conteúdo do BRESSAY nunca vai para o Git. Desde 2026-12-12 o BRESSAY não depende mais da exceção: os autores autorizaram o uso no Leitorum (`APPROVED` no catálogo); a regra de não versionar o conteúdo continua.
   - **Armazenamento local (usuário, 2026-10-02):** ambientes, pesos e datasets de experimentos podem ocupar no
     máximo **20 GB** em `document-intelligence/` (unidade C:). Antes de ultrapassar, **pergunte ao usuário**; o plano é
     passar a armazenar no HD (unidade D:, ~880 GB livres). Meça o uso antes de cada download grande. Uso em

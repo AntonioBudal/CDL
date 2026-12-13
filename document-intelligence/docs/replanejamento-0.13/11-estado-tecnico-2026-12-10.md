@@ -3,6 +3,10 @@
 Levantamento para o plano novo. Números tirados do repositório, do catálogo em `D:\Leitorum-DI\` e das leituras
 gravadas no D: (só contagens e taxas). Onde algo **não foi medido**, o texto diz.
 
+> **Atualização 2026-12-12:** os autores da BFL e do BRESSAY autorizaram o uso no Leitorum, e as duas fontes
+> passaram a `APPROVED` ([respostas](./mensagens-de-licenca.md)). Neste retrato de 2026-12-10, a BFL
+> `EXPERIMENT_ONLY`, o BRESSAY "só pesquisa" e "o R1 não pode ir ao site" deixaram de valer.
+
 ## 0. Correções ao pedido antes de planejar
 
 1. **Disco:** a regra em vigor é **100 GB no D:**. O D: é um **HD mecânico** (WD 932 GB, 852 GB livres), não SSD.

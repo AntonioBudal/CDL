@@ -3,6 +3,15 @@
 Rascunhos para o usuário enviar do próprio e-mail. O agente não envia nada. Contatos conferidos nas páginas
 oficiais em 2026-12-11. Nenhum endereço foi deduzido: onde a página não publica e-mail, está dito.
 
+> **Respostas (2026-12-12):** a **BFL** (Prof. Luiz Eduardo S. Oliveira, UFPR) e o **BRESSAY** (Prof. Byron
+> L. D. Bezerra, UPE, com cópia ao Arthur F. S. Neto) responderam **sim** aos pedidos que o usuário enviou em
+> 2026-12-11, baseados nos rascunhos abaixo: treinar o leitor e distribuir o modelo de graça no Leitorum, sem
+> fins comerciais, sem redistribuir imagens e transcrições, citando o trabalho na documentação e na tela
+> "Sobre". As duas fontes passaram a `APPROVED` no catálogo (`ufpr-bfl` e `upe-bressay`), com os e-mails
+> guardados como evidência em `D:\Leitorum-DI\evidencias\licencas\` (fora do Git). **Pedido do grupo do
+> BRESSAY:** saber quando o aplicativo e os pesos estiverem disponíveis e quais taxas de acerto o leitor
+> alcançou com o BRESSAY. O **FLY** segue sem resposta.
+
 ## Onde enviar
 
 | Conjunto | Para quem | Canal publicado | Onde foi visto |

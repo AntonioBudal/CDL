@@ -79,7 +79,9 @@ confirmada como adotada) tratava doação opcional a pessoa ou entidade sem fins
   ([TC-11](https://tc11.cvc.uab.es/datasets/BRESSAY_1)), o Zenodo diz CC-BY-4.0 nos metadados e o README do
   arquivo restringe a "pesquisa e ensino não comerciais". Vale a mais restritiva: **`EXPERIMENT_ONLY`** — entra
   em experimentos e na medida (inclusive como teste de pessoas não vistas), mas **não** num modelo distribuído
-  até o conflito ser esclarecido. Ele fica na lista de revisão periódica.
+  até o conflito ser esclarecido. Ele fica na lista de revisão periódica. **2026-12-12:** os autores
+  autorizaram o uso no Leitorum (não comercial, sem redistribuir imagens e transcrições, com citação):
+  `APPROVED` ([respostas](./mensagens-de-licenca.md)).
 * **IAM** (inglês, 657 escritores): "non-commercial research purposes only" ([IAM](https://fki.tic.heia-fr.ch/databases/iam-handwriting-database)):
   **`EXPERIMENT_ONLY`**, mesmo no reempacotamento MIT.
 
@@ -94,7 +96,7 @@ Estimativas de volume são as publicadas pelas fontes; "a medir" quer dizer que 
 | 1 | **Library of Congress — By the People** | [crowd.loc.gov](https://crowd.loc.gov/about/) · [datasets](https://labs.loc.gov/work/experiments/crowd) | > 1 milhão de transcrições concluídas (mar/2026); 52 campanhas; manuscritos históricos, sobretudo inglês, muito cursivo do séc. XIX | **por página** | transcrições em **domínio público**; imagens com direito por item (o acervo é majoritariamente sem restrição conhecida — conferir campo de direitos) | **CSV em lote** por campanha + API JSON do loc.gov | `APPROVED` (itens com direitos livres) |
 | 2 | **Coleção ATR da Teklia** (Hugging Face) | [coleção](https://huggingface.co/collections/Teklia/datasets-atr-line-level-65f171515df9c72ff26f655a) | IAM, RIMES, NorHand v1–v3, Esposalles, Himanis, HOME-Alcar, POPP, Belfort, NewsEye, CASIA (chinês) — vários idiomas e épocas | **por linha** | rótulo do repositório + **licença original de cada um** | download direto (`datasets`/Parquet) | por conjunto: IAM `EXPERIMENT_ONLY`; NorHand e outros conforme a original |
 | 3 | **HTR-United** (catálogo) | [htr-united.github.io](https://htr-united.github.io/catalog.html) | dezenas de conjuntos de verdade-terreno, inclusive português histórico (IISH CC-BY-SA-4.0; iForal) | por linha (PAGE/ALTO) | por conjunto, muitos CC-BY/BY-SA | GitHub/Zenodo | por conjunto |
-| 4 | **BRESSAY** | [TC-11](https://tc11.cvc.uab.es/datasets/BRESSAY_1) | redações em **português moderno**, ~1.000 autores, com divisão oficial por autor | por linha | conflitante (§3) | download único (já temos) | `EXPERIMENT_ONLY` |
+| 4 | **BRESSAY** | [TC-11](https://tc11.cvc.uab.es/datasets/BRESSAY_1) | redações em **português moderno**, ~1.000 autores, com divisão oficial por autor | por linha | conflitante (§3) | download único (já temos) | `APPROVED` desde 2026-12-12 (autorização dos autores) |
 | 5 | **Wikisource + Commons** | [ProofreadPage](https://en.wikisource.org/wiki/Wikisource:ProofreadPage) · [API](https://www.mediawiki.org/wiki/Wikimedia_APIs/Access_policy) | páginas escaneadas com transcrição revisada, muitos idiomas (inclusive pt); maioria impressa, parte manuscrita | por página | domínio público ou CC-BY-SA; licença do escaneado por arquivo no Commons | **API** com User-Agent e limites | `APPROVED` por arquivo |
 | 6 | **READ / ICDAR 2017 HTR** | [Zenodo](https://zenodo.org/record/835488) | documentos históricos europeus | por linha | **a confirmar** no registro | download único | `PENDING_REVIEW` até confirmar |
 | 7 | **GNHK** | [GitHub](https://github.com/GoodNotes/GNHK-dataset) | 687 fotos de celular de anotações (inglês) | por linha | CC-BY-4.0 | download único (já temos) | `APPROVED` |

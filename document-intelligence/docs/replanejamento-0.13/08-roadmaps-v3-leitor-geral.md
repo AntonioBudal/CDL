@@ -72,6 +72,11 @@
 > volume nos canais abertos: 208 linhas úteis no limite de baixo (portão 6.000), 39 pessoas. A coleta na
 > internet acaba; o rotulador fica para LdoD, TraPrInq e respostas de licença
 > ([report](../../experiments/EXP-062-descoberta-de-manuscrito-moderno/report.md)).
+>
+> **Licenças (2026-12-12):** os autores da BFL e do BRESSAY autorizaram o uso no Leitorum (não comercial, sem
+> redistribuir imagens e transcrições, com citação); as duas fontes passaram a `APPROVED` e o L-01 fechou. A
+> receita R1 (BFL + GNHK) e o treino do BRESSAY podem ir a um modelo do produto
+> ([respostas](./mensagens-de-licenca.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.
@@ -120,7 +125,7 @@ do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que 
 | **Páginas do usuário** | 20 de teste em 512 px (4 com referência por linha); 31 sem imagem | sim | uma pessoa entre as outras; o teste em 512 px vira **teste do autor (legado)**, acompanhado mas não decisivo |
 | **Texto sintético em português** | linhas geradas com fontes manuscritas livres (OFL) sobre papel | sim | pré-treino e variedade (EXP-035) |
 | **GNHK** | manuscrito fotografado, **inglês**, CC-BY-4.0 | sim, com atribuição | detecção e pré-treino de traço; não ensina português |
-| **BRESSAY** | redações em português, muitas pessoas | **hoje não** (licença só de pesquisa) | só experimento; se os autores autorizarem o uso, vira a maior fonte em português (item **L-01**) |
+| **BRESSAY** | redações em português, muitas pessoas | **sim** desde 2026-12-12 (autorização dos autores; antes, só pesquisa) | a maior fonte em português (item **L-01** ✅); o teste e a validação congelados ficam fora do treino |
 
 ## 4. Conjuntos
 
@@ -144,7 +149,7 @@ do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que 
 | **Dados-13.G** (novo) | **Coleta, fase 1**: ≥ 8 pessoas além do usuário × 8–10 páginas (≈ 80 páginas, ≈ 1.500 linhas) [estimativa a calibrar] | 3 pessoas no `test-geral`, 2 no `dev-val`, o resto no treino, tudo com termo | F-DI-13.03/04 |
 | **EXP-029** (medido no EXP-054: sem professor) | Professores locais (VLM) para rascunho, agora no `dev-val` de 2 pessoas | escolher o professor com menor CER no `dev-val` em ≤ 5 GB de RAM | Dados-13.G |
 | **EXP-030A/B** (mantidos) | Calibrar detecção e escala, agora em fotos de várias pessoas | recall de linhas ≥ 92 % no `dev-val` | Dados-13.G |
-| **L-01** (novo, do usuário) | Pedir aos autores do BRESSAY autorização de uso no Leitorum | resposta registrada (sim/não) | — |
+| **L-01** ✅ (novo, do usuário) | Pedir aos autores do BRESSAY autorização de uso no Leitorum | resposta registrada: **sim** (2026-12-12), `APPROVED` no catálogo | — |
 
 **Saída do 0.13:** coleta fase 1 completa e congelada, detecção calibrada (M1) no `test-geral`.
 

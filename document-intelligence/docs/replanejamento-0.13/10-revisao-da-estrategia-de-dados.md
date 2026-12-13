@@ -74,6 +74,10 @@
 > predefinições (291 das 614 páginas do L1; 517 páginas em inglês), e com esse texto o leitor do site, sem
 > treino, vai de 29,3 % a 21,1 % no BRESSAY e de 15,1 % a 12,5 % no GNHK
 > ([report](../../experiments/EXP-059-modelo-de-lingua-no-leitor-do-site/report.md)).
+>
+> **Licenças (2026-12-12):** os autores da BFL e do BRESSAY responderam sim à pergunta do §3. As duas fontes
+> passaram a `APPROVED` no catálogo, com os e-mails como evidência no D: (fora do Git); o FLY segue sem
+> resposta ([respostas](./mensagens-de-licenca.md)).
 
 > **Aviso.** Análise técnica com fontes, não parecer jurídico. Onde a licença é incerta, o texto diz.
 
@@ -143,6 +147,10 @@ permitido?". O rascunho está no Apêndice A.
   BRESSAY sozinho já mostrou 16 pontos de ganho (EXP-014).
 * **Se for não ou não houver resposta:** fica `EXPERIMENT_ONLY`. Serve como régua e para descobrir o que
   funciona, nunca para um modelo do produto.
+* **Resultado (2026-12-12): sim, dos dois grupos.** BFL e BRESSAY passaram a `APPROVED` no catálogo (fonte
+  `upe-bressay` criada, ainda sem itens), com os e-mails como evidência no D: (fora do Git). Condições: uso não
+  comercial no Leitorum, sem redistribuir imagens e transcrições, citação na documentação e na tela "Sobre";
+  o grupo do BRESSAY pediu para saber quando o aplicativo e os pesos saírem, com as taxas obtidas no BRESSAY.
 
 ## 4. Plano revisado (substitui E3–E5 da v2)
 
@@ -168,7 +176,7 @@ permitido?". O rascunho está no Apêndice A.
 | **E3.1o** ✅ | **EXP-060 — mais português em domínio público para o modelo de língua do site** ([report](../../experiments/EXP-060-mais-portugues-em-dominio-publico/report.md): PTPD2 com 7,1 M de caracteres e β até 5; o candidato em 300 MB dá BRESSAY 21,3 % contra 21,1 % do motor, GNHK 11,6 %, autor 52,0 %, com 97 MB a menos) | H1 refutada: o motor fica com a feature 124 | — |
 | **E3.1p** ✅ | **EXP-061 — leitor só `APPROVED` (E1 do EXP-056) com o modelo de língua do site** ([report](../../experiments/EXP-061-leitor-approved-com-modelo-de-lingua/report.md): BRESSAY 20,6 % contra 21,1 % do motor, GNHK 11,5 %, autor 51,2 %; os ganhos se sobrepõem) | H1 refutada (−0,49 de −1,0): o motor fica com a feature 124 | — |
 | **E3.1q** ✅ | **EXP-062 — descoberta de manuscrito moderno sem transcrição** ([report](../../experiments/EXP-062-descoberta-de-manuscrito-moderno/report.md): Internet Archive e Commons com licença no item; 60 páginas triadas pelo motor; limite de baixo de 208 linhas úteis, 39 pessoas, 0,29 GB) | G1 e G2 refutadas: coleta na internet encerrada; EXP-063 só com LdoD, TraPrInq e respostas de licença | — |
-| **E3.2** | pergunta aos autores (§3), em paralelo, sem bloquear nada | resposta guardada como evidência | — |
+| **E3.2** ✅ | pergunta aos autores (§3), em paralelo, sem bloquear nada (2026-12-12: BFL e BRESSAY responderam sim; FLY sem resposta) | BFL e BRESSAY `APPROVED`, e-mails como evidência no D: | — |
 | **E4'** ⏸ | escala **só** do que passar na régua: TraPrInq inteira (6,7 GB) e/ou BFL alinhada inteira. *Não disparada pelo EXP-044:* nenhuma condição passa na regra completa (GNHK); a BFL já está inteira no catálogo e a TraPrInq não ajuda. *EXP-045:* a receita BFL 75 % + GNHK 25 % passa, mas não há mais BFL a escalar; falta outra fonte de português moderno à mão | ingestão pelo catálogo | conforme a situação |
 | **E5** | leitor geral v1 (EXP-033G) | 0.14 | **só `APPROVED`** no modelo promovido |
 
