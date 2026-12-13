@@ -1,0 +1,164 @@
+{
+ "experimento": "EXP-063",
+ "nota": "só números; rascunhos e transcrições ficam no D:",
+ "regra": {
+  "por_hora": 300.0,
+  "h2_ganho": 0.1,
+  "h3_tolerancia": 0.3
+ },
+ "medidas": {
+  "P0": {
+   "ldod": {
+    "linhas": 1165,
+    "cer": 0.3948,
+    "acentos": 0.9909,
+    "certas": 0.0034,
+    "segundos_por_linha": 24.83,
+    "por_hora": 145.0,
+    "por_hora_metade": 151.7,
+    "cer_metade": 0.34
+   },
+   "traprinq": {
+    "linhas": 500,
+    "cer": 0.556,
+    "acentos": 0.9383,
+    "certas": 0.03,
+    "segundos_por_linha": 20.25,
+    "por_hora": 177.8,
+    "por_hora_metade": 160.7,
+    "cer_metade": 0.3694
+   },
+   "validacao": {
+    "linhas": 500,
+    "cer": 0.318,
+    "acentos": 0.7945,
+    "certas": 0.008,
+    "segundos_por_linha": 51.25,
+    "por_hora": 70.2,
+    "por_hora_metade": 91.1,
+    "cer_metade": 0.2055
+   },
+   "validacao_gnhk": {
+    "linhas": 500,
+    "cer": 0.1326,
+    "acentos": 0.0,
+    "certas": 0.212,
+    "segundos_por_linha": 9.36,
+    "por_hora": 384.5,
+    "por_hora_metade": 520.5,
+    "cer_metade": 0.0724
+   }
+  },
+  "P1": {
+   "ldod": {
+    "linhas": 1165,
+    "cer": 0.3847,
+    "acentos": 0.9848,
+    "certas": 0.0112,
+    "segundos_por_linha": 20.3,
+    "por_hora": 177.4,
+    "por_hora_metade": 186.2,
+    "cer_metade": 0.2936
+   },
+   "traprinq": {
+    "linhas": 500,
+    "cer": 0.4844,
+    "acentos": 0.9251,
+    "certas": 0.036,
+    "segundos_por_linha": 19.75,
+    "por_hora": 182.3,
+    "por_hora_metade": 180.8,
+    "cer_metade": 0.3101
+   },
+   "validacao": {
+    "linhas": 500,
+    "cer": 0.2349,
+    "acentos": 0.7006,
+    "certas": 0.018,
+    "segundos_por_linha": 38.08,
+    "por_hora": 94.5,
+    "por_hora_metade": 139.0,
+    "cer_metade": 0.1393
+   },
+   "validacao_gnhk": {
+    "linhas": 500,
+    "cer": 0.1025,
+    "acentos": 0.0,
+    "certas": 0.362,
+    "segundos_por_linha": 6.81,
+    "por_hora": 529.0,
+    "por_hora_metade": 691.4,
+    "cer_metade": 0.0486
+   }
+  },
+  "P2": {
+   "ldod": {
+    "linhas": 1165,
+    "cer": 0.3611,
+    "acentos": 0.9573,
+    "certas": 0.0103,
+    "segundos_por_linha": 21.86,
+    "por_hora": 164.7,
+    "por_hora_metade": 182.3,
+    "cer_metade": 0.3049
+   },
+   "traprinq": {
+    "linhas": 500,
+    "cer": 0.4511,
+    "acentos": 0.9251,
+    "certas": 0.028,
+    "segundos_por_linha": 21.26,
+    "por_hora": 169.4,
+    "por_hora_metade": 173.1,
+    "cer_metade": 0.31
+   },
+   "validacao": {
+    "linhas": 500,
+    "cer": 0.2188,
+    "acentos": 0.678,
+    "certas": 0.014,
+    "segundos_por_linha": 40.37,
+    "por_hora": 89.2,
+    "por_hora_metade": 136.7,
+    "cer_metade": 0.1207
+   },
+   "validacao_gnhk": {
+    "linhas": 500,
+    "cer": 0.0861,
+    "acentos": 0.0,
+    "certas": 0.358,
+    "segundos_por_linha": 6.68,
+    "por_hora": 539.1,
+    "por_hora_metade": 729.2,
+    "cer_metade": 0.0404
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": {
+   "melhor": "P1",
+   "por_hora_metade": 186.2,
+   "confirmada": false
+  },
+  "H2": {
+   "por_conjunto": {
+    "ldod": {
+     "ganho": 0.2234,
+     "acentos_p0": 0.9909,
+     "acentos_p1": 0.9848
+    },
+    "validacao": {
+     "ganho": 0.3462,
+     "acentos_p0": 0.7945,
+     "acentos_p1": 0.7006
+    }
+   },
+   "confirmada": true
+  },
+  "H3": {
+   "linhas": 0,
+   "situacao": "nao_medida"
+  }
+ },
+ "decisao": "rotulador_fica_no_prototipo"
+}

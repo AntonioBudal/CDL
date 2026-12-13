@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Rotulador — Leitorum DI</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 70rem; padding: 0 1rem; }
+  #recorte { display: block; max-width: 100%; height: 64px; border: 1px solid #999; margin: 1rem 0; }
+  #texto { width: 100%; font-size: 1.4rem; padding: .4rem; box-sizing: border-box; }
+  #estado, #resumo { color: #555; margin: .5rem 0; }
+  kbd { border: 1px solid #aaa; border-radius: 3px; padding: 0 .3rem; }
+</style>
+</head>
+<body>
+<h1>Rotulador</h1>
+<p><kbd>Enter</kbd> aprova o texto do campo (corrija antes, se precisar) ·
+   <kbd>Delete</kbd> com o cursor no fim descarta a linha (detecção ruim ou ilegível).</p>
+<p id="estado">carregando…</p>
+<img id="recorte" alt="recorte da linha">
+<input id="texto" autocomplete="off" spellcheck="false">
+<p id="resumo"></p>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -77,6 +77,10 @@
 > redistribuir imagens e transcrições, com citação); as duas fontes passaram a `APPROVED` e o L-01 fechou. A
 > receita R1 (BFL + GNHK) e o treino do BRESSAY podem ir a um modelo do produto
 > ([respostas](./mensagens-de-licenca.md)).
+>
+> **EXP-063 (2026-12-13):** com os leitores do site, revisar linhas do LdoD renderia ~186 por hora na metade
+> mais fácil da fila (portão 300); o rotulador fica no protótipo (`tools/rotular/`)
+> ([report](../../experiments/EXP-063-pre-rotulagem-e-rotulador/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.

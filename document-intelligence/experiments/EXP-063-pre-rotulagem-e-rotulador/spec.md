@@ -1,7 +1,8 @@
 # EXP-063 — Pré-rotulagem local e protótipo mínimo do rotulador
 
 * **Criado em:** 2026-12-13
-* **Status:** `APPROVED` pelo usuário em 2026-12-13 ("Approve"). Sem download.
+* **Status:** `DONE` em 2026-12-13 ([relatório](./report.md)); aprovado pelo usuário em 2026-12-13 ("Approve").
+  Sem download.
 * **Frente:** coleta web + rotulador próprio, benchmark 2 de 3 (EXP-062 descoberta → **EXP-063** → EXP-064
   piloto).
 * **Origem:**

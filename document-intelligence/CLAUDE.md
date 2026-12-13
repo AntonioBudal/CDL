@@ -323,6 +323,14 @@ uv run python -m leitorum_di
   treino do BRESSAY podem ir a um modelo do produto; o teste e a validação congelados continuam fora de
   qualquer treino. **Compromisso:** o grupo do BRESSAY pediu para saber quando o aplicativo e os pesos saírem,
   com as taxas obtidas no BRESSAY. FLY (CLUL) segue sem resposta.
+- **EXP-063 concluído em 2026-12-13** ([report](./experiments/EXP-063-pre-rotulagem-e-rotulador/report.md)):
+  pré-rotulagem local e protótipo do rotulador (`tools/rotular/`: página em 127.0.0.1, `Enter` aprova, fila pela
+  confiança, aprovação vira item do catálogo com a licença da origem). Ritmo pelo modelo de tempo (KLM) na 1ª
+  metade da fila do LdoD: P0 (site, guloso) 152, **P1 (site + modelo de língua) 186**, P2 (E1) 182 linhas por
+  hora, contra o portão de 300: **H1 refutada**, o rotulador fica no protótipo. O modelo de língua ajuda (H2
+  confirmada: +22 % no LdoD, +35 % no BRESSAY val); H3 (sessão do usuário) não medida. O custo vem dos trechos
+  errados, sobretudo acentos (98,5 % de erro no LdoD); no inglês a revisão já passaria (GNHK val 529 por hora).
+  Com um leitor de português melhor, o mesmo harness mede o ritmo de novo.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
