@@ -1,0 +1,573 @@
+{
+ "experimento": "EXP-064",
+ "nota": "só números; leituras e pesos ficam no D:",
+ "regra": {
+  "ganho": 0.01,
+  "folga": 0.005
+ },
+ "escolha_alpha_beta": {
+  "R1p": {
+   "alpha": 0.3,
+   "beta": 2.0,
+   "cer": 0.1724,
+   "borda": true,
+   "semente_produto": "R1p-s4321"
+  },
+  "B1": {
+   "alpha": 0.3,
+   "beta": 2.0,
+   "cer": 0.0989,
+   "borda": true,
+   "semente_produto": "B1"
+  }
+ },
+ "gulosos": {
+  "R1p": {
+   "bressay": 0.2236,
+   "gnhk": 0.1447,
+   "autor": 0.5057,
+   "ldod": 0.365
+  },
+  "B1": {
+   "bressay": 0.1417,
+   "gnhk": 0.1528,
+   "autor": 0.4249,
+   "ldod": 0.3563
+  }
+ },
+ "medidas": {
+  "Dp": {
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3847,
+    "wer": 0.7876,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3847,
+    "omissoes": 0.1357,
+    "trocas": 0.6847,
+    "insercoes": 0.1796,
+    "acentos": 0.9848,
+    "s_mediana": 0.0379,
+    "s_media": 0.0374,
+    "fracao_EN": 0.2086
+   }
+  },
+  "G0": {
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3948,
+    "wer": 0.837,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3948,
+    "omissoes": 0.3246,
+    "trocas": 0.6446,
+    "insercoes": 0.0309,
+    "acentos": 0.9909,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "R1p/g": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2234,
+    "wer": 0.6197,
+    "cer_densas": 0.0,
+    "cer_outras": 0.2234,
+    "omissoes": 0.2475,
+    "trocas": 0.6935,
+    "insercoes": 0.0591,
+    "acentos": 0.3019,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.146,
+    "wer": 0.4891,
+    "cer_densas": 0.0,
+    "cer_outras": 0.146,
+    "omissoes": 0.2426,
+    "trocas": 0.622,
+    "insercoes": 0.1353,
+    "acentos": null,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.495,
+    "wer": 0.8793,
+    "cer_densas": 0.5961,
+    "cer_outras": 0.4032,
+    "omissoes": 0.5175,
+    "trocas": 0.416,
+    "insercoes": 0.0664,
+    "acentos": 0.7375,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3654,
+    "wer": 0.8081,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3654,
+    "omissoes": 0.2056,
+    "trocas": 0.7249,
+    "insercoes": 0.0695,
+    "acentos": 0.7698,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "R1p/d": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1602,
+    "wer": 0.4132,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1602,
+    "omissoes": 0.2189,
+    "trocas": 0.6999,
+    "insercoes": 0.0812,
+    "acentos": 0.2347,
+    "s_mediana": 0.0553,
+    "s_media": 0.0554,
+    "fracao_EN": 0.023
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1174,
+    "wer": 0.3789,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1174,
+    "omissoes": 0.1844,
+    "trocas": 0.6094,
+    "insercoes": 0.2062,
+    "acentos": null,
+    "s_mediana": 0.0115,
+    "s_media": 0.0141,
+    "fracao_EN": 0.9505
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4699,
+    "wer": 0.8519,
+    "cer_densas": 0.5375,
+    "cer_outras": 0.4085,
+    "omissoes": 0.4172,
+    "trocas": 0.4495,
+    "insercoes": 0.1333,
+    "acentos": 0.7,
+    "s_mediana": 0.058,
+    "s_media": 0.0555,
+    "fracao_EN": 0.129
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3244,
+    "wer": 0.7003,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3244,
+    "omissoes": 0.1523,
+    "trocas": 0.7369,
+    "insercoes": 0.1109,
+    "acentos": 0.747,
+    "s_mediana": 0.0245,
+    "s_media": 0.0261,
+    "fracao_EN": 0.1279
+   }
+  },
+  "R1p-s4321/g": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.2239,
+    "wer": 0.6151,
+    "cer_densas": 0.0,
+    "cer_outras": 0.2239,
+    "omissoes": 0.2771,
+    "trocas": 0.6842,
+    "insercoes": 0.0387,
+    "acentos": 0.3363,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1435,
+    "wer": 0.4863,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1435,
+    "omissoes": 0.2897,
+    "trocas": 0.6005,
+    "insercoes": 0.1098,
+    "acentos": null,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.5164,
+    "wer": 0.8775,
+    "cer_densas": 0.613,
+    "cer_outras": 0.4287,
+    "omissoes": 0.5778,
+    "trocas": 0.3826,
+    "insercoes": 0.0396,
+    "acentos": 0.7375,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3647,
+    "wer": 0.7984,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3647,
+    "omissoes": 0.2524,
+    "trocas": 0.7014,
+    "insercoes": 0.0462,
+    "acentos": 0.8247,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "R1p-s4321/d": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1614,
+    "wer": 0.4157,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1614,
+    "omissoes": 0.2495,
+    "trocas": 0.6949,
+    "insercoes": 0.0556,
+    "acentos": 0.2651,
+    "s_mediana": 0.0548,
+    "s_media": 0.0546,
+    "fracao_EN": 0.0235
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1123,
+    "wer": 0.3655,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1123,
+    "omissoes": 0.2371,
+    "trocas": 0.5942,
+    "insercoes": 0.1687,
+    "acentos": null,
+    "s_mediana": 0.0101,
+    "s_media": 0.0131,
+    "fracao_EN": 0.9541
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4718,
+    "wer": 0.8135,
+    "cer_densas": 0.5466,
+    "cer_outras": 0.4038,
+    "omissoes": 0.4977,
+    "trocas": 0.4221,
+    "insercoes": 0.0802,
+    "acentos": 0.7,
+    "s_mediana": 0.0523,
+    "s_media": 0.048,
+    "fracao_EN": 0.1452
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3195,
+    "wer": 0.6855,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3195,
+    "omissoes": 0.1918,
+    "trocas": 0.7318,
+    "insercoes": 0.0765,
+    "acentos": 0.7896,
+    "s_mediana": 0.0262,
+    "s_media": 0.027,
+    "fracao_EN": 0.1202
+   }
+  },
+  "B1/g": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1387,
+    "wer": 0.4579,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1387,
+    "omissoes": 0.3305,
+    "trocas": 0.5988,
+    "insercoes": 0.0707,
+    "acentos": 0.2308,
+    "s_mediana": 0.0,
+    "s_media": 0.0001
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1534,
+    "wer": 0.5058,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1534,
+    "omissoes": 0.2788,
+    "trocas": 0.6035,
+    "insercoes": 0.1177,
+    "acentos": null,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4315,
+    "wer": 0.8062,
+    "cer_densas": 0.5622,
+    "cer_outras": 0.3126,
+    "omissoes": 0.5679,
+    "trocas": 0.3602,
+    "insercoes": 0.0719,
+    "acentos": 0.7625,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3605,
+    "wer": 0.7816,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3605,
+    "omissoes": 0.2295,
+    "trocas": 0.7131,
+    "insercoes": 0.0574,
+    "acentos": 0.7896,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "B1/d": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0905,
+    "wer": 0.2735,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0905,
+    "omissoes": 0.301,
+    "trocas": 0.5909,
+    "insercoes": 0.1082,
+    "acentos": 0.1651,
+    "s_mediana": 0.036,
+    "s_media": 0.0394,
+    "fracao_EN": 0.0015
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1243,
+    "wer": 0.3905,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1243,
+    "omissoes": 0.2046,
+    "trocas": 0.6195,
+    "insercoes": 0.176,
+    "acentos": null,
+    "s_mediana": 0.0103,
+    "s_media": 0.0152,
+    "fracao_EN": 0.9421
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4011,
+    "wer": 0.7642,
+    "cer_densas": 0.5042,
+    "cer_outras": 0.3073,
+    "omissoes": 0.4718,
+    "trocas": 0.3998,
+    "insercoes": 0.1284,
+    "acentos": 0.7,
+    "s_mediana": 0.0427,
+    "s_media": 0.044,
+    "fracao_EN": 0.0806
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.321,
+    "wer": 0.672,
+    "cer_densas": 0.0,
+    "cer_outras": 0.321,
+    "omissoes": 0.1541,
+    "trocas": 0.7475,
+    "insercoes": 0.0984,
+    "acentos": 0.7683,
+    "s_mediana": 0.0238,
+    "s_media": 0.025,
+    "fracao_EN": 0.0738
+   }
+  },
+  "B1-s4321/g": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.1447,
+    "wer": 0.4613,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1447,
+    "omissoes": 0.3643,
+    "trocas": 0.578,
+    "insercoes": 0.0577,
+    "acentos": 0.2279,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1522,
+    "wer": 0.5052,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1522,
+    "omissoes": 0.3013,
+    "trocas": 0.5997,
+    "insercoes": 0.099,
+    "acentos": null,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4184,
+    "wer": 0.7861,
+    "cer_densas": 0.542,
+    "cer_outras": 0.3061,
+    "omissoes": 0.5856,
+    "trocas": 0.3543,
+    "insercoes": 0.06,
+    "acentos": 0.7,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3521,
+    "wer": 0.7742,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3521,
+    "omissoes": 0.2751,
+    "trocas": 0.6859,
+    "insercoes": 0.039,
+    "acentos": 0.7637,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "B1-s4321/d": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0925,
+    "wer": 0.279,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0925,
+    "omissoes": 0.3057,
+    "trocas": 0.5875,
+    "insercoes": 0.1067,
+    "acentos": 0.1608,
+    "s_mediana": 0.0451,
+    "s_media": 0.0492,
+    "fracao_EN": 0.0015
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1216,
+    "wer": 0.3835,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1216,
+    "omissoes": 0.2223,
+    "trocas": 0.6282,
+    "insercoes": 0.1495,
+    "acentos": null,
+    "s_mediana": 0.0115,
+    "s_media": 0.0155,
+    "fracao_EN": 0.9489
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.3734,
+    "wer": 0.7057,
+    "cer_densas": 0.4723,
+    "cer_outras": 0.2836,
+    "omissoes": 0.515,
+    "trocas": 0.3704,
+    "insercoes": 0.1146,
+    "acentos": 0.6625,
+    "s_mediana": 0.0513,
+    "s_media": 0.053,
+    "fracao_EN": 0.0968
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3094,
+    "wer": 0.6592,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3094,
+    "omissoes": 0.1883,
+    "trocas": 0.7352,
+    "insercoes": 0.0765,
+    "acentos": 0.7424,
+    "s_mediana": 0.0296,
+    "s_media": 0.0322,
+    "fracao_EN": 0.0773
+   }
+  }
+ },
+ "hipoteses": {
+  "medias": {
+   "R1p": {
+    "bressay": 0.1608,
+    "gnhk": 0.1149,
+    "autor": 0.4708,
+    "ldod": 0.322
+   },
+   "B1": {
+    "bressay": 0.0915,
+    "gnhk": 0.123,
+    "autor": 0.3872,
+    "ldod": 0.3152
+   },
+   "Dp": {
+    "bressay": 0.2111,
+    "gnhk": 0.1247,
+    "autor": 0.5344,
+    "ldod": 0.3847
+   }
+  },
+  "por_semente": {
+   "R1p": {
+    "bressay": 0.1602,
+    "gnhk": 0.1174,
+    "autor": 0.4699,
+    "ldod": 0.3244
+   },
+   "R1p-s4321": {
+    "bressay": 0.1614,
+    "gnhk": 0.1123,
+    "autor": 0.4718,
+    "ldod": 0.3195
+   },
+   "B1": {
+    "bressay": 0.0905,
+    "gnhk": 0.1243,
+    "autor": 0.4011,
+    "ldod": 0.321
+   },
+   "B1-s4321": {
+    "bressay": 0.0925,
+    "gnhk": 0.1216,
+    "autor": 0.3734,
+    "ldod": 0.3094
+   }
+  },
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "candidato": "B1",
+ "semente_produto": "B1"
+}

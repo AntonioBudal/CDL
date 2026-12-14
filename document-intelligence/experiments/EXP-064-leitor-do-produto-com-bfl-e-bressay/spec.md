@@ -1,7 +1,7 @@
 # EXP-064 — Leitor do produto treinado com a BFL e o BRESSAY
 
 * **Criado em:** 2026-12-13
-* **Status:** `APPROVED` pelo usuário em 2026-12-13 ("Approve")
+* **Status:** `DONE` em 2026-12-14 ([report](./report.md)); `APPROVED` pelo usuário em 2026-12-13 ("Approve")
 * **Origem:**
   * em 2026-12-12 os autores da BFL e do BRESSAY autorizaram o uso no Leitorum (não comercial, sem redistribuir
     imagens e transcrições, com citação). As duas fontes estão `APPROVED` no catálogo

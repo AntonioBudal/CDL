@@ -81,6 +81,11 @@
 > **EXP-063 (2026-12-13):** com os leitores do site, revisar linhas do LdoD renderia ~186 por hora na metade
 > mais fácil da fila (portão 300); o rotulador fica no protótipo (`tools/rotular/`)
 > ([report](../../experiments/EXP-063-pre-rotulagem-e-rotulador/report.md)).
+>
+> **EXP-064 (2026-12-14):** o leitor B1 (G1 + 8 mil linhas do BRESSAY treino, ciclo `produto`), com o modelo de
+> língua do site, leva o BRESSAY de 21,1 % para 9,2 %, o autor de 53,4 % para 38,7 % e o LdoD de 38,5 % para
+> 31,5 %, com o GNHK em 12,3 % (site 12,5 %). H1–H4 confirmadas: o B1 é candidato ao site por uma feature do
+> Leitorum ([report](../../experiments/EXP-064-leitor-do-produto-com-bfl-e-bressay/report.md)).
 
 **Data:** 2026-11-20 · **Status:** `APROVADO` pelo usuário em 2026-11-20 · **Substitui:** as partes
 do [roadmap v2](./05-roadmaps.md) que ajustam o leitor à letra do autor. O que não é citado aqui continua como no v2.

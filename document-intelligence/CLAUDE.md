@@ -331,6 +331,14 @@ uv run python -m leitorum_di
   confirmada: +22 % no LdoD, +35 % no BRESSAY val); H3 (sessão do usuário) não medida. O custo vem dos trechos
   errados, sobretudo acentos (98,5 % de erro no LdoD); no inglês a revisão já passaria (GNHK val 529 por hora).
   Com um leitor de português melhor, o mesmo harness mede o ritmo de novo.
+- **EXP-064 concluído em 2026-12-14** ([report](./experiments/EXP-064-leitor-do-produto-com-bfl-e-bressay/report.md)):
+  o R1 treinado de novo em ciclos `produto` (R1p, pesos idênticos ao R1) e o **B1** (G1 + 8 mil linhas do BRESSAY
+  treino, cota igual pelas 647 pessoas, 784 passos), duas sementes, lidos como o site e com o modelo de língua do
+  motor (α 0,3, β 2). BRESSAY treino no catálogo (`upe-bressay`, 19.565 linhas, nenhum choque com os
+  congelados); portão de promoção passa nos quatro ciclos (run-0026 a run-0029). **B1d: BRESSAY 21,1 % → 9,2 %,
+  autor 53,4 % → 38,7 %, LdoD 38,5 % → 31,5 %, GNHK 12,5 % → 12,3 %**; R1pd 16,1 / 11,5 / 47,1 / 32,2 %. H1–H4
+  confirmadas (a semente 1234 passa no GNHK por 0,04 ponto). **Candidato ao site: B1, semente 1234,** por uma
+  feature do Leitorum (citações da BFL e do BRESSAY no "Sobre"; avisar o grupo do BRESSAY depois).
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
