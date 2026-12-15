@@ -1,7 +1,7 @@
 # EXP-065 — Onde o B1 erra, e o texto do BRESSAY no modelo de língua
 
 * **Criado em:** 2026-12-14
-* **Status:** `APPROVED` pelo usuário em 2026-12-14 ("Approve")
+* **Status:** `DONE` em 2026-12-14 ([relatório](./report.md)); `APPROVED` pelo usuário em 2026-12-14 ("Approve")
 * **Roadmap:** passo A1 do [roadmap dos 5 %](../../docs/replanejamento-0.13/12-roadmap-5-por-cento-e-modelos-proprios.md)
 * **Origem:**
   * o B1 do EXP-064 lê o BRESSAY a 9,2 % com o modelo de língua do motor. A meta do usuário é **5 %** com o leitor

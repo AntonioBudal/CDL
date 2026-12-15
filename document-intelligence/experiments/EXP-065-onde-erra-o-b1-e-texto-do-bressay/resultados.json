@@ -1,0 +1,624 @@
+{
+ "experimento": "EXP-065",
+ "escolha": {
+  "D": {
+   "k": 1,
+   "alpha": 0.3,
+   "beta": 2.0,
+   "cer": 0.0989,
+   "borda": false,
+   "semente_produto": "B1",
+   "cer_sem_poda": 0.0989,
+   "valida": true,
+   "motivo": null
+  },
+  "K1": {
+   "k": 2,
+   "alpha": 0.5,
+   "beta": 2.0,
+   "cer": 0.0759,
+   "borda": true,
+   "semente_produto": "B1",
+   "cer_sem_poda": 0.0769,
+   "valida": true,
+   "motivo": null
+  },
+  "K2": {
+   "k": 2,
+   "alpha": 0.5,
+   "beta": 2.0,
+   "cer": 0.0738,
+   "borda": true,
+   "semente_produto": "B1-s4321",
+   "cer_sem_poda": 0.0745,
+   "valida": true,
+   "motivo": null
+  }
+ },
+ "K*": "K2",
+ "memoria": {
+  "D k=1": {
+   "mb_a_mais": 288.9,
+   "disco_mb": 29.8
+  },
+  "D k=2": {
+   "mb_a_mais": 146.3,
+   "disco_mb": 15.1
+  },
+  "D k=3": {
+   "mb_a_mais": 112.8,
+   "disco_mb": 11.0
+  },
+  "K1 k=1": {
+   "mb_a_mais": 325.4,
+   "disco_mb": 32.6
+  },
+  "K1 k=2": {
+   "mb_a_mais": 169.3,
+   "disco_mb": 16.7
+  },
+  "K1 k=3": {
+   "mb_a_mais": 121.7,
+   "disco_mb": 12.2
+  },
+  "K2 k=1": {
+   "mb_a_mais": 325.6,
+   "disco_mb": 32.7
+  },
+  "K2 k=2": {
+   "mb_a_mais": 184.4,
+   "disco_mb": 18.6
+  },
+  "K2 k=3": {
+   "mb_a_mais": 153.5,
+   "disco_mb": 14.9
+  }
+ },
+ "modelos": {
+  "ptpd": {
+   "linhas": 9345,
+   "caracteres": 2200516
+  },
+  "bressay": {
+   "linhas": 19565,
+   "tiradas_por_contaminacao": 109,
+   "linhas_usadas": 19456,
+   "caracteres": 1725901
+  },
+  "K1": {
+   "pico_gb": 0.605,
+   "ngramas": {
+    "1": 814241,
+    "2": 445887,
+    "3": 330534
+   }
+  },
+  "K2": {
+   "pico_gb": 0.605,
+   "ngramas": {
+    "1": 814241,
+    "2": 555037,
+    "3": 482753
+   }
+  },
+  "parafrase": {
+   "teste": 2000,
+   "perto_de_uma_linha_de_treino": 1
+  }
+ },
+ "conjuntos": {
+  "validacao_oficial": 4609,
+  "congeladas": 500,
+  "dev": 4109,
+  "paginas_dev": 154,
+  "paginas_treino": 647
+ },
+ "medidas": {
+  "B1/g": {
+   "dev": {
+    "lines": 4109,
+    "cer": 0.1499,
+    "wer": 0.4854,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1499,
+    "omissoes": 0.3103,
+    "trocas": 0.6185,
+    "insercoes": 0.0712,
+    "acentos": 0.2399,
+    "s_mediana": 0.0,
+    "s_media": 0.0
+   }
+  },
+  "B1-s4321/g": {
+   "dev": {
+    "lines": 4109,
+    "cer": 0.1532,
+    "wer": 0.4889,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1532,
+    "omissoes": 0.3515,
+    "trocas": 0.5898,
+    "insercoes": 0.0587,
+    "acentos": 0.2402,
+    "s_mediana": 0.0001,
+    "s_media": 0.0001
+   }
+  },
+  "B1/D*": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0905,
+    "wer": 0.2735,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0905,
+    "omissoes": 0.301,
+    "trocas": 0.5909,
+    "insercoes": 0.1082,
+    "acentos": 0.1651,
+    "s_mediana": 0.0372,
+    "s_media": 0.0411,
+    "fracao_EN": 0.0015
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1243,
+    "wer": 0.3905,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1243,
+    "omissoes": 0.2046,
+    "trocas": 0.6195,
+    "insercoes": 0.176,
+    "acentos": null,
+    "s_mediana": 0.0103,
+    "s_media": 0.0126,
+    "fracao_EN": 0.9421
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4011,
+    "wer": 0.7642,
+    "cer_densas": 0.5042,
+    "cer_outras": 0.3073,
+    "omissoes": 0.4718,
+    "trocas": 0.3998,
+    "insercoes": 0.1284,
+    "acentos": 0.7,
+    "s_mediana": 0.0394,
+    "s_media": 0.0376,
+    "fracao_EN": 0.0806
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.321,
+    "wer": 0.672,
+    "cer_densas": 0.0,
+    "cer_outras": 0.321,
+    "omissoes": 0.1541,
+    "trocas": 0.7475,
+    "insercoes": 0.0984,
+    "acentos": 0.7683,
+    "s_mediana": 0.0239,
+    "s_media": 0.0257,
+    "fracao_EN": 0.0738
+   },
+   "dev": {
+    "lines": 4109,
+    "cer": 0.1007,
+    "wer": 0.2995,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1007,
+    "omissoes": 0.2496,
+    "trocas": 0.6389,
+    "insercoes": 0.1114,
+    "acentos": 0.1804,
+    "s_mediana": 0.0413,
+    "s_media": 0.0437,
+    "fracao_EN": 0.0044
+   }
+  },
+  "B1-s4321/D*": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0925,
+    "wer": 0.279,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0925,
+    "omissoes": 0.3057,
+    "trocas": 0.5875,
+    "insercoes": 0.1067,
+    "acentos": 0.1608,
+    "s_mediana": 0.0408,
+    "s_media": 0.044,
+    "fracao_EN": 0.0015
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1216,
+    "wer": 0.3835,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1216,
+    "omissoes": 0.2223,
+    "trocas": 0.6282,
+    "insercoes": 0.1495,
+    "acentos": null,
+    "s_mediana": 0.0093,
+    "s_media": 0.0122,
+    "fracao_EN": 0.9489
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.3734,
+    "wer": 0.7057,
+    "cer_densas": 0.4723,
+    "cer_outras": 0.2836,
+    "omissoes": 0.515,
+    "trocas": 0.3704,
+    "insercoes": 0.1146,
+    "acentos": 0.6625,
+    "s_mediana": 0.0376,
+    "s_media": 0.0368,
+    "fracao_EN": 0.0968
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3094,
+    "wer": 0.6592,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3094,
+    "omissoes": 0.1883,
+    "trocas": 0.7352,
+    "insercoes": 0.0765,
+    "acentos": 0.7424,
+    "s_mediana": 0.0242,
+    "s_media": 0.0259,
+    "fracao_EN": 0.0773
+   },
+   "dev": {
+    "lines": 4109,
+    "cer": 0.1004,
+    "wer": 0.3031,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1004,
+    "omissoes": 0.2677,
+    "trocas": 0.6233,
+    "insercoes": 0.109,
+    "acentos": 0.1796,
+    "s_mediana": 0.0473,
+    "s_media": 0.0482,
+    "fracao_EN": 0.0039
+   }
+  },
+  "B1/K*": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0678,
+    "wer": 0.1816,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0678,
+    "omissoes": 0.4159,
+    "trocas": 0.5045,
+    "insercoes": 0.0796,
+    "acentos": 0.1234,
+    "s_mediana": 0.0378,
+    "s_media": 0.0412,
+    "fracao_EN": 0.0005
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1324,
+    "wer": 0.3953,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1324,
+    "omissoes": 0.2854,
+    "trocas": 0.5991,
+    "insercoes": 0.1155,
+    "acentos": null,
+    "s_mediana": 0.0108,
+    "s_media": 0.0132,
+    "fracao_EN": 0.9426
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.4017,
+    "wer": 0.713,
+    "cer_densas": 0.4997,
+    "cer_outras": 0.3126,
+    "omissoes": 0.5228,
+    "trocas": 0.3753,
+    "insercoes": 0.1019,
+    "acentos": 0.6375,
+    "s_mediana": 0.0374,
+    "s_media": 0.0357,
+    "fracao_EN": 0.129
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3258,
+    "wer": 0.648,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3258,
+    "omissoes": 0.2093,
+    "trocas": 0.7198,
+    "insercoes": 0.0709,
+    "acentos": 0.7637,
+    "s_mediana": 0.0225,
+    "s_media": 0.0239,
+    "fracao_EN": 0.0747
+   }
+  },
+  "B1-s4321/K*": {
+   "bressay": {
+    "lines": 2000,
+    "cer": 0.0711,
+    "wer": 0.1906,
+    "cer_densas": 0.0,
+    "cer_outras": 0.0711,
+    "omissoes": 0.4181,
+    "trocas": 0.5021,
+    "insercoes": 0.0798,
+    "acentos": 0.1213,
+    "s_mediana": 0.0397,
+    "s_media": 0.0411,
+    "fracao_EN": 0.0
+   },
+   "gnhk": {
+    "lines": 1918,
+    "cer": 0.1331,
+    "wer": 0.3973,
+    "cer_densas": 0.0,
+    "cer_outras": 0.1331,
+    "omissoes": 0.2981,
+    "trocas": 0.6012,
+    "insercoes": 0.1007,
+    "acentos": null,
+    "s_mediana": 0.0086,
+    "s_media": 0.0107,
+    "fracao_EN": 0.9442
+   },
+   "autor": {
+    "lines": 62,
+    "cer": 0.3961,
+    "wer": 0.6965,
+    "cer_densas": 0.4951,
+    "cer_outras": 0.3061,
+    "omissoes": 0.5341,
+    "trocas": 0.3806,
+    "insercoes": 0.0854,
+    "acentos": 0.6375,
+    "s_mediana": 0.0362,
+    "s_media": 0.0352,
+    "fracao_EN": 0.1129
+   },
+   "ldod": {
+    "lines": 1165,
+    "cer": 0.3186,
+    "wer": 0.6441,
+    "cer_densas": 0.0,
+    "cer_outras": 0.3186,
+    "omissoes": 0.2381,
+    "trocas": 0.7079,
+    "insercoes": 0.0541,
+    "acentos": 0.7332,
+    "s_mediana": 0.0219,
+    "s_media": 0.0238,
+    "fracao_EN": 0.079
+   }
+  }
+ },
+ "analise": {
+  "B1/g": {
+   "linhas": 4109,
+   "caracteres": 370307,
+   "cer": 0.1499,
+   "sem_maiusculas": 0.1422,
+   "sem_acentos": 0.1463,
+   "sem_pontuacao": 0.1385,
+   "sem_espacos": 0.143,
+   "operacoes": {
+    "omissoes": 0.3103,
+    "trocas": 0.6185,
+    "insercoes": 0.0712
+   },
+   "linhas_perdidas": {
+    "linhas": 75,
+    "fracao_das_linhas": 0.0183,
+    "fracao_do_erro": 0.1064
+   },
+   "por_tamanho": {
+    "0-20": {
+     "linhas": 39,
+     "cer": 0.1741
+    },
+    "20-40": {
+     "linhas": 92,
+     "cer": 0.112
+    },
+    "40-60": {
+     "linhas": 140,
+     "cer": 0.1395
+    },
+    "60-": {
+     "linhas": 3838,
+     "cer": 0.1503
+    }
+   },
+   "pessoas": {
+    "paginas": 154,
+    "cer_mediana": 0.126,
+    "cer_pior": 0.6948,
+    "fracao_do_erro_10pc_piores": 0.255
+   },
+   "fora_do_alfabeto": {
+    "caracteres": 0,
+    "linhas": 0,
+    "fracao_do_erro_dessas_linhas": 0.0
+   }
+  },
+  "B1/D*": {
+   "linhas": 4109,
+   "caracteres": 370307,
+   "cer": 0.1007,
+   "sem_maiusculas": 0.0951,
+   "sem_acentos": 0.0974,
+   "sem_pontuacao": 0.0898,
+   "sem_espacos": 0.0963,
+   "operacoes": {
+    "omissoes": 0.2496,
+    "trocas": 0.6389,
+    "insercoes": 0.1114
+   },
+   "linhas_perdidas": {
+    "linhas": 68,
+    "fracao_das_linhas": 0.0165,
+    "fracao_do_erro": 0.1493
+   },
+   "por_tamanho": {
+    "0-20": {
+     "linhas": 39,
+     "cer": 0.1397
+    },
+    "20-40": {
+     "linhas": 92,
+     "cer": 0.0685
+    },
+    "40-60": {
+     "linhas": 140,
+     "cer": 0.0979
+    },
+    "60-": {
+     "linhas": 3838,
+     "cer": 0.101
+    }
+   },
+   "pessoas": {
+    "paginas": 154,
+    "cer_mediana": 0.0741,
+    "cer_pior": 0.6007,
+    "fracao_do_erro_10pc_piores": 0.3088
+   },
+   "fora_do_alfabeto": {
+    "caracteres": 0,
+    "linhas": 0,
+    "fracao_do_erro_dessas_linhas": 0.0
+   }
+  },
+  "B1-s4321/g": {
+   "linhas": 4109,
+   "caracteres": 370307,
+   "cer": 0.1532,
+   "sem_maiusculas": 0.1451,
+   "sem_acentos": 0.1495,
+   "sem_pontuacao": 0.1418,
+   "sem_espacos": 0.1466,
+   "operacoes": {
+    "omissoes": 0.3515,
+    "trocas": 0.5898,
+    "insercoes": 0.0587
+   },
+   "linhas_perdidas": {
+    "linhas": 94,
+    "fracao_das_linhas": 0.0229,
+    "fracao_do_erro": 0.1301
+   },
+   "por_tamanho": {
+    "0-20": {
+     "linhas": 39,
+     "cer": 0.1721
+    },
+    "20-40": {
+     "linhas": 92,
+     "cer": 0.1139
+    },
+    "40-60": {
+     "linhas": 140,
+     "cer": 0.1372
+    },
+    "60-": {
+     "linhas": 3838,
+     "cer": 0.1538
+    }
+   },
+   "pessoas": {
+    "paginas": 154,
+    "cer_mediana": 0.131,
+    "cer_pior": 0.7245,
+    "fracao_do_erro_10pc_piores": 0.2598
+   },
+   "fora_do_alfabeto": {
+    "caracteres": 0,
+    "linhas": 0,
+    "fracao_do_erro_dessas_linhas": 0.0
+   }
+  },
+  "B1-s4321/D*": {
+   "linhas": 4109,
+   "caracteres": 370307,
+   "cer": 0.1004,
+   "sem_maiusculas": 0.0953,
+   "sem_acentos": 0.0972,
+   "sem_pontuacao": 0.0893,
+   "sem_espacos": 0.0954,
+   "operacoes": {
+    "omissoes": 0.2677,
+    "trocas": 0.6233,
+    "insercoes": 0.109
+   },
+   "linhas_perdidas": {
+    "linhas": 68,
+    "fracao_das_linhas": 0.0165,
+    "fracao_do_erro": 0.148
+   },
+   "por_tamanho": {
+    "0-20": {
+     "linhas": 39,
+     "cer": 0.1336
+    },
+    "20-40": {
+     "linhas": 92,
+     "cer": 0.0627
+    },
+    "40-60": {
+     "linhas": 140,
+     "cer": 0.0938
+    },
+    "60-": {
+     "linhas": 3838,
+     "cer": 0.1007
+    }
+   },
+   "pessoas": {
+    "paginas": 154,
+    "cer_mediana": 0.074,
+    "cer_pior": 0.5602,
+    "fracao_do_erro_10pc_piores": 0.3125
+   },
+   "fora_do_alfabeto": {
+    "caracteres": 0,
+    "linhas": 0,
+    "fracao_do_erro_dessas_linhas": 0.0
+   }
+  }
+ },
+ "hipoteses": {
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": true,
+  "medias": {
+   "D*": {
+    "bressay": 0.0915,
+    "gnhk": 0.123,
+    "autor": 0.3872,
+    "ldod": 0.3152
+   },
+   "K*": {
+    "bressay": 0.0694,
+    "gnhk": 0.1327,
+    "autor": 0.3989,
+    "ldod": 0.3222
+   }
+  },
+  "s_por_pagina": 1.23,
+  "memoria_mb": 184.4
+ }
+}

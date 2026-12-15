@@ -339,6 +339,14 @@ uv run python -m leitorum_di
   autor 53,4 % → 38,7 %, LdoD 38,5 % → 31,5 %, GNHK 12,5 % → 12,3 %**; R1pd 16,1 / 11,5 / 47,1 / 32,2 %. H1–H4
   confirmadas (a semente 1234 passa no GNHK por 0,04 ponto). **Candidato ao site: B1, semente 1234,** por uma
   feature do Leitorum (citações da BFL e do BRESSAY no "Sobre"; avisar o grupo do BRESSAY depois).
+- **EXP-065 concluído em 2026-12-14** ([report](./experiments/EXP-065-onde-erra-o-b1-e-texto-do-bressay/report.md)):
+  passo A1 do roadmap dos 5 %, sem treino. Desenvolvimento = validação oficial do BRESSAY menos a val 500 (4.109
+  linhas, 154 páginas). O texto do BRESSAY treino (19.456 linhas depois da contaminação) no modelo de língua do
+  português (K2 = PTPD + 3× BRESSAY, k 2, α 0,5, β 2): **BRESSAY 9,15 % → 6,94 %** (H1), mas GNHK +0,97, autor
+  +1,17 e LdoD +0,70 pontos: **H2 refutada, o modelo de língua fica o PTPD.** H3 e H4 confirmadas (184 MB,
+  1,23 s por página). Erro do B1 com D* no desenvolvimento: 10,1 %, dois terços trocas de letra; tetos por classe
+  pequenos (pontuação 1,1 ponto); linhas perdidas 15 % do erro; 10 % piores páginas 31 %; nada fora do alfabeto.
+  O erro que resta é do leitor: o A2 (EXP-066) segue; um α por língua fica como variante barata para medir junto.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).
