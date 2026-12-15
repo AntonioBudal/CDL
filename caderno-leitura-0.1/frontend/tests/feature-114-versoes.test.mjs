@@ -41,8 +41,9 @@ test('114: histórico ordenado; em andamento, alpha.N bate com as entregas; fech
   } else {
     assert.equal(current.status, 'closed')
     assert.match(current.closed, /^\d{4}-\d{2}-\d{2}$/)
-    assert.ok(!parseSemver(VERSION).prerelease, 'roadmap fechado: 0.MINOR.0, sem alpha')
-    assert.equal(VERSION, current.version)
+    assert.ok(!parseSemver(VERSION).prerelease, 'roadmap fechado: 0.MINOR.PATCH, sem alpha')
+    // F0.12.x (spec 129): depois do fecho, a versão atual pode ser o último patch do roadmap
+    assert.equal(VERSION, current.patches?.at(-1)?.version ?? current.version)
   }
   for (const entry of VERSION_HISTORY) {
     assert.ok(isValidSemver(entry.version) && entry.highlights.length > 0, entry.version)

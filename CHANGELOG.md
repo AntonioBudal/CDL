@@ -12,12 +12,19 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.12.1] - 2026-12-14
+
+Atualizações depois do fecho do 0.12: o terceiro número sobe para entregas fora de um roadmap
+([spec 129](specs/129-evolucao-da-leitura-nas-versoes/spec.md)).
+
 ### Adicionado
 
 - Modelo de língua na digitalização: busca em feixe com modelos de caracteres em português e em inglês, feitos só
   com texto em domínio público. Os erros caem de 29,3 % para 21,1 % no BRESSAY
-  ([spec 124](specs/124-modelo-de-lingua-no-motor/spec.md)). A versão desta entrega está a confirmar com o
-  usuário: o `VERSION` continua `0.12.0`.
+  ([spec 124](specs/124-modelo-de-lingua-no-motor/spec.md)).
+- Na tela "Evolução das versões", as atualizações depois do fecho de cada roadmap e a linha do tempo da leitura de
+  manuscritos, de Leitura 0.1 a 0.9, com o que foi feito e o que está planejado
+  ([spec 129](specs/129-evolucao-da-leitura-nas-versoes/spec.md)).
 
 ### Alterado
 

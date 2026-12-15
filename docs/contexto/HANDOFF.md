@@ -1,6 +1,6 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-12-11, na organização da documentação (spec 125). Antes: 2026-11-16, no fecho do 0.12.
+**Atualizado em:** 2026-12-14, na versão 0.12.1 (spec 129). Antes: 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
 **Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
 de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
 Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
@@ -9,8 +9,12 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ## 1. Onde estamos
 
+- **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as
+  entregas depois do fecho de um roadmap sobem o terceiro número. A tela "Evolução das versões" mostra essas
+  atualizações e a linha do tempo da leitura de manuscritos (`frontend/src/data/readingHistory.ts`, Leitura 0.1 a
+  0.9), que deve ser atualizada a cada fase do `document-intelligence/`.
 - **Em 2026-12-11:** versão `0.12.0`. O Roadmap 0.12 fechou em 2026-11-16 (abaixo). Depois dele entrou a spec **124**
-  (modelo de língua na digitalização, `70f46e5`, 2026-12-10), sem subir a versão (**a confirmar** se vira `0.12.1`).
+  (modelo de língua na digitalização, `70f46e5`, 2026-12-10), que passou a contar na `0.12.1`.
   A spec **125** organizou a documentação, a **126** reescreveu o histórico sem a coautoria de IA e a **127**
   padronizou as mensagens de commit e ligou o hook `.githooks/commit-msg` (hashes antigos no mapa
   `docs/contexto/MAPA-DE-HASHES-2026-12-11.md`). A **128** (2026-12-12) marcou as versões com *tags* anotadas
@@ -106,7 +110,7 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
 ## 2. Como trabalhamos (decisões do usuário em vigor)
 
 - **Spec Kit:** spec, plano e tarefas **juntos** em `specs/NNN-*/`, uma aprovação por feature; depois, executar até o
-  fim sem parar em checkpoints. Próximo número livre de spec: **128**.
+  fim sem parar em checkpoints. Próximo número livre de spec: **130**.
 - **Testes:** suítes completas (`npm test` e `pytest` inteiro) **a cada 5 features**; entre elas, `npm run build` e os
   testes novos da feature. Falha de feature anterior vai em **commit próprio**.
 - **Commit** logo depois do build (vale mesmo contra o AGENTS.md §6, por decisão do usuário). Mensagem em português,

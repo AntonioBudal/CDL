@@ -17,6 +17,13 @@ export interface RoadmapFeature {
   done: boolean
 }
 
+/** F0.12.x (spec 129): entrega depois do fecho do roadmap, que sobe só o terceiro número (0.12.1). */
+export interface RoadmapPatch {
+  version: string
+  date: string // AAAA-MM-DD
+  highlights: string[]
+}
+
 export interface RoadmapEntry {
   version: string // SemVer da versão fechada (ou a que será, se em andamento)
   roadmap: string // "0.11"
@@ -27,6 +34,7 @@ export interface RoadmapEntry {
   featureCount: number | null // null quando os documentos não dão o número
   highlights: string[]
   features?: RoadmapFeature[] // só no roadmap em andamento
+  patches?: RoadmapPatch[] // do mais antigo ao mais recente; o último é a versão atual
 }
 
 export const VERSION_HISTORY: RoadmapEntry[] = [
@@ -44,6 +52,18 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       'Importar de outros serviços de leitura e feeds para acompanhar publicações',
       'Livro exportável como quadro (JSON Canvas), revisão sobre imagens e círculos de leitura sem spoilers',
       'Nomes de telas mais simples e ajustes de usabilidade',
+    ],
+    patches: [
+      {
+        version: '0.12.1',
+        date: '2026-12-14',
+        highlights: [
+          'Modelo de língua na digitalização: o erro nas redações de teste cai de 29,3 % para 21,1 %',
+          'Documentação reorganizada e histórico do projeto padronizado',
+          'Cada versão marcada no repositório, com notas',
+          'A evolução da leitura de manuscritos nesta tela',
+        ],
+      },
     ],
   },
   {

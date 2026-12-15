@@ -7,6 +7,7 @@ import { uiLocale } from '../i18n/format.ts'
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import { VERSION_HISTORY, type RoadmapEntry } from '../data/versionHistory'
+import { READING_HISTORY, type ReadingEntry } from '../data/readingHistory'
 import { appVersion, parseSemver, roadmapOf } from '../utils/appVersion'
 
 const current = appVersion()
@@ -27,6 +28,29 @@ function period(entry: RoadmapEntry): string {
   if (entry.status === 'in_progress') return `desde ${formatDate(entry.started)}`
   if (entry.closed) return `${formatDate(entry.started)} a ${formatDate(entry.closed)}`
   return `iniciado em ${formatDate(entry.started)}`
+}
+
+/** F0.12.x (spec 129): "Leitura 0.6" — fase da leitura de manuscritos, numerada à parte da versão do app. */
+function readingNumber(entry: ReadingEntry): string {
+  const parsed = parseSemver(entry.version)
+  return parsed ? `Leitura ${parsed.major}.${parsed.minor}` : entry.version
+}
+
+const READING_STATUS: Record<ReadingEntry['status'], string> = {
+  closed: 'Fechado',
+  in_progress: 'Em andamento',
+  planned: 'Planejado',
+}
+
+function readingPeriod(entry: ReadingEntry): string {
+  if (!entry.started) return 'ainda sem data'
+  if (entry.status === 'in_progress') return `desde ${formatDate(entry.started)}`
+  return entry.closed ? `${formatDate(entry.started)} a ${formatDate(entry.closed)}` : `iniciado em ${formatDate(entry.started)}`
+}
+
+function stepsLabel(entry: ReadingEntry): string {
+  if (!entry.steps) return ''
+  return `${entry.steps.filter((s) => s.done).length} de ${entry.steps.length} passos entregues`
 }
 
 function featuresLabel(entry: RoadmapEntry): string {
@@ -51,7 +75,8 @@ function featuresLabel(entry: RoadmapEntry): string {
       <p class="versions-muted">
         A numeração segue o <strong>Versionamento Semântico</strong>. O <code>0.</code> na frente diz que o Leitorum
         ainda não chegou à 1.0: ele ainda muda bastante de uma versão para outra. O segundo número
-        (<code>{{ currentRoadmap || '0.12' }}</code>) é o roadmap, um conjunto de features planejadas juntas.
+        (<code>{{ currentRoadmap || '0.12' }}</code>) é o roadmap, um conjunto de features planejadas juntas. O
+        terceiro sobe com o que entra depois que o roadmap fecha.
         <template v-if="stage !== null">
           O final <code>alpha.{{ stage }}</code> conta quantas features desse roadmap já foram entregues; quando todas
           estiverem prontas e testadas, a versão vira <code>{{ currentRoadmap }}.0</code>.
@@ -81,9 +106,59 @@ function featuresLabel(entry: RoadmapEntry): string {
               <span>{{ feature.id }} · {{ feature.title }}</span>
             </li>
           </ul>
+          <div v-if="entry.patches?.length" class="versions-patches">
+            <h3 class="versions-patches-title">Atualizações depois do fecho</h3>
+            <div v-for="patch in [...entry.patches].reverse()" :key="patch.version" class="versions-patch">
+              <p class="versions-muted"><strong class="versions-number">{{ patch.version }}</strong> · {{ formatDate(patch.date) }}</p>
+              <ul class="versions-highlights">
+                <li v-for="item in patch.highlights" :key="item">{{ item }}</li>
+              </ul>
+            </div>
+          </div>
         </article>
       </li>
     </ol>
+
+    <section class="versions-reading" aria-labelledby="reading-heading">
+      <header class="page-header">
+        <h2 id="reading-heading" class="versions-section-title">Leitura de manuscritos</h2>
+        <p class="versions-muted">
+          A digitalização lê fotos de páginas escritas à mão. O motor dessa leitura tem uma numeração própria,
+          separada da versão do Leitorum: cada <strong>Leitura 0.N</strong> é uma fase do trabalho, do primeiro teste
+          ao que está planejado. Os erros são medidos em bases públicas: redações em português (BRESSAY) e inglês
+          fotografado (GNHK), sempre em páginas que os leitores nunca viram no treino.
+        </p>
+      </header>
+      <ol class="versions-timeline">
+        <li v-for="entry in READING_HISTORY" :key="entry.version">
+          <article
+            class="versions-entry"
+            :class="{ 'is-current': entry.status === 'in_progress', 'is-planned': entry.status === 'planned' }"
+            :aria-labelledby="`r-${entry.version}`"
+          >
+            <header class="versions-entry-head">
+              <h3 :id="`r-${entry.version}`" class="versions-entry-title">
+                <span class="versions-number">{{ readingNumber(entry) }}</span>
+                <span>{{ entry.title }}</span>
+              </h3>
+              <span class="versions-status">{{ READING_STATUS[entry.status] }}</span>
+            </header>
+            <p class="versions-muted">
+              {{ readingPeriod(entry) }}<template v-if="stepsLabel(entry)"> · {{ stepsLabel(entry) }}</template>
+            </p>
+            <ul class="versions-highlights">
+              <li v-for="item in entry.highlights" :key="item">{{ item }}</li>
+            </ul>
+            <ul v-if="entry.steps" class="versions-features" aria-label="Passos desta fase">
+              <li v-for="step in entry.steps" :key="step.title" :class="{ done: step.done }">
+                <span class="versions-feature-mark">{{ step.done ? 'Entregue' : 'A fazer' }}</span>
+                <span>{{ step.title }}</span>
+              </li>
+            </ul>
+          </article>
+        </li>
+      </ol>
+    </section>
   </section>
 </template>
 
@@ -182,5 +257,28 @@ function featuresLabel(entry: RoadmapEntry): string {
 }
 .versions-features li.done .versions-feature-mark {
   color: var(--color-text);
+}
+.versions-patches {
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+}
+.versions-patches-title {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.versions-reading {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  min-width: 0;
+}
+.versions-section-title {
+  margin: 0;
+}
+.versions-entry.is-planned {
+  border-style: dashed;
+  background: transparent;
 }
 </style>
