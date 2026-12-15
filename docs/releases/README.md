@@ -17,6 +17,7 @@ Uma nota por versão do [CHANGELOG](../../CHANGELOG.md), com o mesmo texto da *t
 | [v0.10.0](v0.10.0.md) | `a403439` | exato |
 | [v0.11.0](v0.11.0.md) | `a4bb8c8` | exato |
 | [v0.12.0](v0.12.0.md) | `36357e3` | exato |
+| [v0.12.1](v0.12.1.md) | `e03396e` | exato |
 
 ## Como criar uma Release no GitHub
 
