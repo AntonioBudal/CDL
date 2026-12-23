@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { RouterLink } from 'vue-router'
 import { uiLocale } from '../i18n/format.ts'
 import { computed, onMounted, ref, watch } from 'vue'
 import { adminApi } from '../api/admin.ts'
@@ -408,6 +409,7 @@ onMounted(() => {
         <span>Apoio e Doações</span>
       </button>
     </nav>
+    <p><RouterLink to="/admin/biblioteca" class="button secondary">Administrar biblioteca</RouterLink></p>
 
     <!-- Aba 1: Gestão de Contas e Estatísticas -->
     <div

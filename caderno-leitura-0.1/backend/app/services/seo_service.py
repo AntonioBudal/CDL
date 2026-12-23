@@ -3,6 +3,7 @@ from __future__ import annotations
 from sqlalchemy.orm import Session
 
 from app.core.config import get_app_base_url
+from app.library.config import is_library_enabled
 from app.schemas.seo import SitemapItem
 
 # F0.12.02: /compartilhado/{id} existe (HTML do servidor). O sitemap lista só estudos **publicados** pelo dono e
@@ -17,17 +18,21 @@ def generate_robots_txt(base_url: str | None = None) -> str:
         "Allow: /compartilhado/\nAllow: /feed.xml\nAllow: /feed.atom\nAllow: /feed.json\n"  # F0.12.04
         if PUBLIC_STUDY_PAGES_ENABLED else ""
     )
+    # Spec 130: páginas da biblioteca; leitor, arquivos e combinações de filtros recebem noindex no cabeçalho.
+    library_on = is_library_enabled()
+    library_rule = "Allow: /biblioteca\n" if library_on else ""
+    library_sitemap = f"Sitemap: {base}/biblioteca/sitemap.xml\n" if library_on else ""
     return f"""User-agent: *
 Allow: /
 Allow: /sobre
 Allow: /apoie
-{shared_rule}Disallow: /api/
+{shared_rule}{library_rule}Disallow: /api/
 Disallow: /dashboard
 Disallow: /livros
 Disallow: /admin
 Disallow: /estudos/
 Sitemap: {base}/sitemap.xml
-"""
+{library_sitemap}"""
 
 
 def get_public_sitemap_items(session: Session, base_url: str | None = None) -> list[SitemapItem]:

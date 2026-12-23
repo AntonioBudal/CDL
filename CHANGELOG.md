@@ -12,6 +12,23 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.1] - 2026-12-23
+
+Abre o roadmap 0.14, "Biblioteca aberta". A numeração pula o 0.13, por decisão do usuário
+([spec 130](specs/130-biblioteca-publica/spec.md)).
+
+### Adicionado
+
+- Biblioteca pública, desligada por padrão (`LEITORUM_LIBRARY=on` liga): catálogo de livros livres para ler online ou
+  baixar em PDF, sem login. Busca com sinônimos, páginas de tema, categoria e livro, e filtros combináveis por área,
+  tema, época, lugar, gênero, língua e autor.
+- Leitor de PDF no site (`pdfjs-dist`), com sumário, zoom, tela cheia, marcadores e retomada da página. O progresso
+  fica só no navegador.
+- Regra de direitos: só é publicado livro com licença aberta ou com todas as pessoas mortas há mais de 70 anos; o resto
+  vai para conferência do administrador.
+- Administração da biblioteca: fichas, envio de PDF, vocabulário com sinônimos, pedidos de remoção e espaço em disco.
+- Catálogo em banco próprio (`catalogo.db`), com migrações e cópia semanal separadas do acervo dos usuários.
+
 ## [0.12.1] - 2026-12-14
 
 Atualizações depois do fecho do 0.12: o terceiro número sobe para entregas fora de um roadmap

@@ -721,10 +721,9 @@ test('estabilidade de roteamento com chave reativa e nó raiz único nas views (
   )
 
   // 1. Chave reativa de rota no router-view / component
-  assert.ok(
-    appContent.includes(':key="$route.fullPath"'),
-    'App.vue deve conter :key="$route.fullPath" no componente roteado sob Transition'
-  )
+  // Spec 130: rotas com filtros no endereço usam só o caminho, para a tela não ser recriada a cada filtro.
+  assert.ok(appContent.includes(':key="viewKey"'), 'App.vue deve conter a chave reativa no componente roteado sob Transition')
+  assert.match(appContent, /route\.meta\.filtersInQuery \? route\.path : route\.fullPath/)
 
   // 2. Elemento raiz único nas 5 views para evitar cancelamento de transição do Vue 3
   const views = [

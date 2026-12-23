@@ -62,6 +62,13 @@ Representa o contrato de validação para cada uma das 25 rotas nomeadas de `rou
 | 33 | `library-import` | `/livros/importar` | `views/LibraryImportView.vue` | 1 | Contido | $\ge 44\text{px}$ |
 | 34 | `circles` | `/circulos` | `views/CirclesView.vue` | 1 | Contido | $\ge 44\text{px}$ |
 | 35 | `circle` | `/circulos/:id` | `views/CircleView.vue` | 1 | Contido | $\ge 44\text{px}$ |
+| 36 | `public-library` | `/biblioteca` | `views/library/LibraryView.vue` | 2 | Contido | $\ge 44\text{px}$ |
+| 37 | `public-library-theme` | `/biblioteca/tema/:slug` | `views/library/LibraryTermView.vue` | 2 | Contido | $\ge 44\text{px}$ |
+| 38 | `public-library-category` | `/biblioteca/categoria/:slug` | `views/library/LibraryTermView.vue` | 2 | Contido | $\ge 44\text{px}$ |
+| 39 | `public-library-work` | `/biblioteca/obra/:slug` | `views/library/LibraryWorkView.vue` | 1 | Contido | $\ge 44\text{px}$ |
+| 40 | `public-library-reader` | `/biblioteca/obra/:slug/ler` | `views/library/LibraryReaderView.vue` | 1 | Contido | $\ge 44\text{px}$ |
+| 41 | `public-library-about` | `/biblioteca/sobre` | `views/library/LibraryAboutView.vue` | 1 | Contido | $\ge 44\text{px}$ |
+| 42 | `admin-library` | `/admin/biblioteca` | `views/AdminLibraryView.vue` | 1 | Contido | $\ge 44\text{px}$ |
 | 27 | `ereader-import` | `/inbox/importar-leitor` | `views/EreaderImportView.vue` | 1 | Contido | $\ge 44\text{px}$ |
 
 ---

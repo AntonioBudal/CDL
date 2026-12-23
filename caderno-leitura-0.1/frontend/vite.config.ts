@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { execSync } from 'node:child_process'
 
 // Commit da interface (F0.10.03), comparado no painel de Sistema com o do servidor para avisar quando o serviço
@@ -34,6 +34,22 @@ function readBootstrap(): string {
   return [`window.cadernoFontCatalog=${catalog};`, code].join('\n')
 }
 
+// Leitor de PDF (spec 130): decodificadores sem WebAssembly (a CSP não o permite), mapas de caracteres e fontes padrão,
+// servidos pelo próprio site em /pdfjs/ e baixados só quando um PDF precisa deles.
+const PDFJS_ASSETS: [string, RegExp][] = [
+  ['cmaps', /\.bcmap$|^LICENSE/],
+  ['standard_fonts', /./],
+  ['iccs', /./],
+  ['wasm', /_nowasm_fallback\.js$|^LICENSE/],
+]
+
+function pdfjsFiles(): { name: string; url: URL }[] {
+  return PDFJS_ASSETS.flatMap(([folder, pattern]) => {
+    const base = new URL(`./node_modules/pdfjs-dist/${folder}/`, import.meta.url)
+    return readdirSync(base).filter((f) => pattern.test(f)).map((f) => ({ name: `pdfjs/${folder}/${f}`, url: new URL(f, base) }))
+  })
+}
+
 export default defineConfig({
   define: {
     __BUILD_COMMIT__: JSON.stringify(buildCommit()),
@@ -62,6 +78,21 @@ export default defineConfig({
       },
       generateBundle() {
         this.emitFile({ type: 'asset', fileName: BOOTSTRAP_FILE, source: readBootstrap() })
+      },
+    },
+    {
+      name: 'pdfjs-assets',
+      configureServer(server) {
+        const files = new Map(pdfjsFiles().map((f) => [`/${f.name}`, f.url]))
+        server.middlewares.use((req, res, next) => {
+          const file = files.get((req.url ?? '').split('?')[0]!)
+          if (!file) return next()
+          if (file.pathname.endsWith('.js')) res.setHeader('Content-Type', 'text/javascript')
+          res.end(readFileSync(file))
+        })
+      },
+      generateBundle() {
+        for (const file of pdfjsFiles()) this.emitFile({ type: 'asset', fileName: file.name, source: readFileSync(file.url) })
       },
     },
     vue(),

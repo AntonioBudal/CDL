@@ -5,6 +5,7 @@ import type { IconProps } from '../../types'
 import {
   BookOpen,
   Book,
+  Bookmark,
   LayoutDashboard,
   Plus,
   Sliders,
@@ -79,6 +80,7 @@ const props = withDefaults(defineProps<IconProps>(), {
 const iconMap: Record<string, Component> = {
   'book-open': BookOpen,
   'book': Book,
+  'bookmark': Bookmark,
   'layout-dashboard': LayoutDashboard,
   'plus': Plus,
   'sliders': Sliders,

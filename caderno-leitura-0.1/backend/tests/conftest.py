@@ -25,6 +25,10 @@ _PROTECTED_DB_PATH = BACKEND_DIR / "data" / "caderno.db"
 _SESSION_DB_DIR = Path(tempfile.mkdtemp(prefix="leitorum-pytest-"))
 _ORIGINAL_DATABASE_PATH = os.environ.get("CADERNO_DATABASE_PATH")
 os.environ["CADERNO_DATABASE_PATH"] = str(_SESSION_DB_DIR / "caderno.db")
+# Biblioteca pública (spec 130): desligada e em pasta temporária; os testes dela ligam a chave por monkeypatch.
+_ORIGINAL_LIBRARY = {name: os.environ.get(name) for name in ("LEITORUM_LIBRARY", "LEITORUM_LIBRARY_DIR")}
+os.environ["LEITORUM_LIBRARY"] = "off"
+os.environ["LEITORUM_LIBRARY_DIR"] = str(_SESSION_DB_DIR / "biblioteca")
 
 _ORIGINAL_SQLITE_CONNECT = sqlite3.connect
 _ACTIVE_DB_ATTEMPTS: list[str] = []
@@ -79,6 +83,11 @@ def pytest_unconfigure(config: pytest.Config) -> None:
         os.environ.pop("CADERNO_DATABASE_PATH", None)
     else:
         os.environ["CADERNO_DATABASE_PATH"] = _ORIGINAL_DATABASE_PATH
+    for name, value in _ORIGINAL_LIBRARY.items():
+        if value is None:
+            os.environ.pop(name, None)
+        else:
+            os.environ[name] = value
     shutil.rmtree(_SESSION_DB_DIR, ignore_errors=True)
 
 

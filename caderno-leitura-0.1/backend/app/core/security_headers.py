@@ -7,8 +7,14 @@ from app.core.config import is_google_auth_enabled
 GOOGLE_ACCOUNTS = "https://accounts.google.com"
 
 # Rotas que os buscadores podem indexar (F0.10.02); todo o resto recebe noindex, inclusive rotas novas.
-PUBLIC_INDEXABLE_PATHS = frozenset({"/", "/sobre", "/apoie", "/robots.txt", "/sitemap.xml"})
-PUBLIC_INDEXABLE_PREFIXES = ("/compartilhado/", "/.well-known/")
+PUBLIC_INDEXABLE_PATHS = frozenset({
+    "/", "/sobre", "/apoie", "/robots.txt", "/sitemap.xml",
+    "/biblioteca", "/biblioteca/sobre", "/biblioteca/sitemap.xml",  # spec 130
+})
+PUBLIC_INDEXABLE_PREFIXES = (
+    "/compartilhado/", "/.well-known/", "/biblioteca/obra/", "/biblioteca/tema/", "/biblioteca/categoria/",
+)
+LIBRARY_READER_SUFFIX = "/ler"  # o leitor não é indexável; a página da obra é
 
 
 def build_csp(google_enabled: bool) -> str:
@@ -34,6 +40,8 @@ def build_csp(google_enabled: bool) -> str:
 
 
 def is_public_indexable(path: str) -> bool:
+    if path.startswith("/biblioteca/") and path.endswith(LIBRARY_READER_SUFFIX):
+        return False
     return path in PUBLIC_INDEXABLE_PATHS or path.startswith(PUBLIC_INDEXABLE_PREFIXES)
 
 

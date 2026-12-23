@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import HeroSection from '../components/landing/HeroSection.vue'
+import LibrarySection from '../components/landing/LibrarySection.vue'
 import MethodSimulator from '../components/landing/MethodSimulator.vue'
 import FeatureList from '../components/landing/FeatureList.vue'
 import ThemeShowcase from '../components/landing/ThemeShowcase.vue'
@@ -26,6 +27,7 @@ useSeoMeta({
   <!-- Cabeçalho, rodapé e o elemento main vêm do App.vue (GlobalHeader e app-footer). -->
   <div class="landing-page">
     <HeroSection />
+    <LibrarySection />
     <MethodSimulator />
     <FeatureList />
     <ThemeShowcase />

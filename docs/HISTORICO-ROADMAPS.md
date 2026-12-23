@@ -29,7 +29,8 @@ Levantado pelo `git log` (mensagens `versão …`, `feature — …`, `docs — 
 | 0.11 | Motores de estudo | 2026-11-09 | 2026-11-14 | 11 | 103–113 | Fechado (`0.11.0`) |
 | [0.12](contexto/ROADMAP-0.12.md) | Comunidade, ecossistema e versões (antigo "1.0") | 2026-11-14 | 2026-11-16 | 10 | 114–123 | Fechado (`0.12.0`) |
 | pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | 2026-12-10 (`70f46e5`) | 1 | 124 | Entregue; versão **a confirmar** (`VERSION` segue `0.12.0`) |
-| 0.13–0.16 | Leitor geral de manuscritos | 2026-11-16 (v2) e 2026-11-20 (v3) | — | — | — | Planejados no [document-intelligence](../document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md); por ora só experimentos `EXP-0xx` |
+| 0.14 | Biblioteca aberta | 2026-12-23 | — | a definir | 130, 131 | Em andamento (`0.14.0-alpha.1`); o 0.13 foi pulado |
+| 0.13–0.16 (numeração antiga) | Leitor geral de manuscritos | 2026-11-16 (v2) e 2026-11-20 (v3) | — | — | — | Planejados no [document-intelligence](../document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md); por ora só experimentos `EXP-0xx` |
 
 O 0.10 e o 0.11 não têm documento `ROADMAP-0.x.md` próprio: o plano mestre de 2026-11-01 e as tabelas de
 entrega estão no [HANDOFF](contexto/HANDOFF.md) §1.
@@ -157,7 +158,14 @@ lote: [HANDOFF](contexto/HANDOFF.md) §1.
   `document-intelligence/`. Não subiu a versão; se ela vira `0.12.1` ou entra no próximo roadmap está **a
   confirmar**.
 
-### Planejados: 0.13 a 0.16
+### Versão 0.14 — Biblioteca aberta (em andamento)
+
+- Aberto em 2026-12-23 com a spec 130 (biblioteca pública); a 131 (coletor do Projeto Gutenberg) vem em seguida.
+- **O número 13 não é mais usado** em versões, alphas nem roadmaps, por decisão do usuário em 2026-12-23: do 0.12 passa-se
+  ao 0.14. Os roadmaps "0.13 a 0.16" abaixo são a numeração antiga do plano do leitor de manuscritos e precisam de números
+  novos se virarem versões do produto.
+
+### Planejados: 0.13 a 0.16 (numeração antiga)
 
 Planejados no subprojeto (`document-intelligence/docs/replanejamento-0.13/`; versão v3, "leitor geral", de
 2026-11-20): 0.13 régua e coleta multi-pessoa, 0.14 leitor geral v1, 0.14.5 coleta pelo próprio Leitorum, 0.15

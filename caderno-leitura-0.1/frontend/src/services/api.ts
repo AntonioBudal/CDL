@@ -133,6 +133,11 @@ export function detailMessage(data: unknown, status: number): string {
     if ('detail' in data) {
       const detail = (data as { detail: unknown }).detail
       if (typeof detail === 'string') return detail
+      // Biblioteca pública (spec 130): mensagem com a lista de motivos.
+      if (detail && typeof detail === 'object' && typeof (detail as { message?: unknown }).message === 'string') {
+        const { message, reasons } = detail as { message: string; reasons?: unknown }
+        return [message, ...(Array.isArray(reasons) ? reasons.filter((r) => typeof r === 'string') : [])].join(' ')
+      }
     if (Array.isArray(detail) && status === 422) {
       const fieldLabels: Record<string, string> = {
         username: 'Nome de usuário',
@@ -184,7 +189,7 @@ export function getApiUserId(): string | null {
   return currentApiUserId
 }
 
-async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
+export async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   let response: Response
   const isFormData = typeof FormData !== 'undefined' && options.body instanceof FormData
   const headers: Record<string, string> = {

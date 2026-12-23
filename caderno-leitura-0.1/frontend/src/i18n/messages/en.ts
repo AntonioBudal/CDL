@@ -3,6 +3,7 @@ export default {
   nav: {
     dashboard: 'Dashboard',
     books: 'Books',
+    library: 'Library',
     highlights: 'Highlights',
     review: 'Review',
     inbox: 'Inbox',
@@ -89,6 +90,13 @@ export default {
     languageSaved: 'Interface language: {language}.',
   },
   titles: {
+    'public-library': 'Library',
+    'public-library-theme': 'Library theme',
+    'public-library-category': 'Library category',
+    'public-library-work': 'Library book',
+    'public-library-reader': 'Reader',
+    'public-library-about': 'About the library',
+    'admin-library': 'Manage library',
     login: 'Sign in',
     register: 'Create account',
     'setup-owner': 'First access',

@@ -46,6 +46,13 @@
 | `ereader-import` | `/inbox/importar-leitor` | **1** | Importar destaques do Kindle ou Kobo (F0.11.03): três passos em coluna única; a escolha de destino de cada livro quebra linha no celular, com campos e botões de 44 px. |
 | `circles` | `/circulos` | **1** | Círculos de leitura (F0.12.07): convites, meus círculos e criação em coluna única; alvos de 44 px. |
 | `circle` | `/circulos/:id` | **1** | Círculo de leitura (F0.12.07): progresso, partes em blocos recolhíveis (trancadas à frente), membros e gestão em coluna única; alvos de 44 px. |
+| `public-library` | `/biblioteca` | **2** | Biblioteca pública (spec 130): grade de cartões em uma coluna no celular; filtros na lateral a partir de 1024 px e em gaveta abaixo disso; alvos de 44 px. |
+| `public-library-theme` | `/biblioteca/tema/:slug` | **2** | Página de tema (spec 130): mesmo catálogo, com o tema fixo. |
+| `public-library-category` | `/biblioteca/categoria/:slug` | **2** | Página de área ou categoria (spec 130): mesmo catálogo, com a categoria fixa. |
+| `public-library-work` | `/biblioteca/obra/:slug` | **1** | Página do livro (spec 130): ficha e direitos em coluna única no celular; botões de ler e baixar em largura total. |
+| `public-library-reader` | `/biblioteca/obra/:slug/ler` | **1** | Leitor de PDF (spec 130): tela cheia, com barra de título e barra inferior; o botão de tela cheia some abaixo de 400 px e o total de páginas, abaixo de 360 px. |
+| `public-library-about` | `/biblioteca/sobre` | **1** | Sobre a biblioteca (spec 130): texto com `max-width: 44rem`. |
+| `admin-library` | `/admin/biblioteca` | **1** | Administração da biblioteca (spec 130): listas e formulários que passam a uma coluna; alvos de 44 px. |
 | `friends` | `/amigos` | **1** | Gestão de conexões sociais e salão literário. Grids de amigos adaptados para `min(280px, 100%)`. |
 | `user-profile` | `/@:username` | **1** | Perfil público de leitor e lista de estudos compartilhados com alvos táteis acessíveis. |
 | `settings` | `/ajustes` | **2** | Central de ajustes com abas roláveis horizontalmente e botão flutuante (FAB) de preview posicionado acima da barra inferior. |

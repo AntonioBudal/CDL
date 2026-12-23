@@ -41,6 +41,13 @@ export const router = createRouter({
     },
     // F0.12.01: "Evolução das versões" — escondida (sem menu; só o botão no fim do Sobre), pública e fora dos buscadores.
     { path: '/sobre/versoes', name: 'versions', component: () => import('../views/VersionsView.vue'), meta: { title: 'Evolução das versões', public: true, noindex: true } },
+    // Spec 130: biblioteca pública. Nada aqui pede conta (FR-018).
+    { path: '/biblioteca', name: 'public-library', component: () => import('../views/library/LibraryView.vue'), meta: { title: 'Biblioteca', public: true, filtersInQuery: true, description: 'Livros de domínio público e de acesso livre, em várias línguas, para ler online ou baixar em PDF. Grátis e sem cadastro.' } },
+    { path: '/biblioteca/sobre', name: 'public-library-about', component: () => import('../views/library/LibraryAboutView.vue'), meta: { title: 'Sobre a biblioteca', public: true, description: 'Como escolhemos livros de domínio público e de acesso livre, de onde eles vêm e como pedir a remoção de um.' } },
+    { path: '/biblioteca/tema/:slug', name: 'public-library-theme', component: () => import('../views/library/LibraryTermView.vue'), props: { kind: 'tema' }, meta: { title: 'Tema da biblioteca', public: true, filtersInQuery: true } },
+    { path: '/biblioteca/categoria/:slug', name: 'public-library-category', component: () => import('../views/library/LibraryTermView.vue'), props: { kind: 'categoria' }, meta: { title: 'Categoria da biblioteca', public: true, filtersInQuery: true } },
+    { path: '/biblioteca/obra/:slug', name: 'public-library-work', component: () => import('../views/library/LibraryWorkView.vue'), meta: { title: 'Livro da biblioteca', public: true } },
+    { path: '/biblioteca/obra/:slug/ler', name: 'public-library-reader', component: () => import('../views/library/LibraryReaderView.vue'), meta: { title: 'Leitor', public: true, noindex: true, cleanScreen: true } },
     { path: '/dashboard', name: 'dashboard', component: () => import('../views/DashboardView.vue'), meta: { title: 'Painel' } },
     { path: '/inbox', alias: ['/caixa-de-entrada'], name: 'inbox', component: () => import('../views/InboxView.vue'), meta: { title: 'Caixa de entrada' } },
     { path: '/inbox/importar-leitor', name: 'ereader-import', component: () => import('../views/EreaderImportView.vue'), meta: { title: 'Importar de leitor digital' } },
@@ -102,6 +109,7 @@ export const router = createRouter({
     { path: '/sinteses/:id(\\d+)', name: 'synthesis', component: () => import('../views/SynthesisView.vue'), meta: { title: 'Síntese' } },
     { path: '/@:username', alias: ['/u/:username'], name: 'user-profile', component: () => import('../views/UserProfileView.vue'), meta: { title: 'Perfil do leitor' } },
     { path: '/admin', name: 'admin', component: () => import('../views/AdminView.vue'), meta: { title: 'Administração', requiresAdmin: true } },
+    { path: '/admin/biblioteca', name: 'admin-library', component: () => import('../views/AdminLibraryView.vue'), meta: { title: 'Administrar biblioteca', requiresAdmin: true } },
     {
       path: '/apoie',
       alias: ['/apoiar'],

@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import Icon from '../ui/Icon.vue'
 import { vReveal } from '../../composables/useReveal'
+import { computed } from 'vue'
+import { usePublicLibraryState } from '../../composables/usePublicLibraryState'
 import type { IconName } from '../../types'
 
 interface DataFact {
@@ -41,6 +43,16 @@ const facts: DataFact[] = [
     tags: ['Opcional'],
   },
 ]
+
+// Spec 130: o que a biblioteca pública guarda, só onde ela está ligada.
+const libraryFact: DataFact = {
+  title: 'Biblioteca sem conta',
+  description: 'A página em que você parou fica no seu navegador. O servidor guarda só o total de downloads de cada livro.',
+  icon: 'book',
+  tags: ['Sem cookies'],
+}
+const { enabled: libraryEnabled } = usePublicLibraryState()
+const shownFacts = computed(() => (libraryEnabled.value ? [...facts, libraryFact] : facts))
 </script>
 
 <template>
@@ -48,7 +60,7 @@ const facts: DataFact[] = [
     <h2 v-reveal id="data-heading" class="section-title">Seus dados</h2>
 
     <ul class="facts-grid">
-      <li v-for="(fact, idx) in facts" :key="fact.title" v-reveal="idx * 80" class="fact-card">
+      <li v-for="(fact, idx) in shownFacts" :key="fact.title" v-reveal="idx * 80" class="fact-card">
         <span class="fact-icon" aria-hidden="true"><Icon :name="fact.icon" :size="20" /></span>
         <h3 class="fact-title">{{ fact.title }}</h3>
         <p class="fact-desc">{{ fact.description }}</p>

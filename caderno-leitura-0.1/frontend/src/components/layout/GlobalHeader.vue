@@ -11,6 +11,7 @@ import { useAuthStore } from '../../stores/auth'
 import { useGlobalSearch } from '../../composables/useGlobalSearch'
 import { useQuickCapture } from '../../composables/useQuickCapture'
 import { useNotifications } from '../../composables/useNotifications'
+import { usePublicLibraryState } from '../../composables/usePublicLibraryState'
 
 const { t } = useI18n() // F0.12.09
 const props = defineProps<{
@@ -27,6 +28,8 @@ const { openSearch } = useGlobalSearch()
 const quickCapture = useQuickCapture()
 const notificationsService = useNotifications()
 
+const { enabled: libraryEnabled } = usePublicLibraryState() // spec 130
+const isLibraryRoute = computed(() => String(route.name).startsWith('public-library'))
 const isAuthenticated = computed(() => auth.isAuthenticated.value)
 const isAuthPage = computed(() => ['login', 'register', 'setup-owner'].includes(String(route.name)))
 </script>
@@ -63,6 +66,15 @@ const isAuthPage = computed(() => ['login', 'register', 'setup-owner'].includes(
           >
             <Icon name="book-open" :size="18" :stroke-width="1.8" class="nav-icon" />
             <span>{{ t('nav.about') }}</span>
+          </RouterLink>
+          <RouterLink
+            v-if="libraryEnabled"
+            to="/biblioteca"
+            :class="{ selected: isLibraryRoute }"
+            :aria-current="route.name === 'public-library' ? 'page' : undefined"
+          >
+            <Icon name="book" :size="18" :stroke-width="1.8" class="nav-icon" />
+            <span>{{ t('nav.library') }}</span>
           </RouterLink>
           <RouterLink
             to="/apoie"

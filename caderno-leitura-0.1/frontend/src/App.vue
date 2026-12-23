@@ -12,11 +12,13 @@ import { useFriends } from './composables/useFriends.ts'
 import { useNotifications } from './composables/useNotifications.ts'
 import { useQuickCapture } from './composables/useQuickCapture.ts'
 import { useInboxCount } from './composables/useInboxCount.ts'
+import { usePublicLibraryState } from './composables/usePublicLibraryState.ts'
 import { useCircleInvites } from './composables/useCircleInvites.ts'
 import QuickCaptureModal from './components/inbox/QuickCaptureModal.vue'
 import MobileMoreMenu from './components/navigation/MobileMoreMenu.vue'
 import GlobalHeader from './components/layout/GlobalHeader.vue'
 import MobileTabBar from './components/layout/MobileTabBar.vue'
+import NotFoundView from './views/NotFoundView.vue'
 import { appVersion, buildCommit, fullVersion } from './utils/appVersion.ts'
 
 const appVersionText = appVersion()
@@ -30,6 +32,8 @@ watch(locale, () => {
   }
 })
 const router = useRouter()
+// Spec 130: nas telas que guardam filtros no endereço, trocar um filtro não recria a tela (o foco se perderia).
+const viewKey = computed(() => (route.meta.filtersInQuery ? route.path : route.fullPath))
 const auth = useAuthStore()
 const profileService = useProfile()
 const friendsService = useFriends()
@@ -38,6 +42,8 @@ const sync = useSync()
 const preferences = usePreferences()
 const quickCapture = useQuickCapture()
 const inboxService = useInboxCount()
+const { enabled: libraryEnabled, turnedOff: libraryOff } = usePublicLibraryState() // spec 130
+const libraryMissing = computed(() => libraryOff.value && String(route.name ?? '').startsWith('public-library'))
 const circleInvites = useCircleInvites() // F0.12.07
 
 function handleGlobalShortcut(e: KeyboardEvent) {
@@ -135,7 +141,7 @@ const isMoreMenuOpen = ref(false)
   <main id="conteudo" class="workspace" :class="{ 'clean-screen': route.meta?.cleanScreen }" tabindex="-1">
     <RouterView v-slot="{ Component }">
       <Transition name="page" mode="out-in">
-        <component :is="Component" :key="$route.fullPath" />
+        <component :is="libraryMissing ? NotFoundView : Component" :key="viewKey" />
       </Transition>
     </RouterView>
   </main>
@@ -145,6 +151,10 @@ const isMoreMenuOpen = ref(false)
       <span class="footer-sep" aria-hidden="true">·</span>
       <RouterLink to="/sobre" class="footer-link">{{ t('footer.about') }}</RouterLink>
       <span class="footer-sep" aria-hidden="true">·</span>
+      <template v-if="libraryEnabled">
+        <RouterLink to="/biblioteca" class="footer-link">{{ t('nav.library') }}</RouterLink>
+        <span class="footer-sep" aria-hidden="true">·</span>
+      </template>
       <RouterLink to="/apoie" class="footer-support-link">{{ t('footer.support') }}</RouterLink>
       <span class="footer-sep" aria-hidden="true">·</span>
       <a class="footer-license" href="https://github.com/AntonioBudal/CDL" target="_blank" rel="noopener noreferrer">{{ t('footer.source') }}</a>

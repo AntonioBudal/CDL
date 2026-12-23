@@ -5,6 +5,7 @@ import { uiLocale } from '../../i18n/format.ts'
  * navegador contatou (Resource Timing) e a política de segurança enviada pelo servidor (cabeçalho CSP).
  */
 import { onMounted, ref } from 'vue'
+import { usePublicLibraryState } from '../../composables/usePublicLibraryState'
 import { vReveal } from '../../composables/useReveal'
 import {
   externalOrigins,
@@ -14,6 +15,7 @@ import {
   type OriginGroup,
 } from '../../utils/networkAudit'
 
+const { enabled: libraryEnabled } = usePublicLibraryState() // spec 130
 const supported = ref(true)
 const groups = ref<OriginGroup[]>([])
 const checkedAt = ref('')
@@ -120,6 +122,7 @@ onMounted(() => {
         A lista mostra o que este navegador registrou. Extensões instaladas podem fazer pedidos próprios. Se o login
         com Google estiver ativado, a tela de entrada fala com o Google; esta página, não. A capa por endereço e a busca
         pelo ISBN são feitas pelo servidor do Leitorum, a seu pedido; por isso não aparecem nesta lista.
+        <template v-if="libraryEnabled">Os livros da biblioteca também saem deste servidor, inclusive o leitor de PDF.</template>
       </p>
     </div>
   </section>

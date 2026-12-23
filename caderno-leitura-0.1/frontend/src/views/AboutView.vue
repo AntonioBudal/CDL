@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
+import { usePublicLibraryState } from '../composables/usePublicLibraryState'
 import Icon from '../components/ui/Icon.vue'
 import { buildWebApplicationSchema, useSeoMeta } from '../composables/useSeoMeta'
 import type { IconName } from '../types'
@@ -12,6 +13,8 @@ useSeoMeta({
   robots: 'index, follow',
   jsonLd: buildWebApplicationSchema(),
 })
+
+const { enabled: libraryEnabled } = usePublicLibraryState() // spec 130
 
 interface StudyPillar {
   step: string
@@ -138,6 +141,17 @@ const commitments: CommitmentItem[] = [
           </div>
         </div>
       </div>
+    </section>
+
+    <section v-if="libraryEnabled" class="layers-section" aria-labelledby="library-heading">
+      <div class="section-header">
+        <h2 id="library-heading" class="section-title">Biblioteca aberta</h2>
+        <p class="section-lead">
+          Livros de domínio público e de acesso livre para ler online ou baixar em PDF, sem criar conta. A página em que você
+          parou fica só no seu navegador.
+        </p>
+      </div>
+      <RouterLink to="/biblioteca" class="button secondary">Abrir a biblioteca</RouterLink>
     </section>
 
     <!-- Seção: Compromissos Éticos -->

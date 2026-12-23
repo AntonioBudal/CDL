@@ -9,7 +9,6 @@ import { READING_HISTORY } from '../src/data/readingHistory.ts'
 
 const srcDir = path.resolve(process.cwd(), 'src')
 const read = (rel) => fs.readFileSync(path.resolve(srcDir, rel), 'utf-8')
-const VERSION = fs.readFileSync(path.resolve(process.cwd(), '..', 'VERSION'), 'utf-8').trim()
 
 test('129: fases da leitura em ordem decrescente, números únicos e no máximo uma em andamento', () => {
   const minors = READING_HISTORY.map((e) => parseSemver(e.version).minor)
@@ -46,7 +45,8 @@ test('129: versão 0.12.1 como atualização depois do fecho do 0.12', () => {
     assert.match(patch.date, /^\d{4}-\d{2}-\d{2}$/)
     assert.ok(patch.highlights.length > 0)
   }
-  assert.equal(patches.at(-1).version, VERSION, 'o último patch é a versão atual')
+  // Desde a spec 130 a versão atual é do roadmap 0.14; o último patch do 0.12 fica no histórico.
+  assert.equal(patches.at(-1).version, '0.12.1')
 })
 
 test('129: a tela mostra as atualizações e a linha do tempo da leitura, sem rota nova', () => {

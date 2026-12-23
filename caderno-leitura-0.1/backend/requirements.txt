@@ -75,3 +75,5 @@ urllib3==2.8.0
     # via requests
 charset-normalizer==3.5.1
     # via requests
+pypdf==7.4.2
+    # via -r requirements.in

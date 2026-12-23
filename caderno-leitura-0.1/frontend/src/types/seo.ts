@@ -39,7 +39,7 @@ export interface SeoMeta {
   description: string
   canonicalUrl?: string
   ogImage?: string
-  ogType?: 'website' | 'article'
+  ogType?: 'website' | 'article' | 'book'
   robots?: 'index, follow' | 'noindex, nofollow'
   jsonLd?: Record<string, unknown> | WebApplicationSchema | ArticleSchema | null
 }

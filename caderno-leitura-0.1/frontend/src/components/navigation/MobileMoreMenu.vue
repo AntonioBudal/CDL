@@ -4,6 +4,7 @@ import { RouterLink } from 'vue-router'
 import Icon from '../ui/Icon.vue'
 import { useInboxCount } from '../../composables/useInboxCount.ts'
 import { useCircleInvites } from '../../composables/useCircleInvites.ts'
+import { usePublicLibraryState } from '../../composables/usePublicLibraryState.ts'
 import { useI18n } from 'vue-i18n'
 import { useFriends } from '../../composables/useFriends.ts'
 
@@ -32,6 +33,7 @@ const emit = defineEmits<{
 }>()
 
 const inboxService = useInboxCount()
+const { enabled: libraryEnabled } = usePublicLibraryState() // spec 130
 const { t } = useI18n() // F0.12.09
 const friendsService = useFriends()
 
@@ -176,6 +178,16 @@ onUnmounted(() => {
             >
               {{ circleInviteCount > 99 ? '99+' : circleInviteCount }}
             </span>
+          </RouterLink>
+
+          <RouterLink
+            v-if="libraryEnabled"
+            to="/biblioteca"
+            class="drawer-item"
+            @click="emit('close')"
+          >
+            <Icon name="book" :size="20" class="drawer-item-icon" />
+            <span class="drawer-item-label">{{ t('nav.library') }}</span>
           </RouterLink>
 
           <RouterLink

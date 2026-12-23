@@ -646,6 +646,7 @@ export type ConcurrencyResolutionAction = 'overwrite' | 'reload'
 export type IconName =
   | 'book-open'
   | 'book'
+  | 'bookmark'
   | 'layout-dashboard'
   | 'plus'
   | 'sliders'
@@ -723,7 +724,7 @@ export interface EmptyStateProps {
   icon: IconName
   title: string
   description?: string
-  headingLevel?: 'h2' | 'h3' | 'h4'
+  headingLevel?: 'h1' | 'h2' | 'h3' | 'h4'
 }
 
 export interface LoadingSkeletonProps {

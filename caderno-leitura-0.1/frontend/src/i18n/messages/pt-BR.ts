@@ -4,6 +4,7 @@ export default {
   nav: {
     dashboard: 'Painel',
     books: 'Livros',
+    library: 'Biblioteca',
     highlights: 'Destaques',
     review: 'Revisão',
     inbox: 'Caixa de entrada',
@@ -90,6 +91,13 @@ export default {
     languageSaved: 'Idioma da interface: {language}.',
   },
   titles: {
+    'public-library': 'Biblioteca',
+    'public-library-theme': 'Tema da biblioteca',
+    'public-library-category': 'Categoria da biblioteca',
+    'public-library-work': 'Livro da biblioteca',
+    'public-library-reader': 'Leitor',
+    'public-library-about': 'Sobre a biblioteca',
+    'admin-library': 'Administrar biblioteca',
     login: 'Identificação',
     register: 'Criar conta',
     'setup-owner': 'Primeiro acesso',

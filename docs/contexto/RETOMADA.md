@@ -2137,3 +2137,21 @@ Spec aprovada com as recomendações Q1 a Q5:
   passou a aceitar o roadmap atual fechado (versão sem `alpha`, igual à da entrada).
 - Lotes: 1 (F0.12.01–05) com `npm test` 811/811 e `pytest` 884 passou; 2 (F0.12.06–10) com `npm test` 825/825 e
   `pytest` 896 passou, 4 pulados. Banco ativo ainda sem as migrações 0041 a 0043.
+
+## F0.14.01 — Biblioteca pública (2026-12-23)
+
+- **Spec, plano e tarefas:** `specs/130-biblioteca-publica/`. Abre o roadmap 0.14, "Biblioteca aberta" (o 0.13 foi pulado: o
+  usuário não quer mais o número 13). Versão `0.14.0-alpha.1`. **Sem migração no `caderno.db`**: o catálogo tem banco próprio
+  (`catalogo.db`) e migrações próprias (`backend/migrations_biblioteca/`), aplicadas na partida do app.
+- **Desligada por padrão.** `LEITORUM_LIBRARY=on` liga; `LEITORUM_LIBRARY_DIR` escolhe a pasta; limite de 100 GB. Desligada:
+  menu sem a entrada, API e páginas em 404 e "Página não encontrada" para o endereço direto.
+- **Direitos** (`library/rights.py`): único caminho para publicar. Licença aberta, ou todas as pessoas mortas há mais de 70 anos;
+  o resto pede justificativa do administrador, que fica registrada.
+- **Classificação:** área → categoria, temas com sinônimos (`app/data/library_terms.json`) e filtros de época, lugar, gênero,
+  língua e autor. Contagens numa consulta só, com `CROSS JOIN` para fixar a ordem no SQLite.
+- **Leitor** (`PdfPages.vue`, `pdfjs-dist` 6, compilação "legacy"): páginas sob demanda e por intervalos, sem WebAssembly, sem
+  `eval` e sem mudar a CSP. Progresso em `localStorage` (`leitorum_biblioteca`, 50 livros), nunca enviado.
+- **Testes:** `test_library_*` (4 arquivos) e vizinhos: 213 passaram, 1 pulado; carga com 20 mil obras com p95 de 340 ms na
+  primeira medição (meta 500); `npm test` 844/844; build ok. O `pytest` completo **não** rodou nesta feature. Navegador em 320, 375,
+  768 e 1366 px. Os 401 de visitante no console (`/api/preferences`, `/api/auth/me`, `/api/sync/changes`) já existiam.
+- **Falta (T018, com o usuário):** instalar `pypdf` no `.venv` do serviço, ligar a variável, reiniciar e publicar o primeiro livro.

@@ -8,6 +8,7 @@ import { useFriends } from '../../composables/useFriends'
 import { useInboxCount } from '../../composables/useInboxCount'
 import { useI18n } from 'vue-i18n'
 import { useCircleInvites } from '../../composables/useCircleInvites'
+import { usePublicLibraryState } from '../../composables/usePublicLibraryState'
 
 const props = defineProps<{
   homeViewPreference?: string
@@ -19,6 +20,10 @@ const auth = useAuthStore()
 const friendsService = useFriends()
 const inboxService = useInboxCount()
 const circleInvites = useCircleInvites()
+const { enabled: libraryEnabled } = usePublicLibraryState() // spec 130
+const LIBRARY_ROUTES = [
+  'public-library', 'public-library-theme', 'public-library-category', 'public-library-work', 'public-library-about',
+]
 
 const isMoreOpen = ref(false)
 const moreContainerRef = ref<HTMLElement | null>(null)
@@ -103,6 +108,9 @@ const secondaryNavItems = computed<SecondaryNavItem[]>(() => {
       icon: 'network',
       badgeCount: () => circleInviteCount.value,
     },
+    ...(libraryEnabled.value
+      ? [{ to: '/biblioteca', label: t('nav.library'), routes: LIBRARY_ROUTES, icon: 'book' as IconName }]
+      : []),
     {
       to: '/ajustes',
       label: t('nav.settings'),
@@ -133,7 +141,7 @@ const secondaryNavItems = computed<SecondaryNavItem[]>(() => {
     items.push({
       to: '/admin',
       label: t('nav.admin'),
-      routes: ['admin'],
+      routes: ['admin', 'admin-library'],
       icon: 'shield',
       requiresAdmin: true,
     })

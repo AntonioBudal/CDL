@@ -6,7 +6,8 @@
  * emissão e lista de features), docs/contexto/HANDOFF.md (0.10 e 0.11, com datas de fecho), docs/contexto/ROADMAP-0.12.md
  * (0.12). O CHANGELOG.md da raiz resume as mesmas versões.
  * "started" é a data de emissão do roadmap (ou do commit de marco, na 0.1 e na 0.2); "closed", quando o documento a
- * registra. Ao concluir cada feature do 0.12, marcar `done: true` e subir o `alpha.N` em VERSION (HANDOFF §2).
+ * registra. O 0.13 não existe: por decisão do usuário (2026-12-23), a numeração pula do 0.12 para o 0.14.
+ * Ao concluir cada feature do roadmap em andamento, marcar `done: true` e subir o `alpha.N` em VERSION (HANDOFF §2).
  */
 
 export type RoadmapStatus = 'closed' | 'in_progress'
@@ -38,6 +39,23 @@ export interface RoadmapEntry {
 }
 
 export const VERSION_HISTORY: RoadmapEntry[] = [
+  {
+    version: '0.14.0',
+    roadmap: '0.14',
+    title: 'Biblioteca aberta',
+    started: '2026-12-23',
+    status: 'in_progress',
+    featureCount: null,
+    highlights: [
+      'Livros de domínio público e de acesso livre para ler online ou baixar em PDF, sem criar conta',
+      'Busca por título, autor e tema, com sinônimos, e filtros por área, época, lugar, gênero e língua',
+      'Página em que você parou, zoom e marcadores guardados só no seu navegador',
+    ],
+    features: [
+      { id: 'F0.14.01', title: 'Biblioteca pública com leitura online e filtros por tema', done: true },
+      { id: 'F0.14.02', title: 'Coletor automático de livros do Projeto Gutenberg', done: false },
+    ],
+  },
   {
     version: '0.12.0',
     roadmap: '0.12',

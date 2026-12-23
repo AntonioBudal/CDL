@@ -8,7 +8,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app import __version__
-from app.core.config import audit_session_secret, get_cors_allowed_origins
+from app.core.config import audit_session_secret, get_cors_allowed_origins, get_frontend_dist_path
 from app.core.origin_guard import OriginGuardMiddleware
 from app.core.security_headers import SecurityHeadersMiddleware
 from app.errors import register_database_error_handlers, register_global_error_handlers
@@ -43,7 +43,9 @@ from app.routers import (
     study_mentions,
     concepts,
     feeds,
+    library_admin,
     library_import,
+    library_public,
     paraphrase,
     public_studies,
     reading_circles,
@@ -68,6 +70,10 @@ async def lifespan(app: FastAPI):
     from app.core.config import validate_media_settings
 
     validate_media_settings()
+
+    from app.library.config import is_library_enabled, validate_library_settings
+
+    validate_library_settings()  # spec 130: configuração inválida da biblioteca também impede a partida
 
     # Auditoria de segurança de credenciais e chave de sessão na inicialização
     is_safe, warning_msg = audit_session_secret()
@@ -103,6 +109,18 @@ async def lifespan(app: FastAPI):
         except Exception as exc:  # noqa: BLE001
             logger.warning("Cofre de imagens não verificado na partida: %s", type(exc).__name__)
 
+    # Biblioteca pública (spec 130): banco próprio. Um problema nela deixa só a biblioteca indisponível.
+    library_task = None
+    if is_library_enabled():
+        from app.library.db import start_library
+
+        try:
+            await asyncio.to_thread(start_library)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Biblioteca indisponível na partida: %s: %s", type(exc).__name__, exc)
+        if "pytest" not in sys.modules:
+            library_task = asyncio.create_task(_library_loop())
+
     # Camada de proteção 2 (feature 090-A): backup automático na partida e a cada hora, se vencido.
     auto_backup = None
     media_retention = None
@@ -113,7 +131,7 @@ async def lifespan(app: FastAPI):
     try:
         yield
     finally:
-        for task in (auto_backup, media_retention):
+        for task in (auto_backup, media_retention, library_task):
             if task is not None:
                 task.cancel()
                 with suppress(asyncio.CancelledError):
@@ -129,6 +147,17 @@ async def _auto_backup_loop() -> None:
         except Exception as exc:  # noqa: BLE001 — nunca derruba o servidor; só registra o tipo
             logger.warning("Backup automático falhou: %s", type(exc).__name__)
         await asyncio.sleep(3600)
+
+
+async def _library_loop() -> None:
+    from app.library.db import daily_maintenance
+
+    while True:
+        try:
+            await asyncio.to_thread(daily_maintenance)
+        except Exception as exc:  # noqa: BLE001 — nunca derruba o servidor; só registra o tipo
+            logger.warning("Manutenção da biblioteca falhou: %s", type(exc).__name__)
+        await asyncio.sleep(24 * 3600)
 
 
 async def _media_retention_loop() -> None:
@@ -213,8 +242,12 @@ def create_app(*, frontend_dist: Path | None = None) -> FastAPI:
     application.include_router(support.router, prefix="/api")
     application.include_router(review.router, prefix="/api")
     application.include_router(study_sessions.router, prefix="/api")
+    application.include_router(library_public.api_router, prefix="/api")  # spec 130
+    application.include_router(library_admin.router, prefix="/api")
     application.include_router(seo.router)
     application.include_router(public_studies.page_router)  # F0.12.02: /compartilhado/{id}
+    application.state.frontend_dist = frontend_dist if frontend_dist is not None else get_frontend_dist_path()
+    application.include_router(library_public.page_router)  # spec 130: /biblioteca
     application.include_router(feeds.router)  # F0.12.04: /feed.xml, /feed.atom, /feed.json
 
     # Registro de manipuladores de erro de banco e mascaramento global 500 (T007, T018)

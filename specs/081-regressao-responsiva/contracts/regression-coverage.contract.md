@@ -88,6 +88,13 @@ O sistema reconhece estritamente os seguintes limites canônicos de responsivida
 | 33 | `library-import` | — | Pass | — | — | — | — | Pass | — | — |
 | 34 | `circles` | — | Pass | — | — | — | — | Pass | — | — |
 | 35 | `circle` | — | Pass | — | — | — | — | Pass | — | — |
+| 36 | `public-library` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 37 | `public-library-theme` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 38 | `public-library-category` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 39 | `public-library-work` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 40 | `public-library-reader` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 41 | `public-library-about` | Pass | Pass | — | — | — | Pass | — | — | — |
+| 42 | `admin-library` | — | Pass | — | — | — | — | — | — | — |
 
 A linha 26 (`/minhas-imagens`, feature 090-C) foi conferida pelo usuário em 28/10/2026 (tarefa C037).
 A linha 27 (`/inbox/importar-leitor`, F0.11.03) foi conferida por script no navegador em 09/11/2026 nas larguras
@@ -97,6 +104,8 @@ As linhas 30 e 31 (`/sinteses`, F0.11.11) foram conferidas por script no navegad
 A linha 32 (`/sobre/versoes`, F0.12.01) foi conferida por script no navegador em 14/11/2026 nas larguras marcadas.
 A linha 33 (`/livros/importar`, F0.12.03) foi conferida por script no navegador em 15/11/2026 nas larguras marcadas.
 As linhas 34 e 35 (`/circulos`, F0.12.07) foram conferidas por script no navegador em 15/11/2026 nas larguras marcadas.
+As linhas 36 a 42 (`/biblioteca`, spec 130) foram conferidas por script no navegador em 23/12/2026 nas larguras marcadas e em
+1366 px (sem rolagem lateral, alvos de 44 px no celular e contraste ≥ 4,5:1 nos 10 temas).
 
 ---
 
