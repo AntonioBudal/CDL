@@ -51,10 +51,12 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       'Busca por título, autor e tema, com sinônimos, e filtros por área, época, lugar, gênero e língua',
       'Página em que você parou, zoom e marcadores guardados só no seu navegador',
       'Coletor que traz livros livres do Projeto Gutenberg em várias línguas, com meta por semana',
+      'Capas clássicas desenhadas com os dados de cada livro, com cor e ornamento próprios de cada área',
     ],
     features: [
       { id: 'F0.14.01', title: 'Biblioteca pública com leitura online e filtros por tema', done: true },
       { id: 'F0.14.02', title: 'Coletor automático de livros do Projeto Gutenberg', done: true },
+      { id: 'F0.14.03', title: 'Capas clássicas geradas pelos dados de cada livro', done: true },
     ],
   },
   {

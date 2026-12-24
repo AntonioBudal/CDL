@@ -224,7 +224,8 @@ def search(
     total = session.scalar(select(func.count()).select_from(Work).where(*conditions)) or 0
     query = _ordered(select(Work).where(*conditions), filters, sort)
     works = list(session.scalars(
-        query.options(selectinload(Work.contributions).selectinload(Contribution.person), selectinload(Work.files))
+        query.options(selectinload(Work.contributions).selectinload(Contribution.person), selectinload(Work.files),
+                      selectinload(Work.term_links).selectinload(WorkTerm.term))
         .offset((page - 1) * PAGE_SIZE).limit(PAGE_SIZE)
     ))
     result = SearchResult(total, works)

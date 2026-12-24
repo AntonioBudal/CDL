@@ -7,7 +7,7 @@ export interface TermRef { kind: TermKind; slug: string; label: string }
 export interface TermWithCount extends TermRef { count: number }
 export interface WorkCardData {
   id: number; slug: string; title: string; subtitle: string; authors: string[]
-  language: string; year: number | null; pages: number | null
+  language: string; year: number | null; pages: number | null; cover: string
 }
 export interface FacetOption { value: string; label: string; count: number; parent: string | null }
 export interface WorkList {

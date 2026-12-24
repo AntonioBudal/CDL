@@ -3,6 +3,7 @@ import { computed, ref, watch, watchEffect } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { publicLibraryApi } from '../../api/publicLibrary'
 import PublicWorkGrid from '../../components/public-library/PublicWorkGrid.vue'
+import WorkCover from '../../components/public-library/WorkCover.vue'
 import RemovalRequestForm from '../../components/public-library/RemovalRequestForm.vue'
 import EmptyState from '../../components/ui/EmptyState.vue'
 import ErrorNoticeCard from '../../components/ui/ErrorNoticeCard.vue'
@@ -92,23 +93,31 @@ watchEffect(() => {
     <ErrorNoticeCard v-else-if="error" :message="error" @retry="load" />
 
     <article v-else-if="work">
-      <header class="publib-head">
-        <h1 :lang="work.language">{{ work.title }}</h1>
-        <p v-if="work.subtitle" class="publib-subtitle" :lang="work.language">{{ work.subtitle }}</p>
-        <p v-if="work.authors.length" class="publib-authors">{{ work.authors.join(', ') }}</p>
-      </header>
-
-      <div v-if="work.file" class="publib-actions">
-        <RouterLink :to="`/biblioteca/obra/${work.slug}/ler`" class="button primary">
-          <Icon name="book-open" :size="18" /> <span>{{ readLabel }}</span>
+      <div class="publib-top">
+        <RouterLink v-if="work.file" :to="`/biblioteca/obra/${work.slug}/ler`" class="publib-front" :aria-label="`Ler online: ${work.title}`">
+          <WorkCover :cover="work.cover" :size="600" />
         </RouterLink>
-        <a :href="`${work.file.url}?baixar=1`" class="button secondary" download>
-          <Icon name="download" :size="18" /> <span>Baixar PDF ({{ fileSize(work.file.size) }})</span>
-        </a>
-      </div>
-      <p v-else class="notice" role="status">O arquivo deste livro está indisponível no momento.</p>
+        <div v-else class="publib-front"><WorkCover :cover="work.cover" :size="600" /></div>
+        <div class="publib-intro">
+          <header class="publib-head">
+            <h1 :lang="work.language">{{ work.title }}</h1>
+            <p v-if="work.subtitle" class="publib-subtitle" :lang="work.language">{{ work.subtitle }}</p>
+            <p v-if="work.authors.length" class="publib-authors">{{ work.authors.join(', ') }}</p>
+          </header>
 
-      <p v-if="work.description" class="publib-description">{{ work.description }}</p>
+          <div v-if="work.file" class="publib-actions">
+            <RouterLink :to="`/biblioteca/obra/${work.slug}/ler`" class="button primary">
+              <Icon name="book-open" :size="18" /> <span>{{ readLabel }}</span>
+            </RouterLink>
+            <a :href="`${work.file.url}?baixar=1`" class="button secondary" download>
+              <Icon name="download" :size="18" /> <span>Baixar PDF ({{ fileSize(work.file.size) }})</span>
+            </a>
+          </div>
+          <p v-else class="notice" role="status">O arquivo deste livro está indisponível no momento.</p>
+
+          <p v-if="work.description" class="publib-description">{{ work.description }}</p>
+        </div>
+      </div>
 
       <div class="publib-details">
         <section aria-labelledby="publib-facts">
@@ -188,6 +197,25 @@ watchEffect(() => {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+}
+
+.publib-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.publib-front {
+  flex: 0 0 clamp(11rem, 24vw, 16rem);
+}
+
+.publib-front:empty {
+  display: none;
+}
+
+.publib-intro {
+  flex: 1;
+  min-width: 0;
 }
 
 .publib-head {
@@ -276,6 +304,18 @@ watchEffect(() => {
 }
 
 @media (max-width: 767px) {
+  .publib-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+  }
+
+  .publib-front {
+    flex: none;
+    width: 10.5rem;
+    margin-inline: auto;
+  }
+
   .publib-actions .button {
     width: 100%;
   }

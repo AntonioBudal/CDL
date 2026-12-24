@@ -2173,3 +2173,17 @@ Spec aprovada com as recomendações Q1 a Q5:
   de 500 ms em duas rodadas com a máquina ocupada; comparado ao `main` em rodadas alternadas, os tempos são equivalentes
   (306 e 376 ms contra 322 e 309 ms). O `pytest` completo **não** rodou nesta feature. Navegador em 375, 1024 e 1366 px.
 - **Falta, com o usuário:** conferir os 20 livros do piloto (T013); agendar e ligar a meta semanal (T016).
+
+## F0.14.03 — Capas clássicas (2026-12-23)
+
+- **Spec, plano, tarefas e medições:** `specs/134-capas-classicas/` (`folha-das-capas.webp` tem a folha aprovada pelo usuário).
+  Versão `0.14.0-alpha.3`. Sem migração e sem dependência nova.
+- **Código** em `backend/app/library/covers/`: cores em OKLCH (`palette.py`), 13 ornamentos (`ornaments.py`), desenho com o
+  Pillow (`draw.py`) e guarda em `LEITORUM_LIBRARY_DIR/capas/` (`store.py`). Mudou o desenho: suba `VERSION` no `store.py`.
+- **PDF do coletor:** `render_pdf.add_cover` põe a imagem sobre a capa em texto, que continua pesquisável. Se a capa falhar, o
+  livro segue com a capa em texto. PDFs enviados à mão não mudam.
+- **Testes:** 293 do backend (134, 131 e vizinhos da biblioteca), `npm test` 849 e build ok. Teste de carga: um pico de 716 ms
+  em seis rodadas alternadas com a máquina livre; as outras três com capas deram 362, 389 e 395 ms, contra 399, 405 e 445 ms
+  do `main`. O `pytest` completo **não** rodou nesta feature. Navegador em 375 e 1366 px.
+- **Falta, com o usuário (T011):** build no checkout principal, reiniciar o serviço e refazer os PDFs do piloto, com cópia do
+  `catalogo.db` antes.

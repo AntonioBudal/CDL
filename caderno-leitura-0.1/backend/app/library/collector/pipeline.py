@@ -13,7 +13,7 @@ import zipfile
 from collections import Counter
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
@@ -32,8 +32,9 @@ from app.library.collector.settings import (
     CollectorSettings, get_settings, get_source_state, save_source_state,
 )
 from app.library.config import get_library_dir
+from app.library.covers.store import cover_data
 from app.library.models import CollectItem, CollectRun, Contribution, Work
-from app.library.pdf_check import check_pdf
+from app.library.pdf_check import PdfInfo, check_pdf
 from app.library.rights import CONFERIR, LIVRE
 from app.library.search import index_work
 from app.library.storage import LibraryStorageError, get_store, receive
@@ -431,13 +432,9 @@ class Collector:
         info = check_pdf(pdf)
         self._keep_html(item, folder)
         self.session.commit()
+        pdf, info = self._with_cover(c, pdf, info)
         try:
-            work = catalog.create_work(self.session, catalog.WorkInput(
-                title=c.title, subtitle=c.subtitle, original_title=c.original_title, language=c.language, year=c.year,
-                people=c.people, source_name=self.connector.name, source_url=c.page_url))
-            work.source, work.source_id, work.status = c.source, c.code, "conferencia"
-            catalog.add_subjects(self.session, work, c.subjects)
-            subjects.classify_work(self.session, work, subjects.Classifier(self.session))
+            work = self._create_work(c)
             with open(pdf, "rb") as handle, receive(self.session, iter(lambda: handle.read(1024 * 1024), b"")) as incoming:
                 catalog.attach_pdf(self.session, work, incoming, info, get_store(), is_generated=True)
                 item.work_id, item.stage = work.id, "classificada"
@@ -445,6 +442,33 @@ class Collector:
         except BaseException:
             self.session.rollback()
             raise
+
+    def _create_work(self, c: Candidate) -> Work:
+        work = catalog.create_work(self.session, catalog.WorkInput(
+            title=c.title, subtitle=c.subtitle, original_title=c.original_title, language=c.language, year=c.year,
+            people=c.people, source_name=self.connector.name, source_url=c.page_url))
+        work.source, work.source_id, work.status = c.source, c.code, "conferencia"
+        catalog.add_subjects(self.session, work, c.subjects)
+        subjects.classify_work(self.session, work, subjects.Classifier(self.session))
+        return work
+
+    def _with_cover(self, c: Candidate, pdf: Path, info: PdfInfo) -> tuple[Path, PdfInfo]:
+        """PDF com a mesma capa do site. Se ela falhar, o livro segue com a capa em texto."""
+        target = pdf.with_name("livro-com-capa.pdf")
+        try:
+            try:  # a ficha passa pelo catálogo e é desfeita: o banco não fica preso enquanto a capa é desenhada
+                work = self._create_work(c)
+                self.session.flush()
+                self.session.refresh(work)
+                data = replace(cover_data(work), pages=info.pages)
+            finally:
+                self.session.rollback()
+            return target, render_pdf.add_cover(pdf, data, target)
+        except OperationalError:  # banco ocupado: tenta o livro de novo mais tarde
+            raise
+        except Exception:
+            logger.exception("Falha ao pôr a capa no PDF de %s-%s", c.source, c.code)
+            return pdf, info
 
     def _keep_html(self, item: CollectItem, folder: Path) -> None:
         """O HTML limpo fica guardado para a voz e a leitura adaptada (US3.4)."""

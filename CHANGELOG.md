@@ -12,6 +12,17 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.3] - 2026-12-23
+
+Terceira entrega do roadmap 0.14 ([spec 134](specs/134-capas-classicas/spec.md)).
+
+### Adicionado
+
+- Cada livro da biblioteca ganha uma capa clássica desenhada com os dados dele: a área define o ornamento e a cor do tecido;
+  o ano, o autor, a língua e o tamanho definem as variações. A capa aparece nas listas, na página do livro e na administração.
+- Os PDFs montados pelo coletor passam a abrir com a mesma capa do site, com título e autor ainda pesquisáveis.
+- Fonte EB Garamond (licença OFL) guardada no projeto.
+
 ### Corrigido
 
 - A busca da biblioteca encontra livros em outras línguas pelo título em português: "Dom Quixote" acha *Don Quijote*. Vale

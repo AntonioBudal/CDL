@@ -49,6 +49,7 @@ class WorkCard(BaseModel):
     language: str
     year: int | None
     pages: int | None
+    cover: str  # sem o tamanho: a tela acrescenta -240.webp ou -600.webp
 
 
 class FacetOptionOut(BaseModel):

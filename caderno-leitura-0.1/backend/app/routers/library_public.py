@@ -6,10 +6,10 @@ from __future__ import annotations
 
 import json
 import re
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Path, Query, Request, Response, status
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session, selectinload
 
@@ -17,6 +17,7 @@ from app.core.config import get_app_base_url
 from app.core.rate_limiter import InMemoryRateLimiter, get_client_ip
 from app.library import catalog, pages, search, terms
 from app.library.config import is_library_enabled
+from app.library.covers.store import cover_data, cover_file, cover_key, cover_url
 from app.library.db import LibrarySession, LibraryUnavailable, PageSession, get_library_engine
 from app.library.delivery import limiter, pdf_response
 from app.library.models import LibraryFile, RemovalRequest, Term, Work
@@ -65,6 +66,7 @@ def work_card(work: Work) -> WorkCard:
         id=work.id, slug=catalog.public_slug(work), title=work.title, subtitle=work.subtitle,
         authors=[p.name for p in people], language=work.language, year=work.year,
         pages=next((f.pages for f in work.files if f.pages), None),
+        cover=cover_url(work),
     )
 
 
@@ -206,6 +208,18 @@ def read_work(session: LibrarySession, work_id: PositiveId) -> WorkOut:
         editions=[work_card(w) for w in catalog.editions(session, work)],
         similar=[work_card(w) for w in catalog.similar(session, work)],
     )
+
+
+@api_router.get("/obras/{work_id}/capa/{key}-{width}.webp", summary="Capa do livro", response_class=FileResponse)
+def read_cover(session: LibrarySession, work_id: PositiveId, key: str, width: Literal["240", "600"]) -> FileResponse:
+    work = catalog.get_public_work(session, work_id)
+    if work is None or key != cover_key(cover_data(work)):
+        raise HTTPException(404, detail=NOT_FOUND, headers={"Cache-Control": "no-store"})
+    path = cover_file(work, int(width))
+    if path is None:
+        raise HTTPException(503, detail="Capa indisponível no momento.", headers={"Cache-Control": "no-store"})
+    return FileResponse(path, media_type="image/webp",
+                        headers={"Cache-Control": "public, max-age=31536000, immutable"})
 
 
 def _public_term(session: Session, kind: str, slug: str) -> Term:

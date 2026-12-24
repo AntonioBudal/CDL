@@ -154,6 +154,11 @@ onMounted(loadList)
     <template v-else>
       <div v-if="current" class="panel adlib-status">
         <p><strong>{{ STATUS_LABELS[current.status as WorkStatus] }}</strong><template v-if="current.status_reason">: {{ current.status_reason }}</template></p>
+        <img
+          :key="`${current.id}-${current.updated_at}`" class="adlib-cover" alt="" width="240" height="360"
+          :src="`/api/admin/biblioteca/obras/${current.id}/capa?v=${encodeURIComponent(current.updated_at)}`"
+          @error="($event.target as HTMLElement).hidden = true"
+        />
         <p>
           Direitos: {{ { livre: 'livre para publicar', conferir: 'precisa de conferência', recusado: 'não pode ser publicado' }[current.rights.status] }}.
           {{ current.rights.reasons.join(' ') }}
@@ -226,3 +231,11 @@ onMounted(loadList)
     </template>
   </section>
 </template>
+
+<style scoped>
+.adlib-cover {
+  width: 8rem;
+  height: auto;
+  border-radius: 2px 5px 5px 2px;
+}
+</style>

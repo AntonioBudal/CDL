@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import type { WorkCardData } from '../../types/publicLibrary'
 import { languageName, plural } from '../../utils/libraryFormat'
+import WorkCover from './WorkCover.vue'
 
 const props = defineProps<{ work: WorkCardData }>()
 
@@ -15,6 +16,7 @@ const facts = computed(() => [
 
 <template>
   <RouterLink :to="`/biblioteca/obra/${work.slug}`" class="publib-card">
+    <WorkCover :cover="work.cover" class="publib-card-cover" />
     <span class="publib-card-title" :lang="work.language">{{ work.title }}</span>
     <span v-if="work.subtitle" class="publib-card-subtitle" :lang="work.language">{{ work.subtitle }}</span>
     <span v-if="work.authors.length" class="publib-card-author">{{ work.authors.join(', ') }}</span>
@@ -29,13 +31,17 @@ const facts = computed(() => [
   gap: 0.25rem;
   min-width: 0;
   height: 100%;
-  padding: 1rem;
+  padding: 0.75rem;
   background: var(--color-surface);
   color: var(--color-text);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card, 10px);
   text-decoration: none;
   overflow-wrap: anywhere;
+}
+
+.publib-card-cover {
+  margin-bottom: 0.5rem;
 }
 
 .publib-card:hover {

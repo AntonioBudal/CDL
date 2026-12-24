@@ -12,14 +12,19 @@ import tempfile
 from dataclasses import dataclass
 from datetime import date
 from html import escape, unescape
+from io import BytesIO
 from pathlib import Path
 
+from PIL import Image
+
 from app.library.collector.clean import CleanBook
+from app.library.covers.draw import CoverData, draw_cover
 from app.library.pdf_check import InvalidPdf, PdfInfo, check_pdf
 
 TIMEOUT = 180
 CHARS_PER_PAGE = 4500
 MAX_INDEX = 400
+COVER_WIDTH, COVER_PAPER = 1200, (239, 236, 230)
 LABEL_POINTS = 15  # "Sobre este arquivo", na última página
 CSP = "default-src 'none'; img-src file:; style-src 'unsafe-inline'; font-src 'none'; script-src 'none'"
 
@@ -166,6 +171,35 @@ def _stop(process: subprocess.Popen) -> None:
     else:
         process.kill()
     process.wait(15)
+
+
+def add_cover(pdf: Path, data: CoverData, target: Path) -> PdfInfo:
+    """Põe a capa do site sobre a primeira página, que é a capa em texto: assim título e autor continuam pesquisáveis.
+
+    Só acrescenta ao fim do arquivo; o resto do PDF, o sumário e o número de páginas não mudam.
+    """
+    from pypdf import PdfReader, PdfWriter, Transformation
+
+    writer = PdfWriter(pdf, incremental=True)
+    page = writer.pages[0]
+    width, height = float(page.mediabox.width), float(page.mediabox.height)
+    # A capa é 2:3 e a folha não: ela fica inteira, no centro, sobre um papel claro.
+    cover = draw_cover(data, COVER_WIDTH)
+    ratio = width / height
+    sheet_height = round(max(cover.height, cover.width / ratio) * 1.06)
+    sheet = Image.new("RGB", (round(sheet_height * ratio), sheet_height), COVER_PAPER)
+    sheet.paste(cover, ((sheet.width - cover.width) // 2, (sheet.height - cover.height) // 2))
+    output = BytesIO()
+    sheet.save(output, "PDF", quality=85)
+    layer = PdfReader(output).pages[0]
+    page.merge_transformed_page(
+        layer, Transformation().scale(width / float(layer.mediabox.width), height / float(layer.mediabox.height))
+        .translate(float(page.mediabox.left), float(page.mediabox.bottom)))
+    writer.write(target)
+    try:
+        return check_pdf(target)
+    except InvalidPdf as error:
+        raise RenderError(str(error)) from error
 
 
 def too_short(info: PdfInfo, book: CleanBook) -> bool:

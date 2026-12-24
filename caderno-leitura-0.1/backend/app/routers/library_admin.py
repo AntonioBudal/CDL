@@ -14,6 +14,7 @@ from app.db.types import utc_now
 from app.library import catalog, search, terms
 from app.library.backup import file_list_csv
 from app.library.config import get_library_max_bytes
+from app.library.covers.store import cover_file
 from app.library.db import LibrarySession
 from app.library.models import LibraryFile, RemovalRequest, Term, TermRelation, Work
 from app.library.pdf_check import InvalidPdf, check_pdf
@@ -199,6 +200,14 @@ def read_file(library: LibrarySession, admin: AdminUser, work_id: PositiveId) ->
     return FileResponse(path, media_type="application/pdf", headers={
         "Content-Disposition": f'inline; filename="{work.slug}.pdf"', "Cache-Control": "private, no-store",
         "X-Robots-Tag": "noindex"})
+
+
+@router.get("/obras/{work_id}/capa", summary="Capa do livro em qualquer estado", response_class=FileResponse)
+def admin_cover(library: LibrarySession, admin: AdminUser, work_id: PositiveId) -> FileResponse:
+    path = cover_file(_work(library, work_id), 240)
+    if path is None:
+        raise HTTPException(503, detail="Capa indisponível no momento.")
+    return FileResponse(path, media_type="image/webp", headers={"Cache-Control": "private, no-store"})
 
 
 @router.post("/obras/{work_id}/publicar", response_model=AdminWorkOut, summary="Publicar")
