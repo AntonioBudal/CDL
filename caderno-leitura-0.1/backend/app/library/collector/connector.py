@@ -1,6 +1,7 @@
 """O que toda fonte precisa oferecer. OAPEN e Wikisource entram depois com esta mesma interface (FR-003)."""
 from __future__ import annotations
 
+from collections import Counter, defaultdict
 from collections.abc import Iterator
 from dataclasses import asdict, dataclass, field
 from datetime import date
@@ -9,6 +10,8 @@ from typing import Protocol
 
 from app.library.catalog import PersonInput
 from app.library.rights import CONFERIR, LIVRE, RECUSADO, PersonRights, RightsResult, evaluate_rights
+
+UNNAMED_TRANSLATOR = "Parece tradução, mas a fonte não informa o tradutor."
 
 
 @dataclass(frozen=True)
@@ -49,6 +52,33 @@ class Candidate:
     def from_dict(cls, data: dict) -> Candidate:
         return cls(**{**data, "people": [PersonInput(**p) for p in data["people"]],
                       "subjects": [tuple(s) for s in data["subjects"]]})
+
+
+class AuthorLanguages:
+    """Em que língua cada autor escreve, pelos livros sem tradutor da própria fonte.
+
+    Um livro solto em outra língua quase sempre é tradução de alguém que a ficha esqueceu.
+    """
+
+    def __init__(self) -> None:
+        self._seen: dict[tuple, Counter[str]] = defaultdict(Counter)
+
+    @staticmethod
+    def _authors(c: Candidate) -> list[tuple]:
+        if c.refusal or c.doubts or any(p.role == "tradutor" for p in c.people):
+            return []
+        return [(p.name, p.death_year) for p in c.people if p.role == "autor" and not p.is_anonymous]
+
+    def see(self, c: Candidate) -> None:
+        for author in self._authors(c):
+            self._seen[author][c.language] += 1
+
+    def looks_translated(self, c: Candidate) -> bool:
+        for author in self._authors(c):
+            language, books = self._seen[author].most_common(1)[0]
+            if language != c.language and books >= max(3, 2 * self._seen[author][c.language]):
+                return True
+        return False
 
 
 def candidate_rights(candidate: Candidate, today: date) -> RightsResult:

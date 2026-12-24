@@ -199,6 +199,10 @@ def subject(value, scheme="LCSH"):
             f"<rdf:value>{value}</rdf:value></rdf:Description></dcterms:subject>")
 
 
+def shelf(value):
+    return f"<pgterms:bookshelf><rdf:Description><rdf:value>{value}</rdf:value></rdf:Description></pgterms:bookshelf>"
+
+
 def rdf(code="1", *, title="Livro de Teste", language="pt", people=None, subjects="", kind="Text", extra="",
         rights="Public domain in the USA.", size=5000, archive=True) -> bytes:
     people = person("dcterms:creator", "Fictícia, Ana", 1850, 1908) if people is None else people
@@ -265,6 +269,15 @@ RIGHTS_CASES = [
     (rdf(subjects=subject("Russian fiction -- Translations into Portuguese")), CONFERIR),
     (rdf(title="Contos\ntraduzidos do russo"), CONFERIR),
     (rdf(language="en", subjects=subject("PQ", "LCC"), people=AUTHOR + person("marcrel:trl", "Livre, Tomás", 1840, 1920)), LIVRE),
+    # Tradução sem tradutor na ficha: a classe PQ junta francês, italiano, espanhol e português; a estante diz a origem.
+    (rdf(language="es", subjects=subject("PQ", "LCC") + shelf("Category: French Literature")), CONFERIR),
+    (rdf(language="fr", subjects=subject("PQ", "LCC") + shelf("Category: French Literature")), LIVRE),
+    (rdf(language="pt", subjects=shelf("Category: British Literature")), CONFERIR),
+    # Autor da Antiguidade em língua moderna, o grego de hoje incluído.
+    (rdf(language="en", people=person("dcterms:creator", "Antigo, Marco", 121, 180), subjects=subject("B", "LCC")), CONFERIR),
+    (rdf(language="el", people=person("dcterms:creator", "Antigo, Platão", -428, -348), subjects=subject("PA", "LCC")), CONFERIR),
+    (rdf(language="la", people=person("dcterms:creator", "Antigo, Marco", 121, 180)), LIVRE),
+    (rdf(language="zh", people=person("dcterms:creator", "Antigo, Tao", 365, 427)), LIVRE),
 ]
 
 

@@ -81,3 +81,11 @@ voltarem.
 - **Alcance:** 1.675 livros, mais 5 do piloto escritos à mão na seção `gutenberg/manual`.
 - **Limites:** livro novo na fonte depois dessa data não entra sozinho; a fonte tem alguns erros (o 14693 recebeu o nome de
   outro conto do mesmo autor). Por isso o título não aparece na tela.
+
+## Traduções sem tradutor na ficha (2026-12-24)
+
+Achado na simulação antes de ligar a coleta: *Fiebre de amor* (Fromentin, em espanhol) e *Meditations* (Marco Aurélio, em inglês)
+passavam por livres, porque a classe PQ junta quatro línguas e a classe B não diz a origem. Três sinais novos, todos levando à
+conferência: a estante da fonte ("French Literature" e outras), autor morto antes do ano 1000 em língua moderna, e autor com pelo
+menos três livros sem tradutor, e o dobro, em outra língua. No catálogo real, 704 dos 47.694 livres passaram a esperar; nenhum dos
+17 publicados mudou. Continua escapando a tradução de um autor sem outros livros na fonte, se a folha de rosto também calar.

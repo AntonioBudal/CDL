@@ -153,6 +153,31 @@ def test_direitos_duvidosos_vao_para_conferencia_e_nunca_sozinhos(lab):
     assert lab.library.client.get("/api/biblioteca/obras").json()["total"] == 2
 
 
+def test_autor_que_escreve_em_outra_lingua_indica_traducao_sem_tradutor(lab):
+    foreign = [PersonInput("Eugênio Estrangeiro", "autor", 1820, 1876)]
+    translator = PersonInput("Tomás Livre", "tradutor", 1850, 1920)
+    lab.books = [*(candidate(i, "fr", people=foreign) for i in (1, 2, 3)), candidate(4, "es", people=foreign),
+                 candidate(5, "es", people=[*foreign, translator]), candidate(6, "pt"),
+                 # Sem maioria clara, a língua do autor não prova nada.
+                 *(candidate(i, "en", people=[PersonInput("Ida Bilíngue", "autor", 1820, 1876)]) for i in (7, 8)),
+                 candidate(9, "pt", people=[PersonInput("Ida Bilíngue", "autor", 1820, 1876)])]
+    lab.configure(review_quota=5)
+    lab.week()
+    got = items(lab)
+    assert got["4"].stage == "conferencia" and "Parece tradução" in got["4"].reason
+    assert {k for k, v in got.items() if v.stage == "publicada"} == set("12356789")
+
+
+def test_indice_antigo_e_refeito_sem_baixar_de_novo(lab):
+    lab.week()
+    with lab.library.session() as s:
+        path = lab.collector(s).index_path
+        lines = path.read_text(encoding="utf-8").splitlines()
+        path.write_text("\n".join(['{"versao": 4}', *lines[1:]]), encoding="utf-8")
+        assert lab.collector(s).refresh_catalog() is True
+    assert lab.requests.count("catalogo") == 1
+
+
 def test_virada_de_ano_publica_quem_esperava_a_data(lab):
     lab.books = [candidate(1, death=1956)]
     lab.codes(1)

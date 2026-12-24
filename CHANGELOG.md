@@ -12,6 +12,11 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+### Corrigido
+
+- Coletor da biblioteca: tradução sem tradutor na ficha da fonte deixa de passar por livre e espera conferência também quando a
+  estante, a época do autor ou a língua dos outros livros dele mostram que o texto é traduzido.
+
 ## [0.14.0-alpha.6] - 2026-12-23
 
 Sexta entrega do roadmap 0.14 ([spec 137](specs/137-levar-para-estudos/spec.md)).

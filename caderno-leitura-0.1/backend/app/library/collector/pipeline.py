@@ -26,7 +26,7 @@ from app.db.types import utc_now
 from app.library import catalog
 from app.library.collector import http, render_pdf, resources, subjects
 from app.library.collector.clean import CleanBook, CleanError, clean_package
-from app.library.collector.connector import Candidate, Connector, candidate_rights
+from app.library.collector.connector import UNNAMED_TRANSLATOR, AuthorLanguages, Candidate, Connector, candidate_rights
 from app.library.collector.selection import Choice, burst_corrections, choose, group_of
 from app.library.collector.settings import (
     CollectorSettings, get_settings, get_source_state, save_source_state,
@@ -47,7 +47,7 @@ MAX_ATTEMPTS = 3
 KEEP_RUNS = timedelta(days=90)
 # Imagens que faltam no pacote e que ainda vale buscar uma a uma: com a pausa de 5 s, no máximo 5 minutos por livro.
 MAX_LOOSE_IMAGES = 60
-INDEX_VERSION = 4
+INDEX_VERSION = 5
 WAITS_FOR_YOU = "Espera a sua aprovação: a publicação automática está desligada."
 KNOWN_DEATH = "livre só a partir de"
 
@@ -142,11 +142,12 @@ class Collector:
     def _build_index(self, archive: Path) -> None:
         raw, partial = self.index_path.with_suffix(".bruto"), self.index_path.with_suffix(".parte")
         downloads: dict[int, int] = {}
-        count = 0
+        count, spoken = 0, AuthorLanguages()
         with open(raw, "w", encoding="utf-8") as output:
             for candidate in self.connector.list_candidates(archive):
                 output.write(json.dumps(candidate.to_dict(), ensure_ascii=False) + "\n")
                 count += 1
+                spoken.see(candidate)
                 if candidate.code.isdigit():
                     downloads[int(candidate.code)] = candidate.downloads
         if count == 0:
@@ -156,9 +157,12 @@ class Collector:
         with open(raw, encoding="utf-8") as lines, open(partial, "w", encoding="utf-8") as output:
             output.write(json.dumps({"versao": INDEX_VERSION}) + "\n")
             for line in lines:
-                record = json.loads(line)
+                record, changed = json.loads(line), False
                 if record["code"].isdigit() and int(record["code"]) in fixed:
-                    record["downloads"] = fixed[int(record["code"])]
+                    record["downloads"], changed = fixed[int(record["code"])], True
+                if spoken.looks_translated(Candidate.from_dict(record)):
+                    record["doubts"], changed = [UNNAMED_TRANSLATOR], True
+                if changed:
                     line = json.dumps(record, ensure_ascii=False) + "\n"
                 output.write(line)
         os.replace(partial, self.index_path)

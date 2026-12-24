@@ -12,7 +12,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from app.library.catalog import PersonInput
-from app.library.collector.connector import Candidate, Limits
+from app.library.collector.connector import UNNAMED_TRANSLATOR, Candidate, Limits
 
 RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
 DC = "{http://purl.org/dc/terms/}"
@@ -41,6 +41,14 @@ LITERATURE_LANGUAGES = {
     "PG": {"ru", "pl", "cs", "sr", "bg", "uk", "sl", "hr", "sk", "lt"},
     "PT": {"de", "nl", "af", "da", "no", "nb", "nn", "sv", "is", "fy", "nds", "gsw", "yi"},
 }
+# A estante diz de que literatura o livro é; a classe PQ sozinha não separa o francês do espanhol, por exemplo.
+ENGLISH = {"en", "enm", "ang", "sco", "cy", "ga", "gd"}
+SHELF_LANGUAGES = {
+    "Category: French Literature": {"fr", "oc", "frp"}, "Category: German Literature": {"de", "nds", "gsw"},
+    "Category: Russian Literature": {"ru"}, "Category: British Literature": ENGLISH, "Category: American Literature": ENGLISH,
+}
+# Línguas em que um autor morto antes do ano 1000 pode ser lido no original ("el" é o grego de hoje; o antigo é "grc").
+ANCIENT_LANGUAGES = {"la", "grc", "zh", "he", "sa", "ar", "fa", "ja", "syc", "arc", "pi"}
 TRANSLATION_SIGNS = re.compile(r"translations? into|translated (?:by|from)|traduit|tradu[cçz]|übersetz|tradott|vertaald", re.I)
 
 
@@ -108,11 +116,14 @@ def _doubts(language: str, people: list[PersonInput], subjects: list[tuple[str, 
     if any(p.role == "tradutor" for p in people):
         return []
     for scheme, value in subjects:
-        expected = LITERATURE_LANGUAGES.get(value[:2]) if scheme == "lcc" else None
+        expected = LITERATURE_LANGUAGES.get(value[:2]) if scheme == "lcc" else SHELF_LANGUAGES.get(value)
         if expected and language not in expected:
-            return ["Parece tradução, mas a fonte não informa o tradutor."]
+            return [UNNAMED_TRANSLATOR]
+    authors = [p for p in people if p.role == "autor"]
+    if authors and language not in ANCIENT_LANGUAGES and all(p.death_year is not None and p.death_year < 1000 for p in authors):
+        return [UNNAMED_TRANSLATOR]
     if any(TRANSLATION_SIGNS.search(t) for t in [*extra, *(v for s, v in subjects if s == "lcsh")]):
-        return ["Parece tradução, mas a fonte não informa o tradutor."]
+        return [UNNAMED_TRANSLATOR]
     return []
 
 
