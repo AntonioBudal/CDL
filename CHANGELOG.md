@@ -12,6 +12,11 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+### Corrigido
+
+- A busca da biblioteca encontra livros em outras línguas pelo título em português: "Dom Quixote" acha *Don Quijote*. Vale
+  para os 1.680 livros da lista `library_titles_pt.json`, feita com dados livres (CC0) do Wikidata.
+
 ## [0.14.0-alpha.2] - 2026-12-23
 
 Segunda entrega do roadmap 0.14 ([spec 131](specs/131-coletor-gutenberg/spec.md)).

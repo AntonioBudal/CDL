@@ -292,6 +292,28 @@ def test_similar_and_editions(shelf):
         assert set(similar) == {"G1", "G2"} and "R1" not in similar
 
 
+def test_search_finds_collected_book_by_portuguese_title(shelf, monkeypatch):
+    monkeypatch.setattr(search, "portuguese_titles", lambda: {("gutenberg", "77"): ("O Título Fictício", "Outro Nome")})
+    same_code = shelf.add("Obra Manual")
+    collected = shelf.add("Fictional Title", language="en")
+    with shelf.session() as s:
+        s.get(Work, collected).source, s.get(Work, collected).source_id = "gutenberg", "77"
+        s.get(Work, same_code).source_id = "77"  # mesmo código em outra fonte não recebe o título
+        search.reindex_all(s)
+        s.commit()
+        for query in ("titulo ficticio", "Outro nome", "fictional"):
+            assert titles(search.search(s, search.Filters(q=query))) == {"Fictional Title"}
+        assert s.get(Work, collected).title == "Fictional Title"
+
+
+def test_portuguese_titles_file():
+    table = search.portuguese_titles()
+    assert "Dom Quixote" in table[("gutenberg", "2000")]
+    assert "Guerra e Paz" in table[("gutenberg", "2600")]
+    assert "Frei Luís de Sousa" in table[("gutenberg", "17591")]
+    assert all(code.isdigit() and names and all(n.strip() for n in names) for (_, code), names in table.items())
+
+
 def test_reindex_all_rebuilds_the_same_index(shelf):
     with shelf.session() as s:
         before = titles(search.search(s, search.Filters(q="genealogia")))

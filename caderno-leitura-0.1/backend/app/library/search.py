@@ -1,8 +1,11 @@
 """Busca FTS5, filtros independentes e contagens (spec 130 §4.2)."""
 from __future__ import annotations
 
+import json
 from collections.abc import Iterable
 from dataclasses import dataclass, field, fields
+from functools import lru_cache
+from pathlib import Path
 
 from sqlalchemy import Select, and_, func, literal_column, or_, select, text
 from sqlalchemy.orm import Session, selectinload
@@ -16,6 +19,7 @@ PAGE_SIZE = 24
 FACET_LIMIT = 40
 SORTS = ("relevancia", "recentes", "titulo", "ano")
 MAX_QUERY_TOKENS = 12
+TITLES_FILE = Path(__file__).resolve().parents[1] / "data" / "library_titles_pt.json"
 
 
 @dataclass(frozen=True)
@@ -51,6 +55,17 @@ class SearchResult:
 
 # ---------------------------------------------------------------------------------------------------- índice
 
+@lru_cache(maxsize=1)
+def portuguese_titles() -> dict[tuple[str, str], tuple[str, ...]]:
+    """Títulos em português de livros da fonte, por (fonte, código). Servem só à busca: a ficha não muda."""
+    table: dict[tuple[str, str], tuple[str, ...]] = {}
+    for section, entries in json.loads(TITLES_FILE.read_text(encoding="utf-8")).items():
+        source = section.split("/")[0]
+        for code, names in entries.items():
+            table[source, code] = (*table.get((source, code), ()), *names)
+    return table
+
+
 def index_work(session: Session, work_id: int) -> None:
     """Regrava o livro no índice, na mesma transação. Só livros publicados entram."""
     session.flush()
@@ -68,7 +83,8 @@ def index_work(session: Session, work_id: int) -> None:
     session.execute(
         text("INSERT INTO work_search(rowid, title, people, terms, extra) VALUES (:id, :title, :people, :terms, :extra)"),
         {
-            "id": work_id, "title": normalize(work.title),
+            "id": work_id,
+            "title": normalize(" ".join((work.title, *portuguese_titles().get((work.source, work.source_id or ""), ())))),
             "people": normalize(" ".join(f"{name} {aliases}" for name, aliases in people)),
             "terms": " ".join(labels),
             "extra": normalize(f"{work.subtitle} {work.original_title}"),

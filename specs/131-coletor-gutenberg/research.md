@@ -71,3 +71,13 @@ categoria e tema ou gênero sem ajuda (falta a *Apologia de Sócrates* em grego,
 
 Os dois primeiros não geravam aviso. Agora `layout_alerts` confere cada PDF e manda o livro para conferência se eles
 voltarem.
+
+## 8. Títulos em português na busca
+
+`backend/app/data/library_titles_pt.json` liga o código do livro aos títulos em português, só para a busca; a ficha não muda.
+
+- **Fonte:** Wikidata (CC0), consultado uma vez em 2026-12-23. O autor é ligado pelo código do Gutenberg (P1938) e a obra pelo
+  título igual na língua do livro; o código do próprio livro (P2034) completa. Mais de duas obras possíveis: fica sem título.
+- **Alcance:** 1.675 livros, mais 5 do piloto escritos à mão na seção `gutenberg/manual`.
+- **Limites:** livro novo na fonte depois dessa data não entra sozinho; a fonte tem alguns erros (o 14693 recebeu o nome de
+  outro conto do mesmo autor). Por isso o título não aparece na tela.
