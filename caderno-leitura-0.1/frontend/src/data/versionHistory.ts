@@ -50,10 +50,11 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       'Livros de domínio público e de acesso livre para ler online ou baixar em PDF, sem criar conta',
       'Busca por título, autor e tema, com sinônimos, e filtros por área, época, lugar, gênero e língua',
       'Página em que você parou, zoom e marcadores guardados só no seu navegador',
+      'Coletor que traz livros livres do Projeto Gutenberg em várias línguas, com meta por semana',
     ],
     features: [
       { id: 'F0.14.01', title: 'Biblioteca pública com leitura online e filtros por tema', done: true },
-      { id: 'F0.14.02', title: 'Coletor automático de livros do Projeto Gutenberg', done: false },
+      { id: 'F0.14.02', title: 'Coletor automático de livros do Projeto Gutenberg', done: true },
     ],
   },
   {

@@ -68,3 +68,24 @@ export interface LibrarySummary {
   by_status: Partial<Record<WorkStatus, number>>; files: number; used_bytes: number; max_bytes: number
   free_bytes: number; open_requests: number; missing_files: number[]
 }
+
+// ---------------------------------------------------------------- coletor (spec 131)
+export interface CollectorSettings {
+  weekly_enabled: boolean; auto_publish: boolean; weekly_goal: number; weights: Record<string, number>
+  start_hour: number; end_hour: number; pause_seconds: number; review_quota: number; min_free_memory_mb: number
+}
+export interface CollectorRun {
+  kind: string; started_at: string; finished_at: string | null; running: boolean; outcome: string
+  report: {
+    escolhidos_por_lingua?: Record<string, number>
+    escolhidos?: { codigo: string; titulo: string; autor: string; lingua: string; conferir: boolean }[]
+  }
+}
+export interface CollectorState {
+  settings: CollectorSettings; blocked: boolean; blocked_reason: string; not_before: string | null
+  goals: Record<string, number>; week_published: Record<string, number>; week_stages: Record<string, number>
+  total_stages: Record<string, number>; waiting_approval: number
+  problems: { title: string; stage: string; reason: string }[]
+  last_run: CollectorRun | null; simulation: CollectorRun | null
+}
+export interface SubjectRow { scheme: string; value: string; books: number }

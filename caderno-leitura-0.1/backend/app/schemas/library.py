@@ -6,6 +6,8 @@ from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
+from app.library.collector.settings import CollectorSettings
+
 Language = Annotated[str, StringConstraints(strip_whitespace=True, pattern=r"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})?$")]
 Role = Literal["autor", "tradutor", "organizador", "ilustrador", "prefaciador"]
 TermKind = Literal["categoria", "tema", "epoca", "lugar", "genero"]
@@ -278,3 +280,52 @@ class LibrarySummary(BaseModel):
     free_bytes: int
     open_requests: int
     missing_files: list[int]
+
+
+# ------------------------------------------------------------------------------------------------ coletor (spec 131)
+
+class CollectRunOut(BaseModel):
+    kind: str
+    started_at: datetime
+    finished_at: datetime | None
+    running: bool
+    outcome: str
+    report: dict
+
+
+class CollectProblem(BaseModel):
+    title: str
+    stage: str
+    reason: str
+
+
+class CollectorOut(BaseModel):
+    settings: CollectorSettings
+    blocked: bool
+    blocked_reason: str
+    not_before: datetime | None
+    goals: dict[str, int]
+    week_published: dict[str, int]
+    week_stages: dict[str, int]
+    total_stages: dict[str, int]
+    waiting_approval: int
+    problems: list[CollectProblem]
+    last_run: CollectRunOut | None
+    simulation: CollectRunOut | None
+
+
+class SubjectQueueRow(BaseModel):
+    scheme: str
+    value: str
+    books: int
+
+
+class SubjectDecisionIn(In):
+    scheme: Literal["lcc", "lcsh", "estante"]
+    value: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=300)]
+    term_ids: Annotated[list[Annotated[int, Field(gt=0)]], Field(max_length=10)] = []
+
+
+class SubjectDecisionOut(BaseModel):
+    reclassified: int
+    published: int

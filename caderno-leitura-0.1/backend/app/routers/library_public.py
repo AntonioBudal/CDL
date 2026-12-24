@@ -322,7 +322,11 @@ def about_page(session: PageSession, request: Request) -> Response:
     description = (
         "Como escolhemos livros de domínio público e de acesso livre, de onde eles vêm e como pedir a remoção de um."
     )
-    body = f"<h1>Sobre a biblioteca</h1><p>{description}</p>"
+    robot = (
+        "O LeitorumBot traz livros livres do Project Gutenberg pelo catálogo e pelo espelho que a fonte oferece para isso, "
+        "um pedido por vez, com pelo menos 5 segundos entre dois arquivos. Ele não envia nenhum dado de quem lê."
+    )
+    body = f"<h1>Sobre a biblioteca</h1><p>{description}</p><h2>De onde os livros vêm</h2><p>{robot}</p>"
     return _page(request, pages.PageMeta("/biblioteca/sobre", "Sobre a biblioteca", description, body))
 
 

@@ -8,7 +8,7 @@ import { emptyPerson, emptyWork, parseYear, STATUS_LABELS, workToInput } from '.
 import { fileSize, plural } from '../../../utils/libraryFormat'
 import TermPicker from './TermPicker.vue'
 
-defineProps<{ terms: AdminTerm[] }>()
+const props = defineProps<{ terms: AdminTerm[]; initialStatus?: WorkStatus | '' }>()
 const emit = defineEmits<{ changed: [] }>()
 
 const ROLES: Record<PersonRole, string> = {
@@ -21,7 +21,7 @@ const LICENSES: Record<string, string> = {
 
 const list = ref<AdminWorkRow[]>([])
 const total = ref(0)
-const query = reactive({ estado: '', q: '', pagina: 1 })
+const query = reactive({ estado: props.initialStatus ?? '', q: '', pagina: 1 })
 const current = ref<AdminWork | null>(null)
 const form = ref<WorkInput | null>(null)
 const busy = ref(false)
@@ -99,7 +99,7 @@ function publish() {
 
 function withdraw() {
   const id = current.value!.id
-  void run(() => libraryAdminApi.withdraw(id, withdrawReason.value), 'Livro retirado do ar.').then(() => { withdrawReason.value = '' })
+  void run(() => libraryAdminApi.withdraw(id, withdrawReason.value), 'Livro retirado. O coletor não o traz de volta.').then(() => { withdrawReason.value = '' })
 }
 
 watch(() => query.estado, () => { query.pagina = 1; void loadList() })
@@ -159,7 +159,9 @@ onMounted(loadList)
           {{ current.rights.reasons.join(' ') }}
         </p>
         <p v-if="current.rights_note">Conferido por {{ current.rights_reviewed_by }}: {{ current.rights_note }}</p>
-        <p v-if="current.file">PDF: {{ fileSize(current.file.size) }}, {{ plural(current.file.pages ?? 0, 'página', 'páginas') }}. {{ current.file_warnings }}</p>
+        <p v-if="current.file">PDF: {{ fileSize(current.file.size) }}, {{ plural(current.file.pages ?? 0, 'página', 'páginas') }}. {{ current.file_warnings }}
+          <a :href="libraryAdminApi.fileUrl(current.id)" target="_blank" rel="noopener" class="adlib-link">Abrir o PDF</a>
+        </p>
         <p v-else-if="current.file_missing" class="notice error">O PDF está no catálogo, mas sumiu do HD. Envie de novo.</p>
         <div class="field">
           <label for="adlib-file">{{ current.file ? 'Trocar o PDF' : 'Enviar o PDF' }}</label>
@@ -172,13 +174,13 @@ onMounted(loadList)
           </div>
           <button type="button" class="primary" :disabled="busy || current.rights.status === 'recusado'" @click="publish">Publicar</button>
         </template>
-        <template v-else>
-          <p><RouterLink :to="`/biblioteca/obra/${current.slug}`" class="adlib-link">Ver na biblioteca</RouterLink></p>
+        <template v-if="current.status === 'publicada' || current.status === 'conferencia'">
+          <p v-if="current.status === 'publicada'"><RouterLink :to="`/biblioteca/obra/${current.slug}`" class="adlib-link">Ver na biblioteca</RouterLink></p>
           <div class="field">
-            <label for="adlib-withdraw">Motivo para tirar do ar</label>
+            <label for="adlib-withdraw">{{ current.status === 'publicada' ? 'Motivo para tirar do ar' : 'Motivo para recusar' }}</label>
             <input id="adlib-withdraw" v-model="withdrawReason" type="text" maxlength="500" />
           </div>
-          <button type="button" class="secondary" :disabled="busy || withdrawReason.trim().length < 3" @click="withdraw">Tirar do ar</button>
+          <button type="button" class="secondary" :disabled="busy || withdrawReason.trim().length < 3" @click="withdraw">{{ current.status === 'publicada' ? 'Tirar do ar' : 'Recusar' }}</button>
         </template>
       </div>
 

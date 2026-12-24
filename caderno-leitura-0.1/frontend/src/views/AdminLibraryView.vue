@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { libraryAdminApi } from '../api/publicLibrary'
+import CollectorPanel from '../components/admin/library/CollectorPanel.vue'
 import LibraryRequestsPanel from '../components/admin/library/LibraryRequestsPanel.vue'
 import LibraryTermsPanel from '../components/admin/library/LibraryTermsPanel.vue'
 import LibraryWorksPanel from '../components/admin/library/LibraryWorksPanel.vue'
@@ -10,14 +11,15 @@ import { ApiError, errorMessage } from '../services/api'
 import type { AdminTerm, LibrarySummary } from '../types/publicLibrary'
 import { fileSize, plural } from '../utils/libraryFormat'
 
-type Section = 'livros' | 'termos' | 'pedidos'
+type Section = 'livros' | 'coletor' | 'termos' | 'pedidos'
 const section = ref<Section>('livros')
+const initialStatus = ref<'' | 'conferencia'>('')
 const summary = ref<LibrarySummary | null>(null)
 const terms = ref<AdminTerm[]>([])
 const error = ref('')
 
 const sections = computed<[Section, string][]>(() => [
-  ['livros', 'Livros'], ['termos', 'Vocabulário'],
+  ['livros', 'Livros'], ['coletor', 'Coletor'], ['termos', 'Vocabulário'],
   ['pedidos', summary.value?.open_requests ? `Pedidos (${summary.value.open_requests})` : 'Pedidos'],
 ])
 
@@ -30,6 +32,10 @@ async function load() {
       ? 'A biblioteca está desligada neste servidor. Para ligar, defina LEITORUM_LIBRARY=on e reinicie o serviço.'
       : errorMessage(err)
   }
+}
+function choose(next: Section, status: '' | 'conferencia' = '') {
+  initialStatus.value = status
+  section.value = next
 }
 onMounted(load)
 </script>
@@ -54,10 +60,11 @@ onMounted(load)
       </p>
 
       <div class="adlib-row adlib-sections" role="group" aria-label="Seções">
-        <button v-for="[value, label] in sections" :key="value" type="button" :class="section === value ? 'primary' : 'secondary'" :aria-pressed="section === value" @click="section = value">{{ label }}</button>
+        <button v-for="[value, label] in sections" :key="value" type="button" :class="section === value ? 'primary' : 'secondary'" :aria-pressed="section === value" @click="choose(value)">{{ label }}</button>
       </div>
 
-      <LibraryWorksPanel v-if="section === 'livros'" :terms="terms" @changed="load" />
+      <LibraryWorksPanel v-if="section === 'livros'" :terms="terms" :initial-status="initialStatus" @changed="load" />
+      <CollectorPanel v-else-if="section === 'coletor'" :terms="terms" @changed="load" @review="choose('livros', 'conferencia')" />
       <LibraryTermsPanel v-else-if="section === 'termos'" :terms="terms" @changed="load" />
       <LibraryRequestsPanel v-else @changed="load" />
     </template>

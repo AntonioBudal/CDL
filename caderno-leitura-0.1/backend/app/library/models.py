@@ -234,3 +234,78 @@ class RemovalRequest(LibraryBase):
     outcome_note: Mapped[str] = mapped_column(Text, default="", server_default=text("''"), nullable=False)
 
     work: Mapped[Work] = relationship()
+
+
+# ------------------------------------------------------------------------------------------------ coletor (spec 131)
+
+COLLECT_STAGES = ("candidata", "baixada", "limpa", "convertida", "classificada",
+                  "publicada", "conferencia", "recusada", "falhou")
+
+
+class CollectItem(LibraryBase):
+    """Um livro da fonte. Cada etapa é gravada, para continuar de onde parou; o registro nunca é apagado."""
+
+    __tablename__ = "coleta_item"
+    __table_args__ = (
+        CheckConstraint(_in("stage", COLLECT_STAGES), name="stage_valid"),
+        Index("uq_coleta_item_source_code", "source", "code", unique=True),
+        Index("ix_coleta_item_stage_finished", "stage", "finished_at"),
+        Index("ix_coleta_item_work_id", "work_id"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    source: Mapped[str] = mapped_column(String(40), nullable=False)
+    code: Mapped[str] = mapped_column(String(120), nullable=False)
+    stage: Mapped[str] = mapped_column(
+        String(16), default="candidata", server_default=text("'candidata'"), nullable=False
+    )
+    reason: Mapped[str] = mapped_column(Text, default="", server_default=text("''"), nullable=False)
+    # Dúvidas da limpeza e da ficha, em JSON; só um livro sem nenhuma é publicado sozinho.
+    alerts: Mapped[str] = mapped_column(Text, default="[]", server_default=text("'[]'"), nullable=False)
+    attempts: Mapped[int] = mapped_column(Integer, default=0, server_default=text("0"), nullable=False)
+    next_attempt_at: Mapped[datetime | None] = mapped_column(UTCDateTime(), nullable=True)
+    title: Mapped[str] = mapped_column(Text, nullable=False)
+    language: Mapped[str] = mapped_column(String(12), nullable=False)
+    # A ficha da fonte em JSON, para retomar e reclassificar sem baixar de novo.
+    record: Mapped[str] = mapped_column(Text, nullable=False)
+    work_id: Mapped[int | None] = mapped_column(ForeignKey("works.id", ondelete="SET NULL"), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        UTCDateTime(), default=utc_now, server_default=text("CURRENT_TIMESTAMP"), nullable=False
+    )
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime(), nullable=True)
+
+
+class CollectRun(LibraryBase):
+    __tablename__ = "coleta_execucao"
+    __table_args__ = (Index("ix_coleta_execucao_started_at", "started_at"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    kind: Mapped[str] = mapped_column(String(16), nullable=False)
+    started_at: Mapped[datetime] = mapped_column(
+        UTCDateTime(), default=utc_now, server_default=text("CURRENT_TIMESTAMP"), nullable=False
+    )
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime(), nullable=True)
+    outcome: Mapped[str] = mapped_column(Text, default="", server_default=text("''"), nullable=False)
+    # Relatório em JSON, só com números, códigos e motivos: nunca texto de livro.
+    report: Mapped[str] = mapped_column(Text, default="{}", server_default=text("'{}'"), nullable=False)
+
+
+class CollectSetting(LibraryBase):
+    __tablename__ = "coleta_config"
+
+    key: Mapped[str] = mapped_column(String(40), primary_key=True)
+    value: Mapped[str] = mapped_column(Text, nullable=False)
+
+
+class SubjectMap(LibraryBase):
+    """Decisão do administrador sobre um assunto da fonte; vale antes do arquivo inicial."""
+
+    __tablename__ = "mapa_assunto"
+
+    scheme: Mapped[str] = mapped_column(String(16), primary_key=True)
+    value: Mapped[str] = mapped_column(Text, primary_key=True)
+    # Lista JSON de números de termos; vazia quer dizer "sem importância, não perguntar de novo".
+    term_ids: Mapped[str] = mapped_column(Text, default="[]", server_default=text("'[]'"), nullable=False)
+    updated_at: Mapped[datetime] = mapped_column(
+        UTCDateTime(), default=utc_now, onupdate=utc_now, server_default=text("CURRENT_TIMESTAMP"), nullable=False
+    )

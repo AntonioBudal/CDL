@@ -44,6 +44,7 @@ from app.routers import (
     concepts,
     feeds,
     library_admin,
+    library_collector,
     library_import,
     library_public,
     paraphrase,
@@ -244,6 +245,7 @@ def create_app(*, frontend_dist: Path | None = None) -> FastAPI:
     application.include_router(study_sessions.router, prefix="/api")
     application.include_router(library_public.api_router, prefix="/api")  # spec 130
     application.include_router(library_admin.router, prefix="/api")
+    application.include_router(library_collector.router, prefix="/api")  # spec 131
     application.include_router(seo.router)
     application.include_router(public_studies.page_router)  # F0.12.02: /compartilhado/{id}
     application.state.frontend_dist = frontend_dist if frontend_dist is not None else get_frontend_dist_path()

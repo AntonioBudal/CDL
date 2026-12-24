@@ -35,6 +35,23 @@ function clearProgress() {
     </section>
 
     <section>
+      <h2>De onde os livros vêm</h2>
+      <p>
+        Alguns livros são cadastrados à mão. Os outros vêm do <a href="https://www.gutenberg.org" rel="noopener">Project Gutenberg</a>,
+        trazidos pelo LeitorumBot, o nosso programa coletor. A página de cada livro mostra a fonte, com link.
+      </p>
+      <p>
+        O programa usa só o catálogo e o espelho de arquivos que a fonte oferece para isso. Faz um pedido por vez, espera pelo
+        menos 5 segundos entre dois arquivos e para quando a fonte pede. Ele se identifica como LeitorumBot, com o endereço desta página,
+        e não envia nenhum dado de quem lê.
+      </p>
+      <p>
+        O PDF é montado aqui. O texto do livro não é alterado: saem só a página de abertura e a licença da fonte.
+        O Leitorum não tem ligação com o Project Gutenberg.
+      </p>
+    </section>
+
+    <section>
       <h2>O que fica guardado</h2>
       <p>
         O servidor guarda só o total de downloads de cada livro. Para dividir a conexão entre todos, ele conta os pedidos por

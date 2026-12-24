@@ -6,6 +6,7 @@ from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Path, Query, Request, Response, UploadFile, status
 from sqlalchemy import func, select
+from starlette.responses import FileResponse
 from sqlalchemy.orm import Session, selectinload
 
 from app.dependencies import AdminUser, DatabaseSession
@@ -186,6 +187,18 @@ def upload_file(
         catalog.delete_unused(library, store, sha256)
     _audit(session, request, admin, "biblioteca_arquivo_enviado", obra=work_id)
     return _work_out(_work(library, work_id))
+
+
+@router.get("/obras/{work_id}/arquivo", summary="Abrir o PDF em qualquer estado")
+def read_file(library: LibrarySession, admin: AdminUser, work_id: PositiveId) -> Response:
+    """Para conferir antes de publicar. O endereço público continua negando livro não publicado."""
+    work = _work(library, work_id)
+    path = get_store().path_for(work.files[0].sha256, work.files[0].format) if work.files else None
+    if path is None:
+        raise HTTPException(404, detail="Este livro está sem o PDF.")
+    return FileResponse(path, media_type="application/pdf", headers={
+        "Content-Disposition": f'inline; filename="{work.slug}.pdf"', "Cache-Control": "private, no-store",
+        "X-Robots-Tag": "noindex"})
 
 
 @router.post("/obras/{work_id}/publicar", response_model=AdminWorkOut, summary="Publicar")

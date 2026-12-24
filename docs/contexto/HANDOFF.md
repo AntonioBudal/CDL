@@ -1,6 +1,6 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-12-23, na versão 0.14.0-alpha.1 (spec 130). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
+**Atualizado em:** 2026-12-23, na versão 0.14.0-alpha.2 (specs 130 e 131). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
 **Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
 de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
 Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
@@ -9,13 +9,15 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ## 1. Onde estamos
 
-- **Em 2026-12-23:** versão **`0.14.0-alpha.1`**, roadmap **0.14 "Biblioteca aberta"**, com a
+- **Em 2026-12-23:** versão **`0.14.0-alpha.2`**, roadmap **0.14 "Biblioteca aberta"**, com a
   [spec 130](../../specs/130-biblioteca-publica/spec.md) entregue. **O número 13 não é mais usado** (nem versão, nem alpha,
   nem roadmap). Código em `backend/app/library/`, banco próprio `catalogo.db` com migrações em
-  `backend/migrations_biblioteca/`, telas em `frontend/src/views/library/`. **Desligada por padrão**: para ligar no
-  serviço, instalar o `pypdf` do `requirements.txt` no `.venv`, definir `LEITORUM_LIBRARY=on` e reiniciar (T018, com o
-  usuário). **Próxima:** [spec 131](../../specs/131-coletor-gutenberg/spec.md), coletor do Projeto Gutenberg, já aprovada,
-  com parada no piloto de 20 livros para o usuário conferir.
+  `backend/migrations_biblioteca/`, telas em `frontend/src/views/library/`. Desligada por padrão no código;
+  **ligada no serviço desde 2026-12-23**, com os livros em `D:\Leitorum\biblioteca`. A
+  [spec 131](../../specs/131-coletor-gutenberg/spec.md) (coletor do Projeto Gutenberg, `backend/app/library/collector/`)
+  está implementada, com coleta e publicação automática **desligadas**. **Falta, com o usuário:** conferir os 20 livros do
+  piloto (T013) e ligar a meta semanal com `scripts/agendar-coletor.ps1` (T016). O catálogo do serviço vai à revisão `0002`
+  na primeira execução do coletor: não voltar a um código anterior à spec 131 depois disso.
 - **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as
   entregas depois do fecho de um roadmap sobem o terceiro número. A tela "Evolução das versões" mostra essas
   atualizações e a linha do tempo da leitura de manuscritos (`frontend/src/data/readingHistory.ts`, Leitura 0.1 a

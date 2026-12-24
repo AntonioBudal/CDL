@@ -1,0 +1,4480 @@
+{
+"lcc": {
+"A": [
+"categoria:referencia"
+],
+"AC": [
+"categoria:referencia"
+],
+"AG": [
+"categoria:referencia"
+],
+"AM": [
+"categoria:referencia"
+],
+"AS": [
+"categoria:referencia"
+],
+"AZ": [
+"categoria:referencia"
+],
+"AE": [
+"categoria:enciclopedias",
+"genero:enciclopedia"
+],
+"AP": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"AY": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"B": [
+"categoria:filosofia"
+],
+"BC": [
+"categoria:logica"
+],
+"BD": [
+"categoria:metafisica"
+],
+"BF": [
+"categoria:psicologia-geral"
+],
+"BH": [
+"categoria:estetica"
+],
+"BJ": [
+"categoria:etica"
+],
+"BL": [
+"categoria:historia-religioes"
+],
+"BM": [
+"categoria:judaismo"
+],
+"BP": [
+"categoria:islamismo"
+],
+"BQ": [
+"categoria:religioes-orientais",
+"tema:budismo"
+],
+"BR": [
+"categoria:cristianismo"
+],
+"BT": [
+"categoria:cristianismo"
+],
+"BV": [
+"categoria:cristianismo"
+],
+"BX": [
+"categoria:cristianismo"
+],
+"BS": [
+"categoria:cristianismo",
+"tema:biblia"
+],
+"C": [
+"categoria:historia"
+],
+"CB": [
+"categoria:historia-geral"
+],
+"CC": [
+"categoria:arqueologia"
+],
+"CD": [
+"categoria:historia",
+"tema:arquivos"
+],
+"CE": [
+"categoria:historia"
+],
+"CJ": [
+"categoria:historia",
+"tema:numismatica"
+],
+"CN": [
+"categoria:arqueologia"
+],
+"CR": [
+"categoria:genealogia-familia",
+"tema:heraldica"
+],
+"CS": [
+"categoria:genealogia-familia",
+"tema:genealogia"
+],
+"CT": [
+"categoria:biografias",
+"genero:biografia"
+],
+"D": [
+"categoria:historia-geral"
+],
+"D501": [
+"categoria:historia-militar",
+"tema:primeira-guerra",
+"epoca:seculo-xx"
+],
+"D731": [
+"categoria:historia-militar",
+"tema:guerra",
+"epoca:seculo-xx"
+],
+"DA": [
+"categoria:historia-regional",
+"lugar:reino-unido"
+],
+"DB": [
+"categoria:historia-regional",
+"lugar:austria"
+],
+"DC": [
+"categoria:historia-regional",
+"lugar:franca"
+],
+"DD": [
+"categoria:historia-regional",
+"lugar:alemanha"
+],
+"DE": [
+"categoria:historia-geral",
+"epoca:antiguidade"
+],
+"DF": [
+"categoria:historia-regional",
+"lugar:grecia"
+],
+"DG": [
+"categoria:historia-regional",
+"lugar:italia"
+],
+"DH": [
+"categoria:historia-regional",
+"lugar:europa"
+],
+"DJ": [
+"categoria:historia-regional",
+"lugar:paises-baixos"
+],
+"DK": [
+"categoria:historia-regional",
+"lugar:russia"
+],
+"DL": [
+"categoria:historia-regional",
+"lugar:escandinavia"
+],
+"DP": [
+"categoria:historia-regional",
+"lugar:europa"
+],
+"DJK": [
+"categoria:historia-regional",
+"lugar:europa"
+],
+"DR": [
+"categoria:historia-regional",
+"lugar:europa"
+],
+"DX": [
+"categoria:historia-regional",
+"lugar:europa"
+],
+"DQ": [
+"categoria:historia-regional",
+"lugar:suica"
+],
+"DS": [
+"categoria:historia-regional",
+"lugar:asia"
+],
+"DT": [
+"categoria:historia-regional",
+"lugar:africa"
+],
+"DU": [
+"categoria:historia-regional",
+"lugar:oceania"
+],
+"E": [
+"categoria:historia-regional",
+"lugar:america"
+],
+"E011": [
+"categoria:historia-regional",
+"lugar:america"
+],
+"E151": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E186": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E201": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E300": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E660": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E740": [
+"categoria:historia-regional",
+"lugar:estados-unidos"
+],
+"E456": [
+"categoria:historia-militar",
+"lugar:estados-unidos",
+"tema:guerra-civil-americana",
+"epoca:seculo-xix"
+],
+"F": [
+"categoria:historia-local",
+"lugar:america"
+],
+"F001": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F106": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F206": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F296": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F350.5": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F396": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F476": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F516": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F590.3": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F721": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F786": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F850.5": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F975": [
+"categoria:historia-local",
+"lugar:estados-unidos"
+],
+"F1001": [
+"categoria:historia-regional",
+"lugar:canada"
+],
+"F1201": [
+"categoria:historia-regional",
+"lugar:mexico"
+],
+"F1601": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F1751": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F1861": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F1900": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F1951": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F2001": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F2131": [
+"categoria:historia-regional",
+"lugar:caribe"
+],
+"F2201": [
+"categoria:historia-regional",
+"lugar:america-do-sul"
+],
+"F2251": [
+"categoria:historia-regional",
+"lugar:colombia"
+],
+"F2501": [
+"categoria:historia-regional",
+"lugar:brasil"
+],
+"F2661": [
+"categoria:historia-regional",
+"lugar:paraguai"
+],
+"F2701": [
+"categoria:historia-regional",
+"lugar:uruguai"
+],
+"F2801": [
+"categoria:historia-regional",
+"lugar:argentina"
+],
+"F3051": [
+"categoria:historia-regional",
+"lugar:chile"
+],
+"F3401": [
+"categoria:historia-regional",
+"lugar:peru"
+],
+"G": [
+"categoria:geografia-viagens"
+],
+"GA": [
+"categoria:cartografia"
+],
+"GB": [
+"categoria:geografia"
+],
+"GF": [
+"categoria:geografia"
+],
+"GC": [
+"categoria:geografia"
+],
+"GN": [
+"categoria:antropologia"
+],
+"GR": [
+"categoria:antropologia",
+"tema:folclore"
+],
+"GT": [
+"categoria:costumes"
+],
+"GV": [
+"categoria:jogos-esportes"
+],
+"H": [
+"categoria:sociedade"
+],
+"HA": [
+"categoria:economia"
+],
+"HB": [
+"categoria:economia"
+],
+"HC": [
+"categoria:economia"
+],
+"HD": [
+"categoria:economia"
+],
+"HG": [
+"categoria:economia"
+],
+"HJ": [
+"categoria:economia"
+],
+"HE": [
+"categoria:economia",
+"tema:comercio"
+],
+"HF": [
+"categoria:economia",
+"tema:comercio"
+],
+"HM": [
+"categoria:sociologia"
+],
+"HN": [
+"categoria:sociologia"
+],
+"HT": [
+"categoria:sociologia"
+],
+"HS": [
+"categoria:sociologia"
+],
+"HQ": [
+"categoria:sociologia"
+],
+"HV": [
+"categoria:sociologia"
+],
+"HX": [
+"categoria:politica",
+"tema:socialismo"
+],
+"J": [
+"categoria:politica"
+],
+"JA": [
+"categoria:politica"
+],
+"JC": [
+"categoria:politica"
+],
+"JF": [
+"categoria:politica"
+],
+"JK": [
+"categoria:politica"
+],
+"JL": [
+"categoria:politica"
+],
+"JN": [
+"categoria:politica"
+],
+"JQ": [
+"categoria:politica"
+],
+"JS": [
+"categoria:politica"
+],
+"JV": [
+"categoria:politica"
+],
+"JX": [
+"categoria:politica"
+],
+"JZ": [
+"categoria:politica"
+],
+"K": [
+"categoria:direito"
+],
+"KBM": [
+"categoria:direito"
+],
+"KBR": [
+"categoria:direito"
+],
+"KD": [
+"categoria:direito"
+],
+"KE": [
+"categoria:direito"
+],
+"KF": [
+"categoria:direito"
+],
+"KJ": [
+"categoria:direito"
+],
+"KL": [
+"categoria:direito"
+],
+"KN": [
+"categoria:direito"
+],
+"KP": [
+"categoria:direito"
+],
+"KU": [
+"categoria:direito"
+],
+"KZ": [
+"categoria:direito"
+],
+"L": [
+"categoria:educacao"
+],
+"LA": [
+"categoria:educacao"
+],
+"LB": [
+"categoria:educacao"
+],
+"LC": [
+"categoria:educacao"
+],
+"LD": [
+"categoria:educacao"
+],
+"LE": [
+"categoria:educacao"
+],
+"LF": [
+"categoria:educacao"
+],
+"LT": [
+"categoria:educacao"
+],
+"M": [
+"categoria:musica"
+],
+"ML": [
+"categoria:musica"
+],
+"MT": [
+"categoria:musica"
+],
+"N": [
+"categoria:artes-visuais"
+],
+"NB": [
+"categoria:artes-visuais"
+],
+"NC": [
+"categoria:artes-visuais"
+],
+"ND": [
+"categoria:artes-visuais"
+],
+"NE": [
+"categoria:artes-visuais"
+],
+"NX": [
+"categoria:artes-visuais"
+],
+"NA": [
+"categoria:arquitetura"
+],
+"NK": [
+"categoria:artes-manuais"
+],
+"P": [
+"categoria:linguas"
+],
+"PB": [
+"categoria:linguas"
+],
+"PD": [
+"categoria:linguas"
+],
+"PF": [
+"categoria:linguas"
+],
+"PM": [
+"categoria:linguas"
+],
+"PA": [
+"categoria:literatura",
+"epoca:antiguidade"
+],
+"PC": [
+"categoria:linguas"
+],
+"PE": [
+"categoria:linguas"
+],
+"PG": [
+"categoria:literatura"
+],
+"PH": [
+"categoria:literatura"
+],
+"PJ": [
+"categoria:literatura"
+],
+"PK": [
+"categoria:literatura"
+],
+"PL": [
+"categoria:literatura"
+],
+"PN": [
+"categoria:literatura"
+],
+"PQ": [
+"categoria:literatura"
+],
+"PR": [
+"categoria:literatura"
+],
+"PS": [
+"categoria:literatura"
+],
+"PT": [
+"categoria:literatura"
+],
+"PZ": [
+"categoria:literatura"
+],
+"Q": [
+"categoria:ciencias"
+],
+"QA": [
+"categoria:matematica"
+],
+"QB": [
+"categoria:astronomia"
+],
+"QC": [
+"categoria:fisica"
+],
+"QD": [
+"categoria:quimica"
+],
+"QE": [
+"categoria:geologia"
+],
+"QH": [
+"categoria:biologia"
+],
+"QH301": [
+"categoria:biologia"
+],
+"QR": [
+"categoria:biologia"
+],
+"QK": [
+"categoria:botanica"
+],
+"QL": [
+"categoria:zoologia"
+],
+"QM": [
+"categoria:medicina"
+],
+"QP": [
+"categoria:medicina"
+],
+"R": [
+"categoria:medicina"
+],
+"RB": [
+"categoria:medicina"
+],
+"RC": [
+"categoria:medicina"
+],
+"RD": [
+"categoria:medicina"
+],
+"RE": [
+"categoria:medicina"
+],
+"RF": [
+"categoria:medicina"
+],
+"RG": [
+"categoria:medicina"
+],
+"RJ": [
+"categoria:medicina"
+],
+"RK": [
+"categoria:medicina"
+],
+"RL": [
+"categoria:medicina"
+],
+"RV": [
+"categoria:medicina"
+],
+"RX": [
+"categoria:medicina"
+],
+"RZ": [
+"categoria:medicina"
+],
+"RA": [
+"categoria:higiene"
+],
+"RM": [
+"categoria:farmacia"
+],
+"RS": [
+"categoria:farmacia"
+],
+"RT": [
+"categoria:enfermagem-cuidados"
+],
+"S": [
+"categoria:agricultura"
+],
+"SB": [
+"categoria:agricultura"
+],
+"SD": [
+"categoria:agricultura"
+],
+"SF": [
+"categoria:agricultura"
+],
+"SH": [
+"categoria:jogos-esportes",
+"tema:pesca-caca"
+],
+"SK": [
+"categoria:jogos-esportes",
+"tema:pesca-caca"
+],
+"T": [
+"categoria:engenharia"
+],
+"TA": [
+"categoria:engenharia"
+],
+"TC": [
+"categoria:engenharia"
+],
+"TD": [
+"categoria:engenharia"
+],
+"TE": [
+"categoria:engenharia"
+],
+"TG": [
+"categoria:engenharia"
+],
+"TH": [
+"categoria:engenharia"
+],
+"TJ": [
+"categoria:engenharia"
+],
+"TK": [
+"categoria:engenharia"
+],
+"TN": [
+"categoria:engenharia"
+],
+"TP": [
+"categoria:engenharia"
+],
+"TS": [
+"categoria:engenharia"
+],
+"TF": [
+"categoria:navegacao-transportes",
+"tema:ferrovias"
+],
+"TL": [
+"categoria:navegacao-transportes"
+],
+"TR": [
+"categoria:fotografia-cinema"
+],
+"TT": [
+"categoria:artes-manuais"
+],
+"TX": [
+"categoria:culinaria"
+],
+"U": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UA": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UB": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UC": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UD": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UE": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UF": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UG": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"UH": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"V": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VA": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VB": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VE": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VF": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VG": [
+"categoria:historia-militar",
+"tema:exercito"
+],
+"VK": [
+"categoria:navegacao-transportes"
+],
+"VM": [
+"categoria:navegacao-transportes"
+],
+"Z": [
+"categoria:bibliografia",
+"tema:historia-livro"
+]
+},
+"lcsh": {
+"Fiction": [
+"categoria:literatura"
+],
+"Juvenile fiction": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's stories": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Juvenile literature": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's literature": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Picture books for children": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Juvenile poetry": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's poetry": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Nursery rhymes": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's plays": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Juvenile drama": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Short stories": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, American": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, English": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Finnish": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, French": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Hungarian": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Italian": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, German": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Spanish": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Russian": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Portuguese": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Brazilian": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Dutch": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short stories, Swedish": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Tales": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Humorous stories, American": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Comedies": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Comedy plays": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Tragedies (Drama)": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Tragedies": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Tragicomedy": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"One-act plays": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"English drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"French drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"German drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Italian drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Spanish drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Finnish drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"American drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Norwegian drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Portuguese drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Historical drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"English drama (Comedy)": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Theater": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Swedish drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Danish drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Greek drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Latin drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"English poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"American poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"French poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"German poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Italian poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Finnish poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Canadian poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Portuguese poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Spanish poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Brazilian poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Sonnets": [
+"categoria:poesia",
+"genero:poema"
+],
+"Lyric poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Dutch poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Swedish poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Hungarian poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Latin poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Greek poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Chinese poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Russian poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Ballads, English": [
+"categoria:poesia",
+"genero:poema"
+],
+"Love poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Religious poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Epic poetry": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Epic poetry, Italian": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Epic poetry, Greek": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Epic poetry, Portuguese": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Epic poetry, English": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Epic literature": [
+"categoria:poesia",
+"genero:epopeia"
+],
+"Essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"English essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"American essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"French essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"German essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"Spanish essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"Portuguese essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"Italian essays": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"Correspondence": [
+"categoria:cartas-diarios",
+"genero:cartas"
+],
+"Love-letters": [
+"categoria:cartas-diarios",
+"genero:cartas"
+],
+"Letters": [
+"categoria:cartas-diarios",
+"genero:cartas"
+],
+"Diaries": [
+"categoria:cartas-diarios",
+"genero:diario"
+],
+"Diarists": [
+"categoria:cartas-diarios",
+"genero:diario"
+],
+"Personal narratives": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Personal narratives, Confederate": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Personal narratives, British": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Personal narratives, French": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Personal narratives, German": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Autobiography": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Autobiographies": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Memoirs": [
+"categoria:biografias",
+"genero:memorias"
+],
+"Biography": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Heroes": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Authors, English": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Authors, American": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Authors, French": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Authors, German": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Poets, English": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Novelists, English": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Bio-bibliography": [
+"categoria:bibliografia",
+"genero:catalogo"
+],
+"Bibliography": [
+"categoria:bibliografia",
+"genero:catalogo"
+],
+"Catalogs": [
+"categoria:bibliografia",
+"genero:catalogo"
+],
+"History and criticism": [
+"categoria:critica-literaria"
+],
+"Criticism, interpretation, etc.": [
+"categoria:critica-literaria"
+],
+"Criticism and interpretation": [
+"categoria:critica-literaria"
+],
+"Literature, Modern": [
+"categoria:critica-literaria"
+],
+"Books and reading": [
+"categoria:critica-literaria"
+],
+"Authorship": [
+"categoria:critica-literaria"
+],
+"Criticism": [
+"categoria:critica-literaria"
+],
+"Folklore": [
+"categoria:folclore-contos-populares",
+"tema:folclore"
+],
+"Tales, Medieval": [
+"categoria:folclore-contos-populares",
+"tema:folclore"
+],
+"Legends": [
+"categoria:folclore-contos-populares"
+],
+"Fairy tales": [
+"categoria:folclore-contos-populares",
+"tema:contos-de-fadas"
+],
+"Fairies": [
+"categoria:folclore-contos-populares",
+"tema:contos-de-fadas"
+],
+"Fables": [
+"categoria:folclore-contos-populares",
+"tema:fabulas"
+],
+"Proverbs": [
+"categoria:folclore-contos-populares",
+"tema:proverbios"
+],
+"Maxims": [
+"categoria:folclore-contos-populares",
+"tema:proverbios"
+],
+"Aphorisms and apothegms": [
+"categoria:folclore-contos-populares",
+"tema:proverbios"
+],
+"Arthurian romances": [
+"tema:lendas-arturianas",
+"tema:cavalaria"
+],
+"Arthur, King": [
+"tema:lendas-arturianas",
+"tema:cavalaria"
+],
+"Love stories": [
+"tema:amor"
+],
+"Romance fiction": [
+"tema:amor"
+],
+"Love": [
+"tema:amor"
+],
+"Courtship": [
+"tema:amor"
+],
+"Mate selection": [
+"tema:amor"
+],
+"Man-woman relationships": [
+"tema:amor"
+],
+"Triangles (Interpersonal relations)": [
+"tema:amor"
+],
+"Marriage": [
+"tema:casamento"
+],
+"Married people": [
+"tema:casamento"
+],
+"Married women": [
+"tema:casamento"
+],
+"Husband and wife": [
+"tema:casamento"
+],
+"Adultery": [
+"tema:casamento"
+],
+"Spouses": [
+"tema:casamento"
+],
+"Engagement": [
+"tema:casamento"
+],
+"Families": [
+"tema:familia"
+],
+"Family": [
+"tema:familia"
+],
+"Family life": [
+"tema:familia"
+],
+"Domestic fiction": [
+"tema:familia"
+],
+"Siblings": [
+"tema:familia"
+],
+"Brothers": [
+"tema:familia"
+],
+"Sisters": [
+"tema:familia"
+],
+"Cousins": [
+"tema:familia"
+],
+"Fathers and daughters": [
+"tema:familia"
+],
+"Fathers and sons": [
+"tema:familia"
+],
+"Mothers and daughters": [
+"tema:familia"
+],
+"Mothers and sons": [
+"tema:familia"
+],
+"Parent and child": [
+"tema:familia"
+],
+"Twins": [
+"tema:familia"
+],
+"Aunts": [
+"tema:familia"
+],
+"Uncles": [
+"tema:familia"
+],
+"Widows": [
+"tema:familia"
+],
+"Grandparent and child": [
+"tema:familia"
+],
+"Children": [
+"tema:infancia"
+],
+"Boys": [
+"tema:infancia"
+],
+"Girls": [
+"tema:infancia"
+],
+"Childhood and youth": [
+"tema:infancia"
+],
+"Orphans": [
+"tema:infancia"
+],
+"Child rearing": [
+"tema:infancia"
+],
+"Bildungsromans": [
+"tema:infancia"
+],
+"Schools": [
+"tema:escola"
+],
+"Boarding schools": [
+"tema:escola"
+],
+"Students": [
+"tema:escola"
+],
+"College students": [
+"tema:escola"
+],
+"Teachers": [
+"tema:escola"
+],
+"School stories": [
+"tema:escola"
+],
+"Governesses": [
+"tema:escola"
+],
+"Friendship": [
+"tema:amizade"
+],
+"Male friendship": [
+"tema:amizade"
+],
+"Female friendship": [
+"tema:amizade"
+],
+"Death": [
+"tema:morte-luto"
+],
+"Youth and death": [
+"tema:morte-luto"
+],
+"Grief": [
+"tema:morte-luto"
+],
+"Bereavement": [
+"tema:morte-luto"
+],
+"Suicide": [
+"tema:morte-luto"
+],
+"Mental illness": [
+"tema:loucura"
+],
+"Insanity": [
+"tema:loucura"
+],
+"Women": [
+"tema:mulheres"
+],
+"Young women": [
+"tema:mulheres"
+],
+"Single women": [
+"tema:mulheres"
+],
+"Women in literature": [
+"tema:mulheres"
+],
+"Women's rights": [
+"tema:feminismo",
+"categoria:sociologia"
+],
+"Feminism": [
+"tema:feminismo",
+"categoria:sociologia"
+],
+"Feminists": [
+"tema:feminismo",
+"categoria:sociologia"
+],
+"Suffrage": [
+"tema:sufragio",
+"categoria:politica"
+],
+"Women -- Suffrage": [
+"tema:sufragio",
+"categoria:politica"
+],
+"Adventure stories": [
+"tema:aventura"
+],
+"Adventure and adventurers": [
+"tema:aventura"
+],
+"Treasure troves": [
+"tema:aventura"
+],
+"Voyages, Imaginary": [
+"tema:aventura"
+],
+"Survival": [
+"tema:aventura"
+],
+"Castaways": [
+"tema:aventura"
+],
+"Rescues": [
+"tema:aventura"
+],
+"Dime novels": [
+"tema:aventura"
+],
+"Sea stories": [
+"tema:vida-no-mar"
+],
+"Seafaring life": [
+"tema:vida-no-mar"
+],
+"Sailors": [
+"tema:vida-no-mar"
+],
+"Ship captains": [
+"tema:vida-no-mar"
+],
+"Sailing": [
+"tema:vida-no-mar"
+],
+"Ocean travel": [
+"tema:vida-no-mar"
+],
+"Shipwrecks": [
+"tema:naufragios"
+],
+"Shipwreck survival": [
+"tema:naufragios"
+],
+"Pirates": [
+"tema:pirataria"
+],
+"Buccaneers": [
+"tema:pirataria"
+],
+"Detective and mystery stories": [
+"tema:crime-misterio"
+],
+"Detective and mystery stories, English": [
+"tema:crime-misterio"
+],
+"Detective and mystery stories, American": [
+"tema:crime-misterio"
+],
+"Mystery fiction": [
+"tema:crime-misterio"
+],
+"Mystery and detective stories": [
+"tema:crime-misterio"
+],
+"Murder": [
+"tema:crime-misterio"
+],
+"Private investigators": [
+"tema:crime-misterio"
+],
+"Crime": [
+"tema:crime-misterio"
+],
+"Criminals": [
+"tema:crime-misterio"
+],
+"Theft": [
+"tema:crime-misterio"
+],
+"Investigation": [
+"tema:crime-misterio"
+],
+"Spy stories": [
+"tema:crime-misterio"
+],
+"Holmes, Sherlock": [
+"tema:crime-misterio"
+],
+"Kidnapping": [
+"tema:crime-misterio"
+],
+"Brigands and robbers": [
+"tema:crime-misterio"
+],
+"Outlaws": [
+"tema:crime-misterio"
+],
+"Science fiction": [
+"tema:ficcao-cientifica"
+],
+"Science fiction, American": [
+"tema:ficcao-cientifica"
+],
+"Interplanetary voyages": [
+"tema:viagens-espaciais"
+],
+"Space flight": [
+"tema:viagens-espaciais"
+],
+"Mars (Planet)": [
+"tema:viagens-espaciais"
+],
+"Space ships": [
+"tema:viagens-espaciais"
+],
+"Life on other planets": [
+"tema:viagens-espaciais"
+],
+"Time travel": [
+"tema:viagem-no-tempo"
+],
+"Fantasy fiction": [
+"tema:fantasia"
+],
+"Fantasy literature": [
+"tema:fantasia"
+],
+"Horror tales": [
+"tema:terror"
+],
+"Gothic fiction": [
+"tema:terror"
+],
+"Monsters": [
+"tema:terror"
+],
+"Vampires": [
+"tema:vampiros",
+"tema:terror"
+],
+"Ghost stories": [
+"tema:fantasmas"
+],
+"Ghosts": [
+"tema:fantasmas"
+],
+"Haunted houses": [
+"tema:fantasmas"
+],
+"Paranormal fiction": [
+"tema:fantasmas"
+],
+"Utopias": [
+"tema:utopias"
+],
+"Dystopias": [
+"tema:utopias"
+],
+"Western stories": [
+"tema:faroeste"
+],
+"Cowboys": [
+"tema:faroeste"
+],
+"Ranch life": [
+"tema:faroeste"
+],
+"Humorous stories": [
+"tema:humor"
+],
+"Humor": [
+"tema:humor"
+],
+"American wit and humor": [
+"tema:humor"
+],
+"English wit and humor": [
+"tema:humor"
+],
+"French wit and humor": [
+"tema:humor"
+],
+"Wit and humor": [
+"tema:humor"
+],
+"Anecdotes": [
+"tema:humor"
+],
+"Parodies, imitations, etc.": [
+"tema:humor"
+],
+"Caricatures and cartoons": [
+"tema:humor"
+],
+"English wit and humor, Pictorial": [
+"tema:humor"
+],
+"Satire": [
+"tema:satira"
+],
+"Satire, English": [
+"tema:satira"
+],
+"Satire, Latin": [
+"tema:satira"
+],
+"Satire, French": [
+"tema:satira"
+],
+"Political satire": [
+"tema:satira"
+],
+"Christmas stories": [
+"tema:festas-natal"
+],
+"Christmas": [
+"tema:festas-natal"
+],
+"Historical fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Historical fiction, American": [
+"categoria:romance",
+"genero:romance"
+],
+"Historical fiction, English": [
+"categoria:romance",
+"genero:romance"
+],
+"War stories": [
+"tema:guerra"
+],
+"War": [
+"tema:guerra"
+],
+"Campaigns": [
+"tema:guerra"
+],
+"Regimental histories": [
+"tema:guerra"
+],
+"History, Military": [
+"tema:guerra"
+],
+"Military art and science": [
+"tema:guerra"
+],
+"Strategy": [
+"tema:guerra"
+],
+"Naval operations": [
+"tema:guerra"
+],
+"History, Naval": [
+"tema:guerra"
+],
+"Wars": [
+"tema:guerra"
+],
+"Battles": [
+"tema:guerra"
+],
+"Soldiers": [
+"tema:exercito"
+],
+"Military life": [
+"tema:exercito"
+],
+"Generals": [
+"tema:exercito"
+],
+"United States. Army": [
+"tema:exercito"
+],
+"Great Britain. Army": [
+"tema:exercito"
+],
+"Armies": [
+"tema:exercito"
+],
+"Peace": [
+"tema:paz"
+],
+"Pacifism": [
+"tema:paz"
+],
+"World War, 1914-1918": [
+"tema:primeira-guerra",
+"epoca:seculo-xx"
+],
+"Civil War, 1861-1865": [
+"tema:guerra-civil-americana",
+"epoca:seculo-xix",
+"lugar:estados-unidos"
+],
+"Confederate States of America": [
+"tema:guerra-civil-americana",
+"epoca:seculo-xix",
+"lugar:estados-unidos"
+],
+"Revolution, 1775-1783": [
+"tema:revolucoes",
+"epoca:seculo-xviii"
+],
+"Revolution, 1789-1799": [
+"tema:revolucao-francesa",
+"epoca:seculo-xviii"
+],
+"Revolutions": [
+"tema:revolucoes"
+],
+"Napoleon I, Emperor of the French, 1769-1821": [
+"tema:napoleao",
+"epoca:seculo-xix"
+],
+"Napoleonic Wars, 1800-1815": [
+"tema:napoleao",
+"epoca:seculo-xix"
+],
+"Peninsular War, 1807-1814": [
+"tema:napoleao",
+"epoca:seculo-xix"
+],
+"Consulate and First Empire, 1799-1815": [
+"tema:napoleao",
+"epoca:seculo-xix"
+],
+"Crusades": [
+"tema:cruzadas",
+"epoca:idade-media"
+],
+"Knights and knighthood": [
+"tema:cavalaria"
+],
+"Chivalry": [
+"tema:cavalaria"
+],
+"Inquisition": [
+"tema:inquisicao"
+],
+"Witchcraft": [
+"tema:bruxaria"
+],
+"Magic": [
+"tema:magia"
+],
+"Magicians": [
+"tema:magia"
+],
+"Magic tricks": [
+"tema:magia"
+],
+"Alchemy": [
+"tema:magia"
+],
+"Occultism": [
+"categoria:esoterismo"
+],
+"Theosophy": [
+"categoria:esoterismo"
+],
+"Mysticism": [
+"categoria:esoterismo"
+],
+"Rosicrucians": [
+"categoria:esoterismo"
+],
+"Superstition": [
+"categoria:esoterismo"
+],
+"Astrology": [
+"categoria:esoterismo",
+"tema:astrologia"
+],
+"Spiritualism": [
+"categoria:esoterismo",
+"tema:espiritismo"
+],
+"Freemasonry": [
+"categoria:esoterismo",
+"tema:maconaria"
+],
+"Freemasons": [
+"categoria:esoterismo",
+"tema:maconaria"
+],
+"Dreams": [
+"categoria:psicologia-geral",
+"tema:sonhos"
+],
+"Hypnotism": [
+"categoria:psicologia-geral",
+"tema:hipnose"
+],
+"Mesmerism": [
+"categoria:psicologia-geral",
+"tema:hipnose"
+],
+"Psychoanalysis": [
+"categoria:psicanalise"
+],
+"Psychology": [
+"categoria:psicologia-geral"
+],
+"Criminal psychology": [
+"tema:psicologia-criminal"
+],
+"Genealogy": [
+"categoria:genealogia-familia",
+"tema:genealogia"
+],
+"Heraldry": [
+"categoria:genealogia-familia",
+"tema:heraldica"
+],
+"Flags": [
+"categoria:genealogia-familia",
+"tema:vexilologia"
+],
+"Registers of births, etc.": [
+"categoria:genealogia-familia",
+"tema:registros-paroquiais"
+],
+"Names, Personal": [
+"categoria:genealogia-familia",
+"tema:sobrenomes"
+],
+"Names, Geographical": [
+"tema:toponimia"
+],
+"Names": [
+"tema:toponimia"
+],
+"Nobility": [
+"tema:nobreza"
+],
+"Aristocracy (Social class)": [
+"tema:nobreza"
+],
+"Upper class": [
+"tema:nobreza"
+],
+"Court and courtiers": [
+"tema:nobreza"
+],
+"Courts and courtiers": [
+"tema:nobreza"
+],
+"Kings and rulers": [
+"tema:monarquia"
+],
+"Queens": [
+"tema:monarquia"
+],
+"Princes": [
+"tema:monarquia"
+],
+"Princesses": [
+"tema:monarquia"
+],
+"Monarchy": [
+"tema:monarquia"
+],
+"Emperors": [
+"tema:monarquia"
+],
+"Archives": [
+"tema:arquivos"
+],
+"Sources": [
+"genero:documento"
+],
+"Charters": [
+"genero:documento"
+],
+"French fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"English fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"American fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"German fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Finnish fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Hungarian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Italian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Spanish fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Swedish fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Dutch fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Portuguese fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Brazilian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Russian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Austrian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Norwegian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Danish fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Canadian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Chinese fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Psychological fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Biographical fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Epistolary fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Autobiographical fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Diary fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Picaresque literature": [
+"categoria:romance",
+"genero:romance"
+],
+"Romances": [
+"categoria:romance",
+"genero:romance"
+],
+"Greek fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Catalan fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Belgian fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Swiss fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"Polish fiction": [
+"categoria:romance",
+"genero:romance"
+],
+"English literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"French literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"American literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"Portuguese literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"German literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"Italian literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"Spanish literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"Literature": [
+"categoria:literatura",
+"genero:antologia"
+],
+"Frontier and pioneer life": [
+"tema:faroeste"
+],
+"Gold discoveries": [
+"tema:faroeste"
+],
+"Gold mines and mining": [
+"tema:faroeste"
+],
+"Cats": [
+"tema:natureza"
+],
+"Youth": [
+"tema:infancia"
+],
+"Young men": [
+"tema:infancia"
+],
+"Great Britain. Royal Navy": [
+"tema:guerra",
+"tema:vida-no-mar"
+],
+"United States. Navy": [
+"tema:guerra",
+"tema:vida-no-mar"
+],
+"Commentaries": [
+"categoria:cristianismo",
+"genero:tratado"
+],
+"Doctrines": [
+"categoria:cristianismo",
+"genero:tratado"
+],
+"Controversial literature": [
+"categoria:cristianismo",
+"genero:tratado"
+],
+"Civilization": [
+"categoria:historia-geral"
+],
+"Intellectual life": [
+"categoria:historia-geral"
+],
+"Early works to 1800": [],
+"Translations into English": [],
+"Translations into Finnish": [],
+"Translations into French": [],
+"Translations into German": [],
+"Translations into Spanish": [],
+"Translations into Dutch": [],
+"Translations into Italian": [],
+"Translations into Hungarian": [],
+"Translations into Portuguese": [],
+"Islands": [],
+"Religious aspects": [],
+"Success": [],
+"Texts": [],
+"Revenge": [],
+"Cabinet officers": [],
+"Pictorial works": [],
+"Adaptations": [],
+"Homes and haunts": [],
+"Authors": [],
+"Courage": [],
+"Contemporaries": [],
+"Impostors and imposture": [],
+"Storytelling": [],
+"Diligence": [],
+"Kindness": [],
+"Collections": [],
+"Guardian and ward": [],
+"French": [],
+"Irish authors": [],
+"Miscellanea": [],
+"Relations": [],
+"Origin": [],
+"Religious life": [],
+"Facsimiles": [],
+"Quotations": [],
+"Specimens": [],
+"Outlines, syllabi, etc.": [],
+"Influence": [],
+"Appreciation": [],
+"Immigrants": [
+"tema:imigracao"
+],
+"Emigration and immigration": [
+"tema:imigracao"
+],
+"Colonies": [
+"tema:colonizacao"
+],
+"Colonization": [
+"tema:colonizacao"
+],
+"Colonial period, ca. 1600-1775": [
+"tema:colonizacao"
+],
+"British occupation, 1765-1947": [
+"tema:colonizacao"
+],
+"Discovery and exploration": [
+"tema:descobrimentos"
+],
+"Explorers": [
+"tema:descobrimentos"
+],
+"Discoveries in geography": [
+"tema:descobrimentos"
+],
+"Columbus, Christopher, 1451-1506": [
+"tema:descobrimentos"
+],
+"America -- Discovery and exploration": [
+"tema:descobrimentos"
+],
+"Slavery": [
+"tema:escravidao"
+],
+"Enslaved persons": [
+"tema:escravidao"
+],
+"Slave trade": [
+"tema:escravidao"
+],
+"Fugitive slaves": [
+"tema:escravidao"
+],
+"Slave narratives": [
+"tema:escravidao"
+],
+"Slaves": [
+"tema:escravidao"
+],
+"Antislavery movements": [
+"tema:abolicionismo",
+"tema:escravidao"
+],
+"Abolitionists": [
+"tema:abolicionismo",
+"tema:escravidao"
+],
+"Indians of North America": [
+"tema:povos-indigenas"
+],
+"Indians of South America": [
+"tema:povos-indigenas"
+],
+"Dakota Indians": [
+"tema:povos-indigenas"
+],
+"Indigenous peoples": [
+"tema:povos-indigenas"
+],
+"Indian captivities": [
+"tema:povos-indigenas"
+],
+"Indians": [
+"tema:povos-indigenas"
+],
+"Prisons": [
+"tema:prisoes"
+],
+"Prisoners": [
+"tema:prisoes"
+],
+"Prisoners and prisons": [
+"tema:prisoes"
+],
+"Trials, litigation, etc.": [
+"tema:julgamentos",
+"categoria:direito"
+],
+"Trials (Murder)": [
+"tema:julgamentos",
+"categoria:direito"
+],
+"Trials": [
+"tema:julgamentos",
+"categoria:direito"
+],
+"Law": [
+"categoria:direito"
+],
+"Constitutional law": [
+"categoria:direito",
+"tema:constituicao"
+],
+"Constitutional history": [
+"categoria:direito",
+"tema:constituicao"
+],
+"Constitution": [
+"categoria:direito",
+"tema:constituicao"
+],
+"Foreign relations": [
+"tema:diplomacia"
+],
+"Diplomacy": [
+"tema:diplomacia"
+],
+"Ambassadors": [
+"tema:diplomacia"
+],
+"Politics and government": [
+"categoria:politica"
+],
+"Political science": [
+"categoria:politica"
+],
+"Political fiction": [
+"categoria:politica"
+],
+"Presidents": [
+"categoria:politica"
+],
+"Statesmen": [
+"categoria:politica"
+],
+"Democracy": [
+"categoria:politica"
+],
+"Socialism": [
+"categoria:politica",
+"tema:socialismo"
+],
+"Communism": [
+"categoria:politica",
+"tema:socialismo"
+],
+"Anarchism": [
+"categoria:politica",
+"tema:socialismo"
+],
+"Liberalism": [
+"tema:liberalismo"
+],
+"Nationalism": [
+"tema:nacionalismo"
+],
+"Working class": [
+"tema:trabalho"
+],
+"Labor": [
+"tema:trabalho"
+],
+"Employment": [
+"tema:trabalho"
+],
+"Strikes and lockouts": [
+"tema:trabalho"
+],
+"Household employees": [
+"tema:trabalho"
+],
+"Poor": [
+"tema:pobreza"
+],
+"Poverty": [
+"tema:pobreza"
+],
+"Charity": [
+"tema:pobreza"
+],
+"Commerce": [
+"tema:comercio",
+"categoria:economia"
+],
+"Merchants": [
+"tema:comercio",
+"categoria:economia"
+],
+"Wealth": [
+"tema:dinheiro"
+],
+"Rich people": [
+"tema:dinheiro"
+],
+"Money": [
+"tema:dinheiro"
+],
+"Finance": [
+"tema:dinheiro"
+],
+"Banks and banking": [
+"tema:dinheiro"
+],
+"Inheritance and succession": [
+"tema:dinheiro"
+],
+"Economics": [
+"categoria:economia"
+],
+"Economic conditions": [
+"categoria:economia"
+],
+"Coins": [
+"tema:numismatica"
+],
+"Numismatics": [
+"tema:numismatica"
+],
+"Postage stamps": [
+"tema:filatelia"
+],
+"Stamp collecting": [
+"tema:filatelia"
+],
+"Country life": [
+"tema:vida-rural"
+],
+"Farm life": [
+"tema:vida-rural"
+],
+"Villages": [
+"tema:vida-rural"
+],
+"Plantation life": [
+"tema:vida-rural"
+],
+"Peasants": [
+"tema:vida-rural"
+],
+"Agriculture": [
+"categoria:agricultura",
+"tema:agricultura-historia"
+],
+"City and town life": [
+"tema:vida-urbana"
+],
+"Natural history": [
+"tema:natureza"
+],
+"Nature": [
+"tema:natureza"
+],
+"Outdoor life": [
+"tema:natureza"
+],
+"Outdoor books": [
+"tema:natureza"
+],
+"Camping": [
+"tema:natureza"
+],
+"Animals": [
+"tema:natureza"
+],
+"Forests and forestry": [
+"tema:florestas"
+],
+"Trees": [
+"tema:florestas"
+],
+"Birds": [
+"tema:aves",
+"categoria:zoologia"
+],
+"Ornithology": [
+"tema:aves",
+"categoria:zoologia"
+],
+"Insects": [
+"tema:insetos",
+"categoria:zoologia"
+],
+"Butterflies": [
+"tema:insetos",
+"categoria:zoologia"
+],
+"Bees": [
+"tema:insetos",
+"categoria:zoologia"
+],
+"Ants": [
+"tema:insetos",
+"categoria:zoologia"
+],
+"Dogs": [
+"tema:caes"
+],
+"Horses": [
+"tema:cavalos"
+],
+"Horsemanship": [
+"tema:cavalos"
+],
+"Hunting": [
+"tema:pesca-caca"
+],
+"Fishing": [
+"tema:pesca-caca"
+],
+"Big game hunting": [
+"tema:pesca-caca"
+],
+"Whaling": [
+"tema:pesca-caca"
+],
+"Gardening": [
+"tema:flores-jardins"
+],
+"Flowers": [
+"tema:flores-jardins"
+],
+"Gardens": [
+"tema:flores-jardins"
+],
+"Botany, Medical": [
+"tema:plantas-medicinais"
+],
+"Medicinal plants": [
+"tema:plantas-medicinais"
+],
+"Herbs": [
+"tema:plantas-medicinais"
+],
+"Plants": [
+"categoria:botanica"
+],
+"Botany": [
+"categoria:botanica"
+],
+"Zoology": [
+"categoria:zoologia"
+],
+"Animal behavior": [
+"categoria:zoologia"
+],
+"Mammals": [
+"categoria:zoologia"
+],
+"Reptiles": [
+"categoria:zoologia"
+],
+"Fishes": [
+"categoria:zoologia"
+],
+"Evolution": [
+"categoria:biologia",
+"tema:evolucao"
+],
+"Evolution (Biology)": [
+"categoria:biologia",
+"tema:evolucao"
+],
+"Natural selection": [
+"categoria:biologia",
+"tema:evolucao"
+],
+"Paleontology": [
+"categoria:geologia",
+"tema:fosseis"
+],
+"Fossils": [
+"categoria:geologia",
+"tema:fosseis"
+],
+"Dinosaurs": [
+"categoria:geologia",
+"tema:fosseis"
+],
+"Prehistoric peoples": [
+"tema:pre-historia-humana",
+"epoca:pre-historia"
+],
+"Stone age": [
+"tema:pre-historia-humana",
+"epoca:pre-historia"
+],
+"Human evolution": [
+"tema:pre-historia-humana",
+"epoca:pre-historia"
+],
+"Volcanoes": [
+"categoria:geologia",
+"tema:vulcoes-terremotos"
+],
+"Earthquakes": [
+"categoria:geologia",
+"tema:vulcoes-terremotos"
+],
+"Meteorology": [
+"tema:clima"
+],
+"Weather": [
+"tema:clima"
+],
+"Climate": [
+"tema:clima"
+],
+"Arctic regions": [
+"tema:polos"
+],
+"Antarctica": [
+"tema:polos"
+],
+"Polar regions": [
+"tema:polos"
+],
+"Mountaineering": [
+"tema:montanhas"
+],
+"Mountain life": [
+"tema:montanhas"
+],
+"Mountains": [
+"tema:montanhas"
+],
+"Electricity": [
+"tema:eletricidade"
+],
+"Telegraph": [
+"tema:eletricidade"
+],
+"Electric engineering": [
+"tema:eletricidade"
+],
+"Radio": [
+"tema:eletricidade"
+],
+"Inventions": [
+"tema:invencoes"
+],
+"Inventors": [
+"tema:invencoes"
+],
+"Railroads": [
+"tema:ferrovias"
+],
+"Locomotives": [
+"tema:ferrovias"
+],
+"Aeronautics": [
+"tema:aviacao"
+],
+"Airplanes": [
+"tema:aviacao"
+],
+"Air pilots": [
+"tema:aviacao"
+],
+"Balloons": [
+"tema:aviacao"
+],
+"Plague": [
+"tema:epidemias"
+],
+"Epidemics": [
+"tema:epidemias"
+],
+"Smallpox": [
+"tema:epidemias"
+],
+"Cholera": [
+"tema:epidemias"
+],
+"Hygiene": [
+"categoria:higiene",
+"tema:higiene-historia"
+],
+"Public health": [
+"categoria:higiene",
+"tema:higiene-historia"
+],
+"Health": [
+"categoria:higiene",
+"tema:higiene-historia"
+],
+"Medicine": [
+"categoria:medicina"
+],
+"Diseases": [
+"categoria:medicina"
+],
+"Physicians": [
+"categoria:medicina"
+],
+"Cooking": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Cooking, American": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Cooking, English": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Cooking, French": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Cookbooks": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Food": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Wine and wine making": [
+"tema:vinho-bebidas"
+],
+"Beverages": [
+"tema:vinho-bebidas"
+],
+"Drinking of alcoholic beverages": [
+"tema:vinho-bebidas"
+],
+"Temperance": [
+"tema:vinho-bebidas"
+],
+"Cocktails": [
+"tema:vinho-bebidas"
+],
+"Clothing and dress": [
+"tema:moda-vestuario"
+],
+"Fashion": [
+"tema:moda-vestuario"
+],
+"Costume": [
+"tema:moda-vestuario"
+],
+"Weaving": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Textile fabrics": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Lace and lace making": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Knitting": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Needlework": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Embroidery": [
+"categoria:artes-manuais",
+"tema:tecelagem"
+],
+"Pottery": [
+"categoria:artes-manuais",
+"tema:ceramica"
+],
+"Porcelain": [
+"categoria:artes-manuais",
+"tema:ceramica"
+],
+"Ceramics": [
+"categoria:artes-manuais",
+"tema:ceramica"
+],
+"Printing": [
+"tema:historia-livro"
+],
+"Books": [
+"tema:historia-livro"
+],
+"Book collecting": [
+"tema:historia-livro"
+],
+"Bookbinding": [
+"tema:historia-livro"
+],
+"Songs": [
+"categoria:musica",
+"tema:musica-popular"
+],
+"Folk songs": [
+"categoria:musica",
+"tema:musica-popular"
+],
+"Ballads": [
+"categoria:musica",
+"tema:musica-popular"
+],
+"Opera": [
+"categoria:musica",
+"tema:opera"
+],
+"Operas": [
+"categoria:musica",
+"tema:opera"
+],
+"Librettos": [
+"categoria:musica",
+"tema:opera"
+],
+"Music": [
+"categoria:musica"
+],
+"Musicians": [
+"categoria:musica"
+],
+"Composers": [
+"categoria:musica"
+],
+"Dance": [
+"tema:danca"
+],
+"Dancing": [
+"tema:danca"
+],
+"Ballet": [
+"tema:danca"
+],
+"Circus": [
+"tema:circo-magica"
+],
+"Conjuring": [
+"tema:circo-magica"
+],
+"Chess": [
+"categoria:jogos-esportes",
+"tema:xadrez"
+],
+"Games": [
+"categoria:jogos-esportes",
+"tema:jogos"
+],
+"Card games": [
+"categoria:jogos-esportes",
+"tema:jogos"
+],
+"Amusements": [
+"categoria:jogos-esportes",
+"tema:jogos"
+],
+"Sports": [
+"categoria:jogos-esportes",
+"tema:jogos"
+],
+"Mythology": [
+"categoria:mitologia",
+"tema:mitologia-classica"
+],
+"Mythology, Greek": [
+"categoria:mitologia",
+"tema:mitologia-classica"
+],
+"Mythology, Roman": [
+"categoria:mitologia",
+"tema:mitologia-classica"
+],
+"Mythology, Classical": [
+"categoria:mitologia",
+"tema:mitologia-classica"
+],
+"Mythology, Norse": [
+"categoria:mitologia",
+"tema:mitologia-nordica"
+],
+"Bible": [
+"categoria:cristianismo",
+"tema:biblia"
+],
+"Bible stories": [
+"categoria:cristianismo",
+"tema:biblia"
+],
+"Jesus Christ": [
+"categoria:cristianismo",
+"tema:jesus-cristo"
+],
+"Christian saints": [
+"categoria:cristianismo",
+"tema:santos"
+],
+"Saints": [
+"categoria:cristianismo",
+"tema:santos"
+],
+"Monasticism and religious orders": [
+"categoria:cristianismo",
+"tema:ordens-religiosas"
+],
+"Franciscans": [
+"categoria:cristianismo",
+"tema:ordens-religiosas"
+],
+"Monks": [
+"categoria:cristianismo",
+"tema:ordens-religiosas"
+],
+"Nuns": [
+"categoria:cristianismo",
+"tema:ordens-religiosas"
+],
+"Jesuits": [
+"categoria:cristianismo",
+"tema:jesuitas"
+],
+"Reformation": [
+"categoria:cristianismo",
+"tema:reforma-protestante",
+"epoca:seculo-xvi"
+],
+"Luther, Martin, 1483-1546": [
+"categoria:cristianismo",
+"tema:reforma-protestante",
+"epoca:seculo-xvi"
+],
+"Sermons": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Sermons, English": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Sermons, American": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Prayers": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Prayer": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Meditations": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Devotional literature": [
+"categoria:cristianismo",
+"tema:oracoes-sermoes"
+],
+"Christian life": [
+"categoria:cristianismo"
+],
+"Christianity": [
+"categoria:cristianismo"
+],
+"Church history": [
+"categoria:cristianismo"
+],
+"Catholic Church": [
+"categoria:cristianismo"
+],
+"Church of England": [
+"categoria:cristianismo"
+],
+"Theology": [
+"categoria:cristianismo"
+],
+"Missions": [
+"categoria:cristianismo"
+],
+"Missionaries": [
+"categoria:cristianismo"
+],
+"Clergy": [
+"categoria:cristianismo"
+],
+"Catholics": [
+"categoria:cristianismo"
+],
+"Latter Day Saints": [
+"categoria:cristianismo"
+],
+"Latter Day Saint churches": [
+"categoria:cristianismo"
+],
+"Christian fiction": [
+"categoria:romance"
+],
+"Religious fiction": [
+"categoria:romance"
+],
+"Religion": [
+"categoria:religiao"
+],
+"Free thought": [
+"categoria:religiao"
+],
+"Religion and science": [
+"categoria:religiao"
+],
+"Atheism": [
+"categoria:religiao"
+],
+"Buddhism": [
+"categoria:religioes-orientais",
+"tema:budismo"
+],
+"Hinduism": [
+"categoria:religioes-orientais"
+],
+"Yoga": [
+"categoria:religioes-orientais"
+],
+"Confucianism": [
+"categoria:religioes-orientais"
+],
+"Taoism": [
+"categoria:religioes-orientais"
+],
+"Islam": [
+"categoria:islamismo"
+],
+"Jews": [
+"categoria:judaismo"
+],
+"Judaism": [
+"categoria:judaismo"
+],
+"Philosophy": [
+"categoria:filosofia"
+],
+"Philosophy, Modern": [
+"categoria:filosofia"
+],
+"Philosophy, Ancient": [
+"categoria:filosofia",
+"epoca:antiguidade"
+],
+"Stoics": [
+"categoria:filosofia",
+"tema:estoicismo"
+],
+"Ethics": [
+"categoria:etica"
+],
+"Conduct of life": [
+"categoria:etica"
+],
+"Didactic fiction": [
+"categoria:etica"
+],
+"Aesthetics": [
+"categoria:estetica"
+],
+"Logic": [
+"categoria:logica"
+],
+"Knowledge, Theory of": [
+"categoria:teoria-conhecimento"
+],
+"Education": [
+"categoria:educacao",
+"tema:historia-ensino"
+],
+"Study and teaching": [
+"categoria:educacao",
+"tema:historia-ensino"
+],
+"Etiquette": [
+"categoria:costumes",
+"tema:etiqueta"
+],
+"Home economics": [
+"categoria:costumes",
+"tema:economia-domestica"
+],
+"Social life and customs": [
+"categoria:costumes"
+],
+"Manners and customs": [
+"categoria:costumes"
+],
+"Social conditions": [
+"categoria:sociologia"
+],
+"Sociology": [
+"categoria:sociologia"
+],
+"Social classes": [
+"categoria:sociologia"
+],
+"Social problems": [
+"categoria:sociologia"
+],
+"Social and moral questions": [
+"categoria:sociologia"
+],
+"Prostitution": [
+"categoria:sociologia"
+],
+"Race relations": [
+"categoria:sociologia"
+],
+"Ethnology": [
+"categoria:antropologia"
+],
+"Anthropology": [
+"categoria:antropologia"
+],
+"Antiquities": [
+"categoria:arqueologia"
+],
+"Archaeology": [
+"categoria:arqueologia"
+],
+"Description and travel": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Voyages and travels": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Travel": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Voyages around the world": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Guidebooks": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Geography": [
+"categoria:geografia"
+],
+"Maps": [
+"categoria:cartografia"
+],
+"Cartography": [
+"categoria:cartografia"
+],
+"History": [
+"categoria:historia"
+],
+"Art": [
+"categoria:artes-visuais"
+],
+"Painting": [
+"categoria:artes-visuais"
+],
+"Painters": [
+"categoria:artes-visuais"
+],
+"Artists": [
+"categoria:artes-visuais"
+],
+"Drawing": [
+"categoria:artes-visuais"
+],
+"Sculpture": [
+"categoria:artes-visuais"
+],
+"Engraving": [
+"categoria:artes-visuais"
+],
+"Architecture": [
+"categoria:arquitetura"
+],
+"Cathedrals": [
+"categoria:arquitetura"
+],
+"Photography": [
+"categoria:fotografia-cinema"
+],
+"Motion pictures": [
+"categoria:fotografia-cinema"
+],
+"Science": [
+"categoria:ciencias"
+],
+"Mathematics": [
+"categoria:matematica"
+],
+"Geometry": [
+"categoria:matematica"
+],
+"Algebra": [
+"categoria:matematica"
+],
+"Arithmetic": [
+"categoria:matematica"
+],
+"Mathematical recreations": [
+"categoria:matematica",
+"tema:matematica-recreativa"
+],
+"Astronomy": [
+"categoria:astronomia"
+],
+"Stars": [
+"categoria:astronomia"
+],
+"Physics": [
+"categoria:fisica"
+],
+"Chemistry": [
+"categoria:quimica"
+],
+"Geology": [
+"categoria:geologia"
+],
+"Biology": [
+"categoria:biologia"
+],
+"Engineering": [
+"categoria:engenharia"
+],
+"Mechanical engineering": [
+"categoria:engenharia"
+],
+"English language": [
+"categoria:linguas"
+],
+"French language": [
+"categoria:linguas"
+],
+"Languages": [
+"categoria:linguas"
+],
+"Latin language": [
+"categoria:linguas"
+],
+"German language": [
+"categoria:linguas"
+],
+"Portuguese language": [
+"categoria:linguas"
+],
+"Spanish language": [
+"categoria:linguas"
+],
+"Grammar": [
+"categoria:gramatica",
+"genero:didatico"
+],
+"Readers": [
+"categoria:ensino-linguas",
+"genero:didatico"
+],
+"Dictionaries": [
+"categoria:dicionarios",
+"genero:dicionario"
+],
+"Encyclopedias and dictionaries": [
+"categoria:enciclopedias",
+"genero:enciclopedia"
+],
+"Rhetoric": [
+"categoria:retorica-escrita",
+"genero:discurso"
+],
+"Speeches, addresses, etc.": [
+"categoria:retorica-escrita",
+"genero:discurso"
+],
+"Speeches, addresses, etc., American": [
+"categoria:retorica-escrita",
+"genero:discurso"
+],
+"Speeches, addresses, etc., English": [
+"categoria:retorica-escrita",
+"genero:discurso"
+],
+"Orations": [
+"categoria:retorica-escrita",
+"genero:discurso"
+],
+"Handbooks, manuals, etc.": [
+"genero:manual"
+],
+"Textbooks": [
+"genero:didatico"
+],
+"Periodicals": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"Newspapers": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"Journalism": [
+"categoria:jornalismo"
+],
+"Journalists": [
+"categoria:jornalismo"
+],
+"Naturalism (Literature)": [
+"tema:realismo-naturalismo"
+],
+"Naturalism in literature": [
+"tema:realismo-naturalismo"
+],
+"Realism in literature": [
+"tema:realismo-naturalismo"
+],
+"Romanticism": [
+"tema:romantismo"
+],
+"Middle Ages": [
+"epoca:idade-media"
+],
+"Medieval, 500-1500": [
+"epoca:idade-media"
+],
+"Renaissance": [
+"epoca:renascimento"
+],
+"History, Ancient": [
+"epoca:antiguidade"
+],
+"Classical antiquities": [
+"epoca:antiguidade"
+],
+"Classical literature": [
+"epoca:antiguidade"
+],
+"Greek literature": [
+"epoca:antiguidade"
+],
+"Latin literature": [
+"epoca:antiguidade"
+],
+"332-30 B.C.": [
+"epoca:antiguidade"
+],
+"Victoria, 1837-1901": [
+"epoca:era-vitoriana"
+],
+"Elizabeth, 1558-1603": [
+"epoca:seculo-xvi"
+],
+"To 1500": [
+"epoca:idade-media"
+],
+"To 1400": [
+"epoca:idade-media"
+],
+"To 1485": [
+"epoca:idade-media"
+],
+"Byzantine Empire": [
+"epoca:idade-media"
+],
+"Empire, 30 B.C.-476 A.D.": [
+"epoca:roma-antiga"
+],
+"Republic, 265-30 B.C.": [
+"epoca:roma-antiga"
+],
+"To 332 B.C.": [
+"epoca:antiguidade",
+"tema:egito-antigo"
+],
+"United States": [
+"lugar:estados-unidos"
+],
+"West (U.S.)": [
+"lugar:estados-unidos"
+],
+"Southern States": [
+"lugar:estados-unidos"
+],
+"New England": [
+"lugar:estados-unidos"
+],
+"New York (N.Y.)": [
+"lugar:estados-unidos"
+],
+"New York (State)": [
+"lugar:estados-unidos"
+],
+"California": [
+"lugar:estados-unidos"
+],
+"Massachusetts": [
+"lugar:estados-unidos"
+],
+"Virginia": [
+"lugar:estados-unidos"
+],
+"Pennsylvania": [
+"lugar:estados-unidos"
+],
+"Kentucky": [
+"lugar:estados-unidos"
+],
+"Alaska": [
+"lugar:estados-unidos"
+],
+"Texas": [
+"lugar:estados-unidos"
+],
+"Boston (Mass.)": [
+"lugar:estados-unidos"
+],
+"Chicago (Ill.)": [
+"lugar:estados-unidos"
+],
+"Mississippi River": [
+"lugar:estados-unidos"
+],
+"African Americans": [
+"lugar:estados-unidos"
+],
+"Americans": [
+"lugar:estados-unidos"
+],
+"Hawaii": [
+"lugar:estados-unidos"
+],
+"Florida": [
+"lugar:estados-unidos"
+],
+"Louisiana": [
+"lugar:estados-unidos"
+],
+"Great Britain": [
+"lugar:reino-unido"
+],
+"British": [
+"lugar:reino-unido"
+],
+"England": [
+"lugar:inglaterra"
+],
+"Cornwall (England : County)": [
+"lugar:inglaterra"
+],
+"Yorkshire (England)": [
+"lugar:inglaterra"
+],
+"English": [
+"lugar:inglaterra"
+],
+"London": [
+"lugar:londres"
+],
+"London (England)": [
+"lugar:londres"
+],
+"Scotland": [
+"lugar:escocia"
+],
+"Scottish Borders (Scotland)": [
+"lugar:escocia"
+],
+"Ireland": [
+"lugar:irlanda"
+],
+"Dublin (Ireland)": [
+"lugar:irlanda"
+],
+"Wales": [
+"lugar:reino-unido"
+],
+"France": [
+"lugar:franca"
+],
+"Paris": [
+"lugar:paris"
+],
+"Paris (France)": [
+"lugar:paris"
+],
+"Italy": [
+"lugar:italia"
+],
+"Venice (Italy)": [
+"lugar:italia"
+],
+"Sicily (Italy)": [
+"lugar:italia"
+],
+"Florence (Italy)": [
+"lugar:italia"
+],
+"Naples (Italy)": [
+"lugar:italia"
+],
+"Rome": [
+"lugar:italia",
+"epoca:roma-antiga"
+],
+"Rome (Italy)": [
+"lugar:italia"
+],
+"Germany": [
+"lugar:alemanha"
+],
+"Prussia (Germany)": [
+"lugar:alemanha"
+],
+"Berlin (Germany)": [
+"lugar:alemanha"
+],
+"Spain": [
+"lugar:espanha"
+],
+"Madrid (Spain)": [
+"lugar:espanha"
+],
+"Portugal": [
+"lugar:portugal"
+],
+"Portuguese": [
+"lugar:portugal"
+],
+"Lisbon (Portugal)": [
+"lugar:lisboa"
+],
+"Porto (Portugal)": [
+"lugar:porto"
+],
+"Azores": [
+"lugar:acores-madeira"
+],
+"Madeira Islands": [
+"lugar:acores-madeira"
+],
+"Netherlands": [
+"lugar:paises-baixos"
+],
+"Holland": [
+"lugar:paises-baixos"
+],
+"Belgium": [
+"lugar:belgica"
+],
+"Switzerland": [
+"lugar:suica"
+],
+"Austria": [
+"lugar:austria"
+],
+"Vienna (Austria)": [
+"lugar:austria"
+],
+"Russia": [
+"lugar:russia"
+],
+"Russia (Federation)": [
+"lugar:russia"
+],
+"Soviet Union": [
+"lugar:russia"
+],
+"Poland": [
+"lugar:polonia"
+],
+"Finland": [
+"lugar:finlandia"
+],
+"Norway": [
+"lugar:escandinavia"
+],
+"Sweden": [
+"lugar:escandinavia"
+],
+"Denmark": [
+"lugar:escandinavia"
+],
+"Iceland": [
+"lugar:escandinavia"
+],
+"Scandinavia": [
+"lugar:escandinavia"
+],
+"Greece": [
+"lugar:grecia"
+],
+"Athens (Greece)": [
+"lugar:grecia"
+],
+"Turkey": [
+"lugar:turquia"
+],
+"Istanbul (Turkey)": [
+"lugar:turquia"
+],
+"Europe": [
+"lugar:europa"
+],
+"Hungary": [
+"lugar:europa"
+],
+"Middle East": [
+"lugar:oriente-medio"
+],
+"Palestine": [
+"lugar:oriente-medio"
+],
+"Iran": [
+"lugar:oriente-medio"
+],
+"Syria": [
+"lugar:oriente-medio"
+],
+"Arabian Peninsula": [
+"lugar:oriente-medio"
+],
+"Jerusalem": [
+"lugar:oriente-medio"
+],
+"India": [
+"lugar:india"
+],
+"China": [
+"lugar:china"
+],
+"Japan": [
+"lugar:japao"
+],
+"Asia": [
+"lugar:asia"
+],
+"Philippines": [
+"lugar:asia"
+],
+"Indonesia": [
+"lugar:asia"
+],
+"Egypt": [
+"lugar:egito"
+],
+"South Africa": [
+"lugar:africa-do-sul"
+],
+"Africa": [
+"lugar:africa"
+],
+"Africa, West": [
+"lugar:africa"
+],
+"Africa, North": [
+"lugar:africa"
+],
+"Africa, Central": [
+"lugar:africa"
+],
+"Africa, East": [
+"lugar:africa"
+],
+"Algeria": [
+"lugar:africa"
+],
+"Morocco": [
+"lugar:africa"
+],
+"Sudan": [
+"lugar:africa"
+],
+"Ethiopia": [
+"lugar:africa"
+],
+"Sahara": [
+"lugar:africa"
+],
+"Angola": [
+"lugar:angola"
+],
+"Mozambique": [
+"lugar:mocambique"
+],
+"Cabo Verde": [
+"lugar:cabo-verde"
+],
+"Cape Verde": [
+"lugar:cabo-verde"
+],
+"Australia": [
+"lugar:australia"
+],
+"New Zealand": [
+"lugar:nova-zelandia"
+],
+"Oceania": [
+"lugar:oceania"
+],
+"America": [
+"lugar:america"
+],
+"Latin America": [
+"lugar:america"
+],
+"North America": [
+"lugar:america-do-norte"
+],
+"South America": [
+"lugar:america-do-sul"
+],
+"Canada": [
+"lugar:canada"
+],
+"Northwest, Canadian": [
+"lugar:canada"
+],
+"Ontario": [
+"lugar:canada"
+],
+"Newfoundland and Labrador": [
+"lugar:canada"
+],
+"Canada, Northern": [
+"lugar:canada"
+],
+"Québec (Province)": [
+"lugar:canada"
+],
+"Mexico": [
+"lugar:mexico"
+],
+"Cuba": [
+"lugar:caribe"
+],
+"West Indies": [
+"lugar:caribe"
+],
+"Caribbean Area": [
+"lugar:caribe"
+],
+"Haiti": [
+"lugar:caribe"
+],
+"Jamaica": [
+"lugar:caribe"
+],
+"Brazil": [
+"lugar:brasil"
+],
+"Rio de Janeiro (Brazil)": [
+"lugar:rio-de-janeiro"
+],
+"São Paulo (Brazil : State)": [
+"lugar:sao-paulo"
+],
+"São Paulo (Brazil)": [
+"lugar:sao-paulo"
+],
+"Minas Gerais (Brazil)": [
+"lugar:minas-gerais"
+],
+"Bahia (Brazil : State)": [
+"lugar:bahia"
+],
+"Pernambuco (Brazil)": [
+"lugar:pernambuco"
+],
+"Amazon River": [
+"lugar:amazonia"
+],
+"Amazon River Region": [
+"lugar:amazonia"
+],
+"Amazon River Valley": [
+"lugar:amazonia"
+],
+"Argentina": [
+"lugar:argentina"
+],
+"Chile": [
+"lugar:chile"
+],
+"Peru": [
+"lugar:peru"
+],
+"Paraguay": [
+"lugar:paraguai"
+],
+"Uruguay": [
+"lugar:uruguai"
+],
+"Colombia": [
+"lugar:colombia"
+],
+"Problems, exercises, etc.": [
+"genero:didatico"
+]
+},
+"estante": {
+"Category: Novels": [
+"categoria:romance",
+"genero:romance"
+],
+"Category: Adventure": [
+"tema:aventura"
+],
+"Adventure": [
+"tema:aventura"
+],
+"Category: Biographies": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Biographies": [
+"categoria:biografias",
+"genero:biografia"
+],
+"IT Biografie": [
+"categoria:biografias",
+"genero:biografia"
+],
+"PT Biografia": [
+"categoria:biografias",
+"genero:biografia"
+],
+"Category: Historical Novels": [],
+"Historical Fiction": [],
+"IT Romanzi storici": [
+"categoria:romance",
+"genero:romance"
+],
+"Category: History - Modern (1750+)": [
+"categoria:historia-geral",
+"epoca:idade-contemporanea"
+],
+"Category: History - American": [
+"categoria:historia-regional"
+],
+"Category: History - European": [
+"categoria:historia-regional"
+],
+"Category: History - British": [
+"categoria:historia-regional"
+],
+"Category: History - Other": [
+"categoria:historia"
+],
+"FR Histoire": [
+"categoria:historia"
+],
+"IT Storia": [
+"categoria:historia"
+],
+"PT História": [
+"categoria:historia"
+],
+"Category: History - Ancient": [
+"categoria:historia",
+"epoca:antiguidade"
+],
+"Classical Antiquity": [
+"categoria:historia",
+"epoca:antiguidade"
+],
+"Category: History - Medieval/Middle Ages": [
+"categoria:historia",
+"epoca:idade-media"
+],
+"Category: History - Early Modern (c. 1450-1750)": [
+"categoria:historia",
+"epoca:idade-moderna"
+],
+"Category: History - Warfare": [
+"categoria:historia-militar",
+"tema:guerra"
+],
+"Category: History - Religious": [
+"categoria:historia-religioes"
+],
+"Category: History - Royalty": [
+"categoria:historia",
+"tema:monarquia"
+],
+"Category: History - Schools & Universities": [
+"categoria:educacao",
+"tema:historia-ensino"
+],
+"Category: Essays, Letters & Speeches": [
+"categoria:literatura",
+"genero:ensaio"
+],
+"Category: Children & Young Adult Reading": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's Fiction": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's Literature": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"FR Jeunesse": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"IT Letteratura per ragazzi": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"PT Infantil e Juvenil": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"DE Kinderbuch": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Children's Picture Books": [
+"categoria:literatura-infantil",
+"genero:livro-infantil"
+],
+"Category: Poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"Poetry": [
+"categoria:poesia",
+"genero:poema"
+],
+"DE Lyrik": [
+"categoria:poesia",
+"genero:poema"
+],
+"FR Poésie": [
+"categoria:poesia",
+"genero:poema"
+],
+"PT Poesia": [
+"categoria:poesia",
+"genero:poema"
+],
+"IT Poesia": [
+"categoria:poesia",
+"genero:poema"
+],
+"Category: Religion/Spirituality": [
+"categoria:religiao"
+],
+"Category: Travel Writing": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Travel": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"FR Voyages et pays": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"IT Viaggi": [
+"categoria:viagens",
+"genero:relato-viagem"
+],
+"Category: Humour": [
+"tema:humor"
+],
+"Humor": [
+"tema:humor"
+],
+"FR Humour": [
+"tema:humor"
+],
+"IT Umorismo": [
+"tema:humor"
+],
+"Category: Philosophy & Ethics": [
+"categoria:filosofia"
+],
+"Philosophy": [
+"categoria:filosofia"
+],
+"IT Filosofia": [
+"categoria:filosofia"
+],
+"Category: Short Stories": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Short Stories": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"FR Nouvelles": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"IT Racconti": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"PT Contos": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"FR Contes": [
+"categoria:contos-cronicas",
+"genero:conto"
+],
+"Category: Romance": [
+"tema:amor"
+],
+"Romantic Fiction": [
+"tema:amor"
+],
+"Category: Plays/Films/Dramas": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Plays": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"DE Drama": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"FR Théâtre": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"IT Teatro in prosa": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"IT Teatro in versi": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"PT Teatro": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"One Act Plays": [
+"categoria:teatro",
+"genero:peca-teatral"
+],
+"Category: Mythology, Legends & Folklore": [
+"tema:folclore"
+],
+"Folklore": [
+"tema:folclore"
+],
+"IT Folklore": [
+"tema:folclore"
+],
+"Category: Archaeology & Anthropology": [
+"categoria:antropologia"
+],
+"Anthropology": [
+"categoria:antropologia"
+],
+"Category: Crime, Thrillers and Mystery": [
+"tema:crime-misterio"
+],
+"Detective Fiction": [
+"tema:crime-misterio"
+],
+"Crime Fiction": [
+"tema:crime-misterio"
+],
+"Mystery Fiction": [
+"tema:crime-misterio"
+],
+"Category: Art": [
+"categoria:artes-visuais"
+],
+"Art": [
+"categoria:artes-visuais"
+],
+"FR Beaux-Arts": [
+"categoria:artes-visuais"
+],
+"FR Peinture": [
+"categoria:artes-visuais"
+],
+"PT Arte": [
+"categoria:artes-visuais"
+],
+"Masterpieces in Colour": [
+"categoria:artes-visuais"
+],
+"Category: Nature/Gardening/Animals": [
+"tema:natureza"
+],
+"Category: How To ...": [
+"genero:manual"
+],
+"Category: Politics": [
+"categoria:politica"
+],
+"Politics": [
+"categoria:politica"
+],
+"FR Politique": [
+"categoria:politica"
+],
+"PT Política e Sociedade": [
+"categoria:politica"
+],
+"IT Scienze politiche": [
+"categoria:politica"
+],
+"Category: Science - Biology": [
+"categoria:biologia"
+],
+"Biology": [
+"categoria:biologia"
+],
+"Category: Science - Physics": [
+"categoria:fisica"
+],
+"Physics": [
+"categoria:fisica"
+],
+"Category: Science - Chemistry/Biochemistry": [
+"categoria:quimica"
+],
+"Chemistry": [
+"categoria:quimica"
+],
+"Category: Science - Earth/Agricultural/Farming": [
+"categoria:ciencias"
+],
+"FR Sciences et Techniques": [
+"categoria:ciencias"
+],
+"PT Ciência e Técnica": [
+"categoria:ciencias"
+],
+"Fantasy": [
+"tema:fantasia"
+],
+"Science Fiction": [
+"tema:ficcao-cientifica"
+],
+"FR Science fiction": [
+"tema:ficcao-cientifica"
+],
+"Precursors of Science Fiction": [
+"tema:ficcao-cientifica"
+],
+"Category: Teaching & Education": [
+"categoria:educacao"
+],
+"FR Education et Enseignement": [
+"categoria:educacao"
+],
+"Education": [
+"categoria:educacao"
+],
+"Category: Health & Medicine": [
+"categoria:medicina"
+],
+"Medicine": [
+"categoria:medicina"
+],
+"Category: Sociology": [
+"categoria:sociologia"
+],
+"Sociology": [
+"categoria:sociologia"
+],
+"FR Peuples et Sociétés": [
+"categoria:sociologia"
+],
+"Category: Engineering & Technology": [
+"categoria:engenharia"
+],
+"Technology": [
+"categoria:engenharia"
+],
+"Category: Psychiatry/Psychology": [
+"categoria:psicologia-geral"
+],
+"Psychology": [
+"categoria:psicologia-geral"
+],
+"Category: Music": [
+"categoria:musica"
+],
+"Music": [
+"categoria:musica"
+],
+"FR Musique": [
+"categoria:musica"
+],
+"IT Musica": [
+"categoria:musica"
+],
+"Category: Language & Communication": [
+"categoria:linguas"
+],
+"FR Langues": [
+"categoria:linguas"
+],
+"Esperanto": [
+"categoria:linguas"
+],
+"Category: Law & Criminology": [
+"categoria:direito"
+],
+"FR Droit et Justice": [
+"categoria:direito"
+],
+"Category: Architecture": [
+"categoria:arquitetura"
+],
+"Architecture": [
+"categoria:arquitetura"
+],
+"Category: Sports/Hobbies": [
+"categoria:jogos-esportes"
+],
+"Category: Encyclopedias/Dictionaries/Reference": [
+"categoria:referencia"
+],
+"Category: Economics": [
+"categoria:economia"
+],
+"Category: Business/Management": [
+"categoria:economia"
+],
+"Category: Cooking & Drinking": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Cookbooks and Cooking": [
+"categoria:culinaria",
+"tema:alimentacao"
+],
+"Category: Journalism/Media/Writing": [
+"categoria:jornalismo"
+],
+"Category: Mathematics": [
+"categoria:matematica"
+],
+"Mathematics": [
+"categoria:matematica"
+],
+"Category: Fashion": [
+"tema:moda-vestuario"
+],
+"Category: Gender & Sexuality Studies": [
+"tema:mulheres"
+],
+"FR Femmes": [
+"tema:mulheres"
+],
+"Category: Parenthood & Family Relations": [
+"tema:familia"
+],
+"Category: British Literature": [
+"categoria:literatura"
+],
+"Category: American Literature": [
+"categoria:literatura"
+],
+"Category: French Literature": [
+"categoria:literatura"
+],
+"Category: German Literature": [
+"categoria:literatura"
+],
+"Category: Russian Literature": [
+"categoria:literatura"
+],
+"Category: Classics of Literature": [
+"categoria:literatura"
+],
+"Category: Literature - Other": [
+"categoria:literatura"
+],
+"FR Littérature": [
+"categoria:literatura"
+],
+"DE Prosa": [
+"categoria:literatura"
+],
+"IT Letteratura": [
+"categoria:literatura"
+],
+"IT Narrativa varia": [
+"categoria:literatura"
+],
+"IT Romanzi": [
+"categoria:romance",
+"genero:romance"
+],
+"PT Romance": [
+"categoria:romance",
+"genero:romance"
+],
+"FR Biographie, Mémoires, Journal intime, Correspondance": [
+"categoria:biografias",
+"genero:memorias"
+],
+"FR Philosophie, Religion et Morale": [
+"categoria:filosofia"
+],
+"FR Chroniques": [
+"categoria:contos-cronicas",
+"genero:cronica"
+],
+"Opera": [],
+"Gothic Fiction": [
+"tema:terror"
+],
+"Horror": [
+"tema:terror"
+],
+"Western": [
+"tema:faroeste"
+],
+"School Stories": [
+"tema:escola"
+],
+"Pirates, Buccaneers, Corsairs, etc.": [
+"tema:pirataria"
+],
+"Witchcraft": [
+"tema:bruxaria"
+],
+"Arthurian Legends": [
+"tema:lendas-arturianas"
+],
+"Bibliomania": [
+"tema:historia-livro"
+],
+"Slavery": [
+"tema:escravidao"
+],
+"Suffrage": [
+"tema:sufragio"
+],
+"US Civil War": [
+"tema:guerra-civil-americana"
+],
+"World War I": [
+"tema:primeira-guerra"
+],
+"FR La Première Guerre Mondiale, 1914-1918": [
+"tema:primeira-guerra"
+],
+"Astronomy": [
+"categoria:astronomia"
+],
+"Botany": [
+"categoria:botanica"
+],
+"IT Botanica": [
+"categoria:botanica"
+],
+"Buddhism": [
+"tema:budismo"
+],
+"Christianity": [
+"categoria:cristianismo"
+],
+"PT Navegações e Explorações": [
+"categoria:historia",
+"tema:descobrimentos"
+],
+"PT Periódicos": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"Category: Journals": [
+"categoria:periodicos",
+"genero:periodico"
+],
+"PT Língua Portuguesa": [
+"categoria:linguas"
+]
+}
+}

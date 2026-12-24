@@ -15,3 +15,5 @@ requests>=2.28.0
 cryptography==50.0.1
 # Biblioteca pública (spec 130): validação e contagem de páginas dos PDFs.
 pypdf==7.4.2
+# Capas, ISBN e coletor da biblioteca (spec 131). Antes só constava no arquivo de desenvolvimento.
+httpx==0.28.1

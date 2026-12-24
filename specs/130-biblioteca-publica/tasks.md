@@ -43,4 +43,4 @@ Cada tarefa de código começa pelos testes que falham.
 - [x] T017 Versão `0.14.0-alpha.1` (nunca 0.13): `VERSION`, `package.json`, linha do tempo, `CHANGELOG`, `HISTORICO-ROADMAPS`, HANDOFF e RETOMADA; um commit
   (`feature — biblioteca pública com leitura online e filtros por tema`); levar ao `main`; build no checkout principal.
   Sem push.
-- [ ] T018 Com o usuário: ligar `LEITORUM_LIBRARY=on`, reiniciar o serviço e publicar o primeiro livro real.
+- [x] T018 Com o usuário: ligar `LEITORUM_LIBRARY=on`, reiniciar o serviço e publicar o primeiro livro real.

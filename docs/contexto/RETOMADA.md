@@ -2154,4 +2154,22 @@ Spec aprovada com as recomendações Q1 a Q5:
 - **Testes:** `test_library_*` (4 arquivos) e vizinhos: 213 passaram, 1 pulado; carga com 20 mil obras com p95 de 340 ms na
   primeira medição (meta 500); `npm test` 844/844; build ok. O `pytest` completo **não** rodou nesta feature. Navegador em 320, 375,
   768 e 1366 px. Os 401 de visitante no console (`/api/preferences`, `/api/auth/me`, `/api/sync/changes`) já existiam.
-- **Falta (T018, com o usuário):** instalar `pypdf` no `.venv` do serviço, ligar a variável, reiniciar e publicar o primeiro livro.
+- **Ligada no serviço em 2026-12-23** (T018), com autorização do usuário: `pypdf` no `.venv`, `LEITORUM_LIBRARY=on` e livros em
+  `D:\Leitorum\biblioteca`.
+
+## F0.14.02 — Coletor do Project Gutenberg (2026-12-23)
+
+- **Spec, plano, tarefas e medições:** `specs/131-coletor-gutenberg/` (`research.md` tem os números). Versão `0.14.0-alpha.2`.
+  Migração `0002` só no `catalogo.db`; o coletor nunca abre o `caderno.db`.
+- **Código** em `backend/app/library/collector/`, em processo separado: `python -m app.library.collector`. Etapas gravadas no
+  banco, então uma interrupção continua de onde parou. Uma trava impede duas coletas juntas.
+- **Fonte:** catálogo RDF uma vez por semana e pacotes HTML do espelho oficial, um pedido por vez com pausa de 5 s. 403 desliga a
+  fonte até o administrador religar.
+- **Direitos:** a mesma regra da spec 130. Alerta de prefácio, organização ou ilustração sem nome leva o livro à conferência.
+  Conteúdo marcado como adulto é recusado.
+- **PDF** feito pelo Edge do sistema, com `layout_alerts` conferindo letra encolhida e palavras cortadas.
+- **Configuração inicial:** coleta e publicação automática desligadas; meta de 100 por semana (30 em português).
+- **Testes:** `test_feature_131_*` 161, `test_library_*` 105 e `npm test` 849; build ok. O teste de carga da spec 130 passou
+  de 500 ms em duas rodadas com a máquina ocupada; comparado ao `main` em rodadas alternadas, os tempos são equivalentes
+  (306 e 376 ms contra 322 e 309 ms). O `pytest` completo **não** rodou nesta feature. Navegador em 375, 1024 e 1366 px.
+- **Falta, com o usuário:** conferir os 20 livros do piloto (T013); agendar e ligar a meta semanal (T016).

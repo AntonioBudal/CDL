@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session, selectinload
 
 from app.db.types import utc_now
 from app.library.models import (
+    CollectItem,
     Contribution,
     LibraryFile,
     Person,
@@ -166,7 +167,7 @@ def update_work(session: Session, work: Work, data: WorkInput) -> Work:
     if before != after:
         work.rights_note, work.rights_reviewed_by, work.rights_reviewed_at = "", "", None
     if work.status == "publicada":
-        reasons = _pending(work)
+        reasons = pending(work)
         if after.status != LIVRE and not work.rights_note:
             reasons = [*reasons, *after.reasons]
         if reasons:
@@ -209,7 +210,7 @@ def delete_unused(session: Session, store: FileStore, sha256: str) -> None:
         store.delete(sha256, "pdf")
 
 
-def _pending(work: Work) -> list[str]:
+def pending(work: Work) -> list[str]:
     reasons = []
     if not work.files:
         reasons.append("Falta o arquivo PDF.")
@@ -218,11 +219,17 @@ def _pending(work: Work) -> list[str]:
     return reasons
 
 
+def _sync_collected(session: Session, work: Work, stage: str) -> None:
+    """A decisão do administrador também vale para o registro do coletor (spec 131)."""
+    session.execute(update(CollectItem).where(CollectItem.work_id == work.id)
+                    .values(stage=stage, reason=work.status_reason))
+
+
 def publish(session: Session, work: Work, *, reviewer: str = "", justification: str = "") -> Work:
     """Publica se os direitos estiverem livres. Na dúvida, exige justificativa escrita do administrador."""
     work = get_work(session, work.id)
-    if pending := _pending(work):
-        raise CatalogError("O livro ainda não pode ser publicado.", tuple(pending))
+    if missing := pending(work):
+        raise CatalogError("O livro ainda não pode ser publicado.", tuple(missing))
     rights = current_rights(work)
     doubts = list(rights.reasons) + [f.warnings for f in work.files if f.warnings]
     justification = " ".join(justification.split())
@@ -237,6 +244,7 @@ def publish(session: Session, work: Work, *, reviewer: str = "", justification: 
     work.rights_basis = rights.basis or "conferencia_manual"
     work.status, work.status_reason = "publicada", ""
     work.published_at = work.published_at or utc_now()
+    _sync_collected(session, work, "publicada")
     index_work(session, work.id)
     return get_work(session, work.id)
 
@@ -244,6 +252,7 @@ def publish(session: Session, work: Work, *, reviewer: str = "", justification: 
 def withdraw(session: Session, work: Work, reason: str) -> Work:
     """Tira do ar. O registro fica, para o coletor nunca trazer o livro de volta."""
     work.status, work.status_reason = "retirada", " ".join(reason.split())
+    _sync_collected(session, work, "recusada")
     index_work(session, work.id)
     return work
 

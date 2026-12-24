@@ -12,6 +12,24 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.2] - 2026-12-23
+
+Segunda entrega do roadmap 0.14 ([spec 131](specs/131-coletor-gutenberg/spec.md)).
+
+### Adicionado
+
+- Coletor de livros do Project Gutenberg: escolhe pela meta semanal e pelo peso de cada língua, baixa do espelho oficial
+  com pausa entre pedidos, confere os direitos e monta um PDF próprio com capa, sumário e página de crédito.
+- Seção "Coletor" na administração da biblioteca: andamento, metas, simulação da semana, livros em conferência com o PDF à
+  mão e fila de assuntos sem correspondência.
+- `scripts/agendar-coletor.ps1` cria, mostra e remove a tarefa do Windows. Coleta e publicação automática vêm desligadas.
+
+### Alterado
+
+- `httpx` passa a constar nas dependências de produção: já era usado para capas e ISBN, mas só estava nas de
+  desenvolvimento.
+- A página "Sobre a biblioteca" explica o coletor.
+
 ## [0.14.0-alpha.1] - 2026-12-23
 
 Abre o roadmap 0.14, "Biblioteca aberta". A numeração pula o 0.13, por decisão do usuário

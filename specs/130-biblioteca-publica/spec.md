@@ -5,7 +5,7 @@
 **Created**: 2026-12-23
 
 **Status**: Aprovada pelo usuário em 2026-12-23, com o acréscimo da leitura sem login (FR-018). Entregue em
-2026-12-23 na `0.14.0-alpha.1`; falta ligar no serviço com o usuário (T018).
+2026-12-23 na `0.14.0-alpha.1` e ligada no serviço no mesmo dia, com autorização do usuário (T018).
 
 **Input**: pedidos do usuário em 2026-12-23:
 - "transformar o nosso site em um repositório de downloads de pdfs de livros [...] com domínio aberto, onde as

@@ -4,8 +4,8 @@
 
 **Created**: 2026-12-23
 
-**Status**: Aprovada pelo usuário em 2026-12-23. Não iniciada. Depende da
-[spec 130](../130-biblioteca-publica/spec.md).
+**Status**: Aprovada pelo usuário em 2026-12-23. Implementada na `0.14.0-alpha.2`; faltam a conferência do piloto
+(T013) e a meta semanal (T016), com o usuário. Depende da [spec 130](../130-biblioteca-publica/spec.md).
 
 **Input**: pedido do usuário em 2026-12-23: "podemos fazer uma meta semanal, e desenvolver um webscraping de pdf com
 acesso liberado, aí ele poderia ir atualizando o catálogo aos poucos respeitando os limites de cada site de

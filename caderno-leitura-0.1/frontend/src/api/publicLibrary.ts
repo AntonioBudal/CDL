@@ -1,8 +1,8 @@
 /** Biblioteca pública (spec 130): nenhuma chamada pública depende de conta. */
 import { request } from '../services/api.ts'
 import type {
-  AdminTerm, AdminTermInput, AdminWork, AdminWorkRow, LibraryHome, LibraryState, LibrarySummary, RemovalReason,
-  RemovalRequest, TermDetail, TermKind, WorkDetail, WorkInput, WorkList,
+  AdminTerm, AdminTermInput, AdminWork, AdminWorkRow, CollectorSettings, CollectorState, LibraryHome, LibraryState, LibrarySummary,
+  RemovalReason, RemovalRequest, SubjectRow, TermDetail, TermKind, WorkDetail, WorkInput, WorkList,
 } from '../types/publicLibrary.ts'
 
 const send = (method: string, body?: unknown): RequestInit =>
@@ -46,5 +46,13 @@ export const libraryAdminApi = {
   requests: (closed: boolean) => request<RemovalRequest[]>(`${ADMIN}/pedidos?encerrados=${closed}`),
   closeRequest: (id: number, outcome: string, note: string) =>
     request<RemovalRequest>(`${ADMIN}/pedidos/${id}/encerrar`, send('POST', { outcome, note })),
+  fileUrl: (id: number) => `/api${ADMIN}/obras/${id}/arquivo`,
+  collector: () => request<CollectorState>(`${ADMIN}/coletor`),
+  saveCollector: (payload: CollectorSettings) => request<CollectorState>(`${ADMIN}/coletor/configuracao`, send('PUT', payload)),
+  unblockCollector: () => request<CollectorState>(`${ADMIN}/coletor/religar`, send('POST')),
+  simulateCollector: () => request<{ detail: string }>(`${ADMIN}/coletor/simular`, send('POST')),
+  subjects: () => request<SubjectRow[]>(`${ADMIN}/coletor/assuntos`),
+  decideSubject: ({ scheme, value, term_ids }: { scheme: string; value: string; term_ids: number[] }) =>
+    request<{ reclassified: number; published: number }>(`${ADMIN}/coletor/assuntos`, send('POST', { scheme, value, term_ids })),
   fileListUrl: `/api${ADMIN}/lista-de-arquivos.csv`,
 }
