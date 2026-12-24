@@ -15,7 +15,7 @@ Caderno de Leitura (CDL). Visão geral no [README](README.md); como trabalhar no
 
 ## 3. Estado do Projeto
 - **Fonte do estado vivo:** [docs/contexto/HANDOFF.md](docs/contexto/HANDOFF.md). Leia-o antes de mexer em código. Histórico de todos os roadmaps: [docs/HISTORICO-ROADMAPS.md](docs/HISTORICO-ROADMAPS.md); versões: [CHANGELOG.md](CHANGELOG.md).
-- Em 2026-12-23: versão `0.14.0-alpha.3`, Roadmap 0.14 "Biblioteca aberta" em andamento (specs 130, 131 e 134). O número 13 não é usado em versões nem roadmaps. Os roadmaps 0.13 a 0.16 do leitor de manuscritos (numeração antiga) estão só planejados, no `document-intelligence/`.
+- Em 2026-12-23: versão `0.14.0-alpha.4`, Roadmap 0.14 "Biblioteca aberta" em andamento (specs 130, 131, 134 e 135). O número 13 não é usado em versões nem roadmaps. Os roadmaps 0.13 a 0.16 do leitor de manuscritos (numeração antiga) estão só planejados, no `document-intelligence/`.
 - As linhas "NÃO INICIADA" dos documentos `ROADMAP-0.x.md` e de `docs/arquivo/` são do planejamento original e não descrevem o estado atual.
 - **REGRA DE ESTADO:** a presença de patches, rascunhos, código preliminar ou arquivos de contexto NÃO altera o status de nenhuma feature. Nenhuma feature é marcada como iniciada ou concluída sem o ciclo Spec Kit aprovado pelo usuário.
 

@@ -5,16 +5,20 @@ import { publicLibraryApi } from '../../api/publicLibrary'
 import PdfPages, { type OutlineEntry } from '../../components/public-library/PdfPages.vue'
 import Drawer from '../../components/ui/Drawer.vue'
 import EmptyState from '../../components/ui/EmptyState.vue'
+import ReaderDisplay from '../../components/public-library/ReaderDisplay.vue'
 import ErrorNoticeCard from '../../components/ui/ErrorNoticeCard.vue'
 import Icon from '../../components/ui/Icon.vue'
 import { useReadingProgress } from '../../composables/useReadingProgress'
+import { useReaderSettings } from '../../composables/useReaderSettings'
 import { updateSeoMeta } from '../../composables/useSeoMeta'
 import { ApiError, errorMessage } from '../../services/api'
 import type { WorkDetail } from '../../types/publicLibrary'
 import { workIdFromSlug } from '../../utils/libraryFormat'
+import { isRtl, SPREAD_MIN_WIDTH, type FitMode } from '../../utils/readerLayout'
 
 const route = useRoute()
 const progress = useReadingProgress()
+const { settings, update } = useReaderSettings()
 const pdf = useTemplateRef('pdf')
 const work = ref<WorkDetail | null>(null)
 const missing = ref(false)
@@ -27,6 +31,9 @@ const zoom = ref(0)
 const scale = ref(1)
 const outline = ref<OutlineEntry[]>([])
 const panelOpen = ref(false)
+const displayOpen = ref(false)
+const wideEnough = typeof window === 'undefined' ? null : window.matchMedia(`(min-width: ${SPREAD_MIN_WIDTH}px)`)
+const canSpread = ref(wideEnough?.matches ?? false)
 const isFull = ref(false)
 const canFull = typeof document !== 'undefined' && document.fullscreenEnabled === true
 let startPage = 1
@@ -111,6 +118,12 @@ function setZoom(factor: number) {
   saveSoon()
 }
 
+function setMode(mode: FitMode) {
+  zoom.value = 0
+  update({ mode })
+  saveSoon()
+}
+
 function toggleMark() {
   saveNow()
   if (work.value) progress.toggleMark(work.value.id, page.value)
@@ -120,6 +133,11 @@ function jump(action: () => void) {
   panelOpen.value = false
   action()
   // Depois que a gaveta devolve o foco ao botão, ele volta para o texto.
+  setTimeout(() => pdf.value?.focus(), 0)
+}
+
+function closeDisplay() {
+  displayOpen.value = false
   setTimeout(() => pdf.value?.focus(), 0)
 }
 
@@ -134,9 +152,15 @@ async function toggleFull() {
 
 function onKey(event: KeyboardEvent) {
   const typing = event.target instanceof Element && event.target.closest('input, select, textarea') !== null
-  if (panelOpen.value || event.ctrlKey || event.metaKey || event.altKey || typing) return
-  if (event.key === 'ArrowRight') pdf.value?.goTo(page.value + 1)
-  else if (event.key === 'ArrowLeft') pdf.value?.goTo(page.value - 1)
+  if (panelOpen.value || displayOpen.value || event.ctrlKey || event.metaKey || event.altKey || typing) return
+  const onControl = event.target instanceof Element && event.target.closest('button, a') !== null
+  if (event.key === ' ' && onControl) return // espaço aciona o botão em foco
+  const ahead = isRtl(work.value?.language) ? -1 : 1
+  if (event.key === 'ArrowRight') pdf.value?.turnPage(ahead)
+  else if (event.key === 'ArrowLeft') pdf.value?.turnPage(ahead === 1 ? -1 : 1)
+  else if (event.key === ' ') pdf.value?.turnScreen(event.shiftKey ? -1 : 1)
+  else if (event.key === 'PageDown') pdf.value?.turnScreen(1)
+  else if (event.key === 'PageUp') pdf.value?.turnScreen(-1)
   else if (event.key === '+' || event.key === '=') setZoom(1.2)
   else if (event.key === '-') setZoom(1 / 1.2)
   else if (event.key === '0') setZoom(0)
@@ -145,12 +169,14 @@ function onKey(event: KeyboardEvent) {
 }
 
 const onFull = () => { isFull.value = document.fullscreenElement !== null }
+const onWidth = () => { canSpread.value = wideEnough?.matches ?? false }
 const onHide = () => { if (saving) saveNow() }
 
 onMounted(() => {
   void load()
   window.addEventListener('keydown', onKey)
   window.addEventListener('pagehide', onHide)
+  wideEnough?.addEventListener('change', onWidth)
   document.addEventListener('visibilitychange', onHide)
   document.addEventListener('fullscreenchange', onFull)
 })
@@ -159,6 +185,7 @@ onBeforeUnmount(() => {
   onHide()
   window.removeEventListener('keydown', onKey)
   window.removeEventListener('pagehide', onHide)
+  wideEnough?.removeEventListener('change', onWidth)
   document.removeEventListener('visibilitychange', onHide)
   document.removeEventListener('fullscreenchange', onFull)
   if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined)
@@ -190,23 +217,26 @@ onBeforeUnmount(() => {
       <p v-if="loading" class="publib-reader-loading" role="status">Abrindo o livro…</p>
       <PdfPages
         :key="attempt" ref="pdf" :url="work.file.url" :start-page="startPage" :zoom="zoom" :label="`Páginas de ${work.title}`"
+        :mode="settings.mode" :crop="settings.crop" :tap="settings.tap" :rtl="isRtl(work.language)"
         @loaded="onLoaded" @page="onPage" @scale="scale = $event" @outline="outline = $event" @failed="onFailed"
       />
       <div class="publib-reader-bar" role="toolbar" aria-label="Navegação do livro">
-        <button type="button" class="quiet publib-tool" aria-label="Página anterior" :disabled="page <= 1" @click="pdf?.goTo(page - 1)"><Icon name="chevron-left" /></button>
+        <button type="button" class="quiet publib-tool" aria-label="Página anterior" :disabled="page <= 1" @click="pdf?.turnPage(-1)"><Icon name="chevron-left" /></button>
         <form class="publib-goto" @submit.prevent="goTyped">
           <label for="publib-page-number" class="visually-hidden">Ir para a página</label>
           <input id="publib-page-number" v-model="typed" type="text" inputmode="numeric" autocomplete="off" maxlength="5" @focus="($event.target as HTMLInputElement).select()" @blur="goTyped" />
           <span class="publib-total">de {{ pages || '…' }}</span>
         </form>
-        <button type="button" class="quiet publib-tool" aria-label="Próxima página" :disabled="page >= pages" @click="pdf?.goTo(page + 1)"><Icon name="chevron-right" /></button>
+        <button type="button" class="quiet publib-tool" aria-label="Próxima página" :disabled="page >= pages" @click="pdf?.turnPage(1)"><Icon name="chevron-right" /></button>
         <span class="publib-bar-gap" />
         <button type="button" class="quiet publib-tool" aria-label="Diminuir" :disabled="!pages" @click="setZoom(1 / 1.2)"><Icon name="minus" /></button>
-        <button type="button" class="quiet publib-tool publib-fit" :aria-pressed="zoom === 0" aria-label="Ajustar à largura" :disabled="!pages" @click="setZoom(0)">{{ Math.round(scale * 100) }}%</button>
+        <button type="button" class="quiet publib-tool publib-fit" :aria-label="`Exibição, ${Math.round(scale * 100)}%`" aria-haspopup="dialog" :disabled="!pages" @click="displayOpen = true">{{ Math.round(scale * 100) }}%</button>
         <button type="button" class="quiet publib-tool" aria-label="Aumentar" :disabled="!pages" @click="setZoom(1.2)"><Icon name="plus" /></button>
       </div>
     </template>
     <p v-else class="publib-reader-loading" role="status">Abrindo o livro…</p>
+
+    <ReaderDisplay :open="displayOpen" :settings="settings" :zoom="zoom" :can-spread="canSpread" @close="closeDisplay" @mode="setMode" @change="update" />
 
     <Drawer :open="panelOpen" title="Sumário e marcadores" width="380px" @close="panelOpen = false">
       <h3 class="publib-panel-heading">Marcadores</h3>

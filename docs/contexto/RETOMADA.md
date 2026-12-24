@@ -2187,3 +2187,13 @@ Spec aprovada com as recomendações Q1 a Q5:
   do `main`. O `pytest` completo **não** rodou nesta feature. Navegador em 375 e 1366 px.
 - **Falta, com o usuário (T011):** build no checkout principal, reiniciar o serviço e refazer os PDFs do piloto, com cópia do
   `catalogo.db` antes.
+
+## F0.14.04 — Leitor: margens, modos e avanço por tela (2026-12-23)
+
+- **Spec, plano, tarefas e medições:** `specs/135-leitor-ajuste-de-pagina/`. Versão `0.14.0-alpha.4`. Só frontend, sem migração.
+- **Código:** `frontend/src/utils/readerLayout.ts` (contas puras), `composables/useReaderSettings.ts` (`leitorum_leitor` no
+  navegador), `components/public-library/PdfPages.vue` (linhas, recorte e medida) e `ReaderDisplay.vue` (painel "Exibição").
+- **Como o corte funciona:** mede até 5 páginas depois que a primeira aparece, com `intent: 'print'` (sem isso o pdf.js espera
+  os quadros da tela, e a medida levava até 11 s com o navegador ocupado). Página com conteúdo fora da área aparece inteira.
+- **Testes:** `feature-135` 15, `npm test` completo e build ok. O `pytest` completo **não** rodou desde a spec 130: rodar no
+  fecho das 5 features, junto com a 136.

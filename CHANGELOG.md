@@ -12,6 +12,19 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.4] - 2026-12-23
+
+Quarta entrega do roadmap 0.14 ([spec 135](specs/135-leitor-ajuste-de-pagina/spec.md)).
+
+### Adicionado
+
+- O leitor da biblioteca esconde as margens vazias, e o texto fica maior no celular. Página com figura ou nota na margem
+  aparece inteira. Dá para desligar, e o PDF baixado não muda.
+- Três modos de página: largura, página inteira e duas páginas (em telas de 900 px ou mais, com a capa sozinha e a ordem
+  invertida nas línguas lidas da direita para a esquerda).
+- Avanço por tela com espaço, Page Down ou um toque na parte de baixo da página; Shift+espaço, Page Up ou o alto voltam.
+- Painel "Exibição", aberto pela porcentagem. As escolhas ficam só no navegador.
+
 ## [0.14.0-alpha.3] - 2026-12-23
 
 Terceira entrega do roadmap 0.14 ([spec 134](specs/134-capas-classicas/spec.md)).

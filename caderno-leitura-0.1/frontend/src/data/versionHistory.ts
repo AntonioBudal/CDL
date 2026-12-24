@@ -52,11 +52,13 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       'Página em que você parou, zoom e marcadores guardados só no seu navegador',
       'Coletor que traz livros livres do Projeto Gutenberg em várias línguas, com meta por semana',
       'Capas clássicas desenhadas com os dados de cada livro, com cor e ornamento próprios de cada área',
+      'Leitor que esconde as margens vazias, com página inteira, duas páginas e avanço por tela',
     ],
     features: [
       { id: 'F0.14.01', title: 'Biblioteca pública com leitura online e filtros por tema', done: true },
       { id: 'F0.14.02', title: 'Coletor automático de livros do Projeto Gutenberg', done: true },
       { id: 'F0.14.03', title: 'Capas clássicas geradas pelos dados de cada livro', done: true },
+      { id: 'F0.14.04', title: 'Leitor com corte de margens, página inteira e duas páginas', done: true },
     ],
   },
   {
