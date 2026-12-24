@@ -12,6 +12,15 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.6] - 2026-12-23
+
+Sexta entrega do roadmap 0.14 ([spec 137](specs/137-levar-para-estudos/spec.md)).
+
+### Adicionado
+
+- Quem está logado leva um livro da biblioteca para os estudos com um clique: título, subtítulo, autores, capa, categoria e, quando
+  a biblioteca souber, o ano. Se o livro já estiver no acervo, o botão o abre. Ler e baixar continuam sem login.
+
 ## [0.14.0-alpha.5] - 2026-12-23
 
 Quinta entrega do roadmap 0.14 ([spec 136](specs/136-modo-leitura/spec.md)).

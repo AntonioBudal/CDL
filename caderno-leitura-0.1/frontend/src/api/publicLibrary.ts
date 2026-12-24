@@ -22,6 +22,12 @@ export const publicLibraryApi = {
     request<{ detail: string }>('/biblioteca/pedidos-de-remocao', send('POST', payload)),
 }
 
+/** Só com sessão (spec 137): copia o livro para o acervo da pessoa. */
+export const libraryStudyApi = {
+  find: (workId: number) => request<{ book_id: number | null }>(`/books/from-library/${workId}`),
+  take: (workId: number) => request<{ book_id: number; created: boolean; cover_copied: boolean }>(`/books/from-library/${workId}`, send('POST')),
+}
+
 const ADMIN = '/admin/biblioteca'
 
 export const libraryAdminApi = {

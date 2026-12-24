@@ -2212,3 +2212,17 @@ Spec aprovada com as recomendações Q1 a Q5:
   dividida e passou rodando sozinho. Rodar esse teste sem outras suítes ao lado.
 - **No ar em 2026-12-23**, com autorização do usuário: serviço reiniciado e texto dos 17 livros publicados já preparado.
 - **Falta, com o usuário (T010):** conferir cinco livros.
+
+## F0.14.06 — Levar um livro da biblioteca para os estudos (2026-12-23)
+
+- **Spec curta:** `specs/137-levar-para-estudos/`. Versão `0.14.0-alpha.6`. Sem migração.
+- **Código:** `backend/app/services/library_to_study.py` (tabela área → categoria, livro igual, cópia da capa para o cofre),
+  `backend/app/routers/library_study.py` (`GET` e `POST /api/books/from-library/{id}`, com conta) e
+  `frontend/src/components/public-library/StudyThisBook.vue`. As rotas públicas da biblioteca seguem sem abrir o acervo.
+- **Conferência:** os 20 livros do piloto, num acervo fictício, chegaram com autor, capa e categoria; pedir de novo não duplica,
+  também em grego, russo e chinês. Área nova no vocabulário exige uma decisão na tabela (há teste).
+- **Suítes completas:** próximo fecho no fim de mais quatro features.
+- **No ar:** serviço reiniciado em 2026-12-24 às 11:17, com autorização; `/api/health` responde `0.14.0-alpha.6`, e a rota nova
+  responde 401 sem login. A primeira subida saiu com código 1 em menos de 1,5 s e o NSSM subiu de novo sozinho; a causa provável é
+  a porta 8000 ainda ocupada pelo processo antigo (sem log que confirme).
+- **Falta, com o usuário (T005):** levar um livro com a conta própria.

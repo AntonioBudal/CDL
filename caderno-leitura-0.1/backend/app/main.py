@@ -47,6 +47,7 @@ from app.routers import (
     library_collector,
     library_import,
     library_public,
+    library_study,
     paraphrase,
     public_studies,
     reading_circles,
@@ -207,6 +208,7 @@ def create_app(*, frontend_dist: Path | None = None) -> FastAPI:
     application.include_router(backups.router, prefix="/api")
     application.include_router(categories.router, prefix="/api")
     application.include_router(library_import.router, prefix="/api")  # F0.12.03 (antes de books)
+    application.include_router(library_study.router, prefix="/api")  # spec 137 (antes de books)
     application.include_router(books.router, prefix="/api")
     application.include_router(chapters.router, prefix="/api")
     application.include_router(inbox.router, prefix="/api")

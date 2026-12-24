@@ -3,6 +3,7 @@ import { computed, ref, watch, watchEffect } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { publicLibraryApi } from '../../api/publicLibrary'
 import PublicWorkGrid from '../../components/public-library/PublicWorkGrid.vue'
+import StudyThisBook from '../../components/public-library/StudyThisBook.vue'
 import WorkCover from '../../components/public-library/WorkCover.vue'
 import RemovalRequestForm from '../../components/public-library/RemovalRequestForm.vue'
 import EmptyState from '../../components/ui/EmptyState.vue'
@@ -106,6 +107,7 @@ watchEffect(() => {
             <a :href="`${work.file.url}?baixar=1`" class="button secondary" download>
               <Icon name="download" :size="18" /> <span>Baixar PDF ({{ fileSize(work.file.size) }})</span>
             </a>
+            <StudyThisBook :work-id="work.id" />
           </div>
           <p v-else class="notice" role="status">O arquivo deste livro está indisponível no momento.</p>
 

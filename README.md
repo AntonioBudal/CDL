@@ -9,9 +9,9 @@ O nome antigo era **Caderno de Leitura** (CDL), e é por isso que a pasta da apl
 
 ## Estado
 
-* **Versão:** `0.14.0-alpha.5` (fonte única: [`caderno-leitura-0.1/VERSION`](caderno-leitura-0.1/VERSION)).
+* **Versão:** `0.14.0-alpha.6` (fonte única: [`caderno-leitura-0.1/VERSION`](caderno-leitura-0.1/VERSION)).
 * **Último roadmap fechado:** 0.12, "Comunidade, ecossistema e versões", em 2026-11-16.
-* **Roadmap em andamento:** 0.14, "Biblioteca aberta" (specs 130, 131, 134, 135 e 136). O número 0.13 foi pulado.
+* **Roadmap em andamento:** 0.14, "Biblioteca aberta" (specs 130, 131, 134, 135, 136 e 137). O número 0.13 foi pulado.
 * **Leitor de manuscritos:** planejado à parte, com a numeração antiga 0.13 a 0.16, no [`document-intelligence/`](document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md).
 
 Onde acompanhar:
