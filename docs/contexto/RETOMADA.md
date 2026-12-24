@@ -2226,3 +2226,17 @@ Spec aprovada com as recomendações Q1 a Q5:
   responde 401 sem login. A primeira subida saiu com código 1 em menos de 1,5 s e o NSSM subiu de novo sozinho; a causa provável é
   a porta 8000 ainda ocupada pelo processo antigo (sem log que confirme).
 - **Falta, com o usuário (T005):** levar um livro com a conta própria.
+
+## Coleta semanal da biblioteca ligada (2026-12-24)
+
+- **Autorização:** o usuário conferiu os cinco livros do modo leitura e mandou ligar (T013 e T016 da spec 131, T010 da 136).
+- **Ligado:** `weekly_enabled` e `auto_publish` no `catalogo.db`, por comando; por isso a mudança não aparece na auditoria do
+  site. Meta de 100 por semana, das 2h às 6h, pausa de 5 s, até 5 duvidosos por semana. Cópia de antes:
+  `D:\Leitorum\backups\biblioteca-pre-coleta-20261224-142115.db`.
+- **Tarefa do Windows:** "Leitorum - coletor da biblioteca", na conta do usuário, com a sessão aberta ou não. Testada nessa conta:
+  gerou um PDF fictício pelo Edge, alcançou a fonte e, fora do horário, saiu sem baixar nada. O computador precisa estar ligado
+  às 2h; uma noite perdida não é reposta, mas a meta continua na noite seguinte.
+- **Correção antes de ligar:** tradução sem tradutor na ficha agora espera conferência (seção 9 do `research.md` da 131).
+- **Simulação da semana:** 80 livros livres (os 17 do piloto contam na meta) e 5 para conferir.
+- **Para parar:** Administrar biblioteca > Coletor, desmarcar "Coletar livros toda semana"; ou `scripts/agendar-coletor.ps1 -Remover`.
+- **Próximo passo:** olhar o resultado da primeira noite. A spec 132, já aprovada, começa depois de duas semanas de coleta.

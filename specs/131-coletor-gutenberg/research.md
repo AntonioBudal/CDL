@@ -82,7 +82,7 @@ voltarem.
 - **Limites:** livro novo na fonte depois dessa data não entra sozinho; a fonte tem alguns erros (o 14693 recebeu o nome de
   outro conto do mesmo autor). Por isso o título não aparece na tela.
 
-## Traduções sem tradutor na ficha (2026-12-24)
+## 9. Traduções sem tradutor na ficha (2026-12-24)
 
 Achado na simulação antes de ligar a coleta: *Fiebre de amor* (Fromentin, em espanhol) e *Meditations* (Marco Aurélio, em inglês)
 passavam por livres, porque a classe PQ junta quatro línguas e a classe B não diz a origem. Três sinais novos, todos levando à

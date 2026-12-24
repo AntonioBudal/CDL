@@ -12,4 +12,4 @@
 - [x] T008 Testes novos e vizinhos, `npm run build`, navegador em 320, 375, 768 e 1366 px, teclado e três fundos.
 - [x] T009 Versão (próximo `alpha` livre da 0.14), linha do tempo, `CHANGELOG`, HANDOFF e RETOMADA; um commit
   (`feature — modo leitura com texto que se ajusta à tela`); `main` e build. Sem push.
-- [ ] T010 Com o usuário: reiniciar o serviço e conferir cinco livros (SC-006).
+- [x] T010 Com o usuário: reiniciar o serviço e conferir cinco livros (SC-006).

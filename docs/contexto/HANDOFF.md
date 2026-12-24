@@ -15,15 +15,15 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
   `backend/migrations_biblioteca/`, telas em `frontend/src/views/library/`. Desligada por padrão no código;
   **ligada no serviço desde 2026-12-23**, com os livros em `D:\Leitorum\biblioteca`. A
   [spec 131](../../specs/131-coletor-gutenberg/spec.md) (coletor do Projeto Gutenberg, `backend/app/library/collector/`)
-  está implementada, com coleta e publicação automática **desligadas**. **Falta, com o usuário:** conferir os 20 livros do
-  piloto (T013) e ligar a meta semanal com `scripts/agendar-coletor.ps1` (T016). O catálogo do serviço vai à revisão `0002`
+  está **ligada desde 2026-12-24**: a tarefa do Windows "Leitorum - coletor da biblioteca" roda todo dia das 2h às 6h, com
+  meta de 100 livros por semana e publicação automática do que não tem dúvida. Os duvidosos (até 5 por semana) esperam o usuário. O catálogo do serviço vai à revisão `0002`
   na primeira execução do coletor: não voltar a um código anterior à spec 131 depois disso.
   A [spec 134](../../specs/134-capas-classicas/spec.md) (capas clássicas, `backend/app/library/covers/`) está concluída e no ar
   desde 2026-12-23, sem migração, com os 20 PDFs do piloto já com a capa.
   A [spec 135](../../specs/135-leitor-ajuste-de-pagina/spec.md) (leitor com corte de margens e modos de página) está
   implementada, só no frontend. A [spec 136](../../specs/136-modo-leitura/spec.md) (modo leitura,
-  `backend/app/library/reading.py` e `book_style.py`) está no ar desde 2026-12-23, sem migração. **Falta, com o usuário (T010):**
-  conferir cinco livros. A coleta semanal só é ligada depois disso.
+  `backend/app/library/reading.py` e `book_style.py`) está no ar desde 2026-12-23, sem migração. Os cinco livros foram
+  conferidos pelo usuário em 2026-12-24.
   A [spec 137](../../specs/137-levar-para-estudos/spec.md) (levar um livro para os estudos) está implementada, sem migração.
   No ar desde 2026-12-24. **Falta, com o usuário (T005):** levar um livro com a conta própria.
 - **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as

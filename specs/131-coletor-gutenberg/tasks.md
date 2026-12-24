@@ -32,9 +32,10 @@ fictícios; o `caderno.db` ativo não é aberto. Cada tarefa de código começa 
 ## Fase 5 — Piloto e aceite
 
 - [x] T012 Simulação completa e relatório por língua e tema.
-- [ ] T013 Piloto com 20 livros reais em pelo menos 4 línguas, incluindo poesia, teatro, obra ilustrada e um livro de
-  nicho. Medir SC-004 a SC-006. **Parada: o usuário confere os 20.**
+- [x] T013 Piloto com 20 livros reais em pelo menos 4 línguas, incluindo poesia, teatro, obra ilustrada e um livro de
+  nicho. Medir SC-004 a SC-006. **Parada: o usuário confere os 20.** Aceito em 2026-12-24, com
+  a ordem de ligar a coleta; três livros seguem em conferência.
 - [x] T014 Testes novos e vizinhos; `npm run build`; navegador em 375 e 1366 px.
 - [x] T015 Versão `0.14.0-alpha.2`, linha do tempo, `CHANGELOG`, `HISTORICO-ROADMAPS`, HANDOFF e RETOMADA; um commit
   (`feature — coletor semanal de livros do Project Gutenberg`); levar ao `main`; build no checkout principal. Sem push.
-- [ ] T016 Com o usuário: rodar o script de agendamento e ligar a meta semanal.
+- [x] T016 Com o usuário: rodar o script de agendamento e ligar a meta semanal. Ligada em 2026-12-24.

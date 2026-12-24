@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-23
 
-**Status**: Aprovada pelo usuário em 2026-12-23, com as recomendações. Implementada em 2026-12-23 (`0.14.0-alpha.5`); falta o T010. Vem depois das specs [134](../134-capas-classicas/spec.md) e
+**Status**: Aprovada pelo usuário em 2026-12-23, com as recomendações. Implementada em 2026-12-23 (`0.14.0-alpha.5`) e conferida em 2026-12-24. Vem depois das specs [134](../134-capas-classicas/spec.md) e
 [135](../135-leitor-ajuste-de-pagina/spec.md).
 
 **Input**: pedido do usuário em 2026-12-23: texto fluido, com fonte e tamanho livres, "igual a um EPUB".
