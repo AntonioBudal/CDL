@@ -1,4 +1,5 @@
 import { formatNumber, uiLocale } from '../i18n/format.ts'
+import type { WorkDetail } from '../types/publicLibrary.ts'
 
 /** Nome da língua no idioma da interface; o código, se o navegador não a conhecer. */
 export function languageName(code: string): string {
@@ -26,6 +27,13 @@ export function lifeYears(birth: number | null, death: number | null): string {
   if (birth !== null && death !== null) return `${year(birth)}–${year(death)}`
   if (death !== null) return `†${year(death)}`
   return birth !== null ? `nasc. ${year(birth)}` : ''
+}
+
+export function rightsSentence(rights: WorkDetail['rights'] | undefined): string {
+  if (!rights) return ''
+  if (rights.basis === 'licenca_aberta') return 'Publicado com licença livre, que permite copiar e distribuir.'
+  if (rights.basis === 'dominio_publico') return 'Em domínio público no Brasil: todas as pessoas que criaram esta edição morreram há mais de 70 anos.'
+  return 'Publicação conferida pela administração da biblioteca.'
 }
 
 /** Id no começo do endereço da obra ("12-dom-casmurro"). */

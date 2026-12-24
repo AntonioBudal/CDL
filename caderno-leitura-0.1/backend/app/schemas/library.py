@@ -99,6 +99,31 @@ class WorkOut(WorkCard):
     published_at: datetime | None
     editions: list[WorkCard]
     similar: list[WorkCard]
+    has_text: bool = False
+
+
+class ReadingPlace(BaseModel):
+    unit: int  # primeiro trecho da parte
+    letters: int  # letras antes dela
+
+
+class ReadingTitle(BaseModel):
+    title: str
+    depth: int
+    anchor: str
+    part: int
+    unit: int
+
+
+class ReadingIndexOut(BaseModel):
+    parts: list[ReadingPlace]
+    units: int
+    letters: int
+    toc: list[ReadingTitle]
+
+
+class ReadingPartOut(BaseModel):
+    html: str
 
 
 class ShortcutOut(BaseModel):

@@ -146,7 +146,7 @@ test('130: toda rota pública da biblioteca abre sem conta; a administração n�
 
 test('130: progresso não usa cookie nem é enviado; leitor sem WebAssembly e com arquivos do próprio site', () => {
   assert.doesNotMatch(read('composables/useReadingProgress.ts'), /document\.cookie|fetch\(|request/)
-  const pages = read('components/public-library/PdfPages.vue')
+  const pages = read('components/public-library/PdfPages.vue') + read('utils/pdfSource.ts')
   assert.match(pages, /useWasm: false/)
   assert.match(pages, /enableXfa: false/)
   assert.match(pages, /disableAutoFetch: true/)

@@ -1,13 +1,12 @@
 <script setup lang="ts">
 /**
  * Páginas do PDF em linhas de uma ou duas, com corte de margens só visual (specs 130, FR-014, e 135). Só as páginas próximas da
- * tela são desenhadas e só as partes usadas do arquivo são baixadas. O pdf.js 6 não usa `eval`; aqui também fica sem
- * WebAssembly, sem formulários e sem scripts do PDF.
+ * tela são desenhadas e só as partes usadas do arquivo são baixadas.
  */
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, triggerRef, watch } from 'vue'
-import { getDocument, GlobalWorkerOptions, TextLayer } from 'pdfjs-dist/legacy/build/pdf.min.mjs'
+import { TextLayer } from 'pdfjs-dist/legacy/build/pdf.min.mjs'
 import type { PDFDocumentProxy, PDFPageProxy, RenderTask } from 'pdfjs-dist'
-import workerUrl from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'
+import { openPdf } from '../../utils/pdfSource'
 import {
   baseScale, bookBoxes, contentBox, effectiveMode, FULL, GAP, layoutPages, rowCount, rowOf, rowPages, samplePages, screenStep, tapStep,
   visibleBox, type BookBoxes, type FitMode, type Measure, type Size,
@@ -56,8 +55,7 @@ const rows = computed(() => Array.from({ length: rowCount(sizes.value.length, mo
 
 interface Drawn { scale: number; task?: RenderTask; text?: InstanceType<typeof TextLayer>; page?: PDFPageProxy; cancelled: boolean }
 
-GlobalWorkerOptions.workerSrc = workerUrl
-let task: ReturnType<typeof getDocument> | null = null
+let task: ReturnType<typeof openPdf> | null = null
 let doc: PDFDocumentProxy | null = null
 let observer: ResizeObserver | null = null
 let timer: ReturnType<typeof setTimeout> | undefined
@@ -326,12 +324,7 @@ async function readOutline() {
 
 onMounted(async () => {
   try {
-    task = getDocument({
-      url: props.url,
-      enableXfa: false, useWasm: false,
-      wasmUrl: '/pdfjs/wasm/', cMapUrl: '/pdfjs/cmaps/', cMapPacked: true, standardFontDataUrl: '/pdfjs/standard_fonts/', iccUrl: '/pdfjs/iccs/',
-      disableAutoFetch: true, disableStream: true, rangeChunkSize: 262_144,
-    })
+    task = openPdf(props.url)
     doc = await task.promise
     const size = (await doc.getPage(1)).getViewport({ scale: 1 })
     if (closed) return
@@ -390,7 +383,7 @@ onBeforeUnmount(() => {
   void task?.destroy()
 })
 
-defineExpose({ goTo, turnPage, turnScreen, openDest, focus: () => scroller.value?.focus({ preventScroll: true }) })
+defineExpose({ document: () => doc, goTo, turnPage, turnScreen, openDest, focus: () => scroller.value?.focus({ preventScroll: true }) })
 </script>
 
 <template>

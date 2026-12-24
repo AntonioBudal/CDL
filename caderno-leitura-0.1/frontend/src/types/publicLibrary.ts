@@ -27,7 +27,7 @@ export interface WorkDetail extends WorkCardData {
   original_title: string; description: string; people: WorkPerson[]; terms: TermRef[]; file: WorkFile | null
   rights: { basis: string; license_code: string; license_url: string; reviewed: boolean }
   source_name: string; source_url: string; published_at: string | null
-  editions: WorkCardData[]; similar: WorkCardData[]
+  editions: WorkCardData[]; similar: WorkCardData[]; has_text?: boolean
 }
 export interface TermDetail extends TermWithCount {
   synonyms: string[]; parent: TermRef | null; children: TermWithCount[]; related: TermWithCount[]

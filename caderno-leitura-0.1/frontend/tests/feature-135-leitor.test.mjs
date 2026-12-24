@@ -20,6 +20,8 @@ function picture(rects, back = 255) {
 const near = (a, b, slack = 0.021) => assert.ok(Math.abs(a - b) <= slack, `${a} != ${b}`)
 const sample = (...boxes) => boxes.map((box, i) => ({ index: i + 1, box }))
 const box = (x0, y0, x1, y1) => ({ x0, y0, x1, y1 })
+const TOUCH = { touch: true, dark: false }
+const MOUSE = { touch: false, dark: false }
 const A5 = { width: 420, height: 595 }
 
 test('135: a área ocupada nunca fica menor que o conteúdo', () => {
@@ -137,16 +139,17 @@ test('135: só o toque curto e parado vira a tela', () => {
 })
 
 test('135: preferências toleram conteúdo adulterado e armazenamento bloqueado', () => {
-  assert.deepEqual(parseSettings(null, true), { mode: 'largura', crop: true, tap: true })
-  assert.deepEqual(parseSettings('{"v":1,"modo":"x","corte":"sim","toque":3}', false), { mode: 'largura', crop: true, tap: false })
-  assert.deepEqual(parseSettings('{lixo', false), { mode: 'largura', crop: true, tap: false })
+  const pdf = ({ mode, crop, tap }) => ({ mode, crop, tap })
+  assert.deepEqual(pdf(parseSettings(null, TOUCH)), { mode: 'largura', crop: true, tap: true })
+  assert.deepEqual(pdf(parseSettings('{"v":1,"modo":"x","corte":"sim","toque":3}', MOUSE)), { mode: 'largura', crop: true, tap: false })
+  assert.deepEqual(pdf(parseSettings('{lixo', MOUSE)), { mode: 'largura', crop: true, tap: false })
   const data = new Map()
   const store = { getItem: (k) => data.get(k) ?? null, setItem: (k, v) => void data.set(k, v) }
-  useReaderSettings(store, false).update({ mode: 'duas', tap: true })
+  useReaderSettings(store, MOUSE).update({ mode: 'duas', tap: true })
   assert.deepEqual([...data.keys()], [SETTINGS_KEY])
-  assert.deepEqual(useReaderSettings(store, false).settings.value, { mode: 'duas', crop: true, tap: true })
+  assert.deepEqual(pdf(useReaderSettings(store, MOUSE).settings.value), { mode: 'duas', crop: true, tap: true })
   const blocked = { getItem() { throw new Error('x') }, setItem() { throw new Error('x') } }
-  const { settings, update } = useReaderSettings(blocked, false)
+  const { settings, update } = useReaderSettings(blocked, MOUSE)
   update({ crop: false })
   assert.equal(settings.value.crop, false)
 })

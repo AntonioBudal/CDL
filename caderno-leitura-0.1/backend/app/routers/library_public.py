@@ -5,7 +5,9 @@ Nada aqui pede conta nem grava cookie (FR-018), e nenhuma rota abre o banco do a
 from __future__ import annotations
 
 import json
+import logging
 import re
+from pathlib import Path as FilePath
 from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Path, Query, Request, Response, status
@@ -15,7 +17,7 @@ from sqlalchemy.orm import Session, selectinload
 
 from app.core.config import get_app_base_url
 from app.core.rate_limiter import InMemoryRateLimiter, get_client_ip
-from app.library import catalog, pages, search, terms
+from app.library import catalog, pages, reading, search, terms
 from app.library.config import is_library_enabled
 from app.library.covers.store import cover_data, cover_file, cover_key, cover_url
 from app.library.db import LibrarySession, LibraryUnavailable, PageSession, get_library_engine
@@ -31,6 +33,8 @@ from app.schemas.library import (
     LibraryState,
     PersonOut,
     RemovalRequestIn,
+    ReadingIndexOut,
+    ReadingPartOut,
     RightsOut,
     ShortcutOut,
     SuggestionOut,
@@ -46,6 +50,7 @@ page_router = APIRouter(prefix="/biblioteca", include_in_schema=False)
 PositiveId = Annotated[int, Path(gt=0, le=SQLITE_MAX_INTEGER)]
 request_limiter = InMemoryRateLimiter(max_attempts=5, window_seconds=3600)
 search_limiter = InMemoryRateLimiter(max_attempts=240, window_seconds=60)
+logger = logging.getLogger(__name__)
 NOT_FOUND = "Não encontrado na biblioteca."
 MAX_PAGE = 2000
 SITEMAP_LIMIT = 45_000
@@ -201,7 +206,7 @@ def read_work(session: LibrarySession, work_id: PositiveId) -> WorkOut:
                           death_year=c.person.death_year, is_anonymous=c.person.is_anonymous)
                 for c in work.contributions],
         terms=[TermRef(**_ref(x.term)) for x in work.term_links if x.is_direct and x.term.is_active],
-        file=file_out(work),
+        file=file_out(work), has_text=reading.package_path(work) is not None,
         rights=RightsOut(basis=work.rights_basis, license_code=work.license_code, license_url=work.license_url,
                          reviewed=bool(work.rights_note)),
         source_name=work.source_name, source_url=work.source_url, published_at=work.published_at,
@@ -220,6 +225,64 @@ def read_cover(session: LibrarySession, work_id: PositiveId, key: str, width: Li
         raise HTTPException(503, detail="Capa indisponível no momento.", headers={"Cache-Control": "no-store"})
     return FileResponse(path, media_type="image/webp",
                         headers={"Cache-Control": "public, max-age=31536000, immutable"})
+
+
+# ------------------------------------------------------------------------------------------------ modo leitura (spec 136)
+
+# Como no PDF: nada de cópia na Cloudflare, para um livro retirado sumir, e nada nos buscadores (FR-012).
+TEXT_HEADERS = {"Cache-Control": "private, max-age=3600", "X-Robots-Tag": "noindex"}
+NO_STORE = {"Cache-Control": "no-store"}
+
+
+def _text_work(session: Session, request: Request, work_id: int) -> Work:
+    """Livro publicado, contado no mesmo limite por hora do PDF (FR-009)."""
+    work = catalog.get_public_work(session, work_id)
+    if work is None or reading.package_path(work) is None:
+        raise HTTPException(404, detail=NOT_FOUND, headers=NO_STORE)
+    retry = limiter.retry_after(get_client_ip(request), work.id)
+    if retry is not None:
+        raise HTTPException(429, detail="Limite de livros por hora atingido. Tente mais tarde.",
+                            headers={"Retry-After": str(retry), **NO_STORE})
+    return work
+
+
+def _prepared(work: Work) -> FilePath:
+    try:
+        path = reading.prepared_file(work)
+    except reading.ReadingError:
+        logger.exception("Texto da obra %s indisponível", work.id)
+        raise HTTPException(503, detail="O texto deste livro não está disponível agora.", headers=NO_STORE) from None
+    if path is None:
+        raise HTTPException(404, detail=NOT_FOUND, headers=NO_STORE)
+    return path
+
+
+@api_router.get("/obras/{work_id}/texto", response_model=ReadingIndexOut, summary="Partes e títulos do texto do livro")
+def read_text_index(session: LibrarySession, request: Request, response: Response, work_id: PositiveId) -> dict:
+    index = reading.read_index(_prepared(_text_work(session, request, work_id)))
+    response.headers.update(TEXT_HEADERS)
+    return index
+
+
+@api_router.get("/obras/{work_id}/texto/{part}", response_model=ReadingPartOut, summary="Uma parte do texto do livro")
+def read_text_part(
+    session: LibrarySession, request: Request, response: Response, work_id: PositiveId, part: Annotated[int, Path(ge=0, le=100_000)],
+) -> ReadingPartOut:
+    html = reading.read_part(_prepared(_text_work(session, request, work_id)), part)
+    if html is None:
+        raise HTTPException(404, detail=NOT_FOUND, headers=NO_STORE)
+    limiter.add_bytes(len(html.encode()))
+    response.headers.update(TEXT_HEADERS)
+    return ReadingPartOut(html=html)
+
+
+@api_router.get("/obras/{work_id}/texto/imagens/{name}", summary="Imagem do texto do livro", response_class=Response)
+def read_text_image(session: LibrarySession, request: Request, work_id: PositiveId, name: str) -> Response:
+    found = reading.read_image(_text_work(session, request, work_id), name)
+    if found is None:
+        raise HTTPException(404, detail=NOT_FOUND, headers=NO_STORE)
+    limiter.add_bytes(len(found[0]))
+    return Response(found[0], media_type=found[1], headers={**TEXT_HEADERS, "X-Content-Type-Options": "nosniff"})
 
 
 def _public_term(session: Session, kind: str, slug: str) -> Term:

@@ -35,6 +35,7 @@ from app.library.config import get_library_dir
 from app.library.covers.store import cover_data
 from app.library.models import CollectItem, CollectRun, Contribution, Work
 from app.library.pdf_check import PdfInfo, check_pdf
+from app.library.reading import ReadingError, prepared_file
 from app.library.rights import CONFERIR, LIVRE
 from app.library.search import index_work
 from app.library.storage import LibraryStorageError, get_store, receive
@@ -482,7 +483,18 @@ class Collector:
         os.replace(partial, target)
 
     def _finish(self, item: CollectItem, _folder: Path) -> None:
+        self._prepare_text(item)
         settle(self.session, item, get_settings(self.session), self._now())
+
+    def _prepare_text(self, item: CollectItem) -> None:
+        """Deixa o modo leitura pronto, para o primeiro leitor não esperar. Se falhar, ele é preparado na primeira abertura."""
+        work = self.session.get(Work, item.work_id) if item.work_id else None
+        if work is None:
+            return
+        try:
+            prepared_file(work)
+        except ReadingError:
+            logger.exception("Falha ao preparar o texto de %s-%s", item.source, item.code)
 
     # ------------------------------------------------------------------------------------------ execuções
 

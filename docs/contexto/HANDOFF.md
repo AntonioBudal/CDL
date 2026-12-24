@@ -1,6 +1,6 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-12-23, na versão 0.14.0-alpha.4 (specs 130, 131, 134 e 135). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
+**Atualizado em:** 2026-12-23, na versão 0.14.0-alpha.5 (specs 130, 131, 134, 135 e 136). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
 **Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
 de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
 Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
@@ -9,7 +9,7 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ## 1. Onde estamos
 
-- **Em 2026-12-23:** versão **`0.14.0-alpha.4`**, roadmap **0.14 "Biblioteca aberta"**, com a
+- **Em 2026-12-23:** versão **`0.14.0-alpha.5`**, roadmap **0.14 "Biblioteca aberta"**, com a
   [spec 130](../../specs/130-biblioteca-publica/spec.md) entregue. **O número 13 não é mais usado** (nem versão, nem alpha,
   nem roadmap). Código em `backend/app/library/`, banco próprio `catalogo.db` com migrações em
   `backend/migrations_biblioteca/`, telas em `frontend/src/views/library/`. Desligada por padrão no código;
@@ -21,7 +21,9 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
   A [spec 134](../../specs/134-capas-classicas/spec.md) (capas clássicas, `backend/app/library/covers/`) está concluída e no ar
   desde 2026-12-23, sem migração, com os 20 PDFs do piloto já com a capa.
   A [spec 135](../../specs/135-leitor-ajuste-de-pagina/spec.md) (leitor com corte de margens e modos de página) está
-  implementada, só no frontend. A **136** (modo leitura) está aprovada e vem a seguir; a coleta semanal só é ligada depois dela.
+  implementada, só no frontend. A [spec 136](../../specs/136-modo-leitura/spec.md) (modo leitura,
+  `backend/app/library/reading.py` e `book_style.py`) está no ar desde 2026-12-23, sem migração. **Falta, com o usuário (T010):**
+  conferir cinco livros. A coleta semanal só é ligada depois disso.
 - **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as
   entregas depois do fecho de um roadmap sobem o terceiro número. A tela "Evolução das versões" mostra essas
   atualizações e a linha do tempo da leitura de manuscritos (`frontend/src/data/readingHistory.ts`, Leitura 0.1 a

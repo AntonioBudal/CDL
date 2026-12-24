@@ -12,6 +12,20 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 ## [Não lançado]
 
+## [0.14.0-alpha.5] - 2026-12-23
+
+Quinta entrega do roadmap 0.14 ([spec 136](specs/136-modo-leitura/spec.md)).
+
+### Adicionado
+
+- Modo Texto no leitor da biblioteca: o livro se ajusta à largura da tela, sem rolar para o lado. Dá para escolher tamanho da
+  letra (14 a 32), letra com ou sem serifa, espaço entre linhas, largura da coluna e fundo claro, sépia ou escuro.
+- Troca entre Texto e PDF no mesmo trecho. Marcadores valem nos dois modos.
+- Notas e remissões abrem no próprio livro, com um botão para voltar ao ponto de leitura.
+- Na primeira vez, o livro abre em Texto no celular e em PDF no computador; depois vale a última escolha. Continua sem login,
+  com tudo guardado só no navegador.
+- O coletor já deixa pronto o texto de cada livro novo.
+
 ## [0.14.0-alpha.4] - 2026-12-23
 
 Quarta entrega do roadmap 0.14 ([spec 135](specs/135-leitor-ajuste-de-pagina/spec.md)).

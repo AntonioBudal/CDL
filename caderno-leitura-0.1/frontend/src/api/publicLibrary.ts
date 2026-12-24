@@ -4,6 +4,7 @@ import type {
   AdminTerm, AdminTermInput, AdminWork, AdminWorkRow, CollectorSettings, CollectorState, LibraryHome, LibraryState, LibrarySummary,
   RemovalReason, RemovalRequest, SubjectRow, TermDetail, TermKind, WorkDetail, WorkInput, WorkList,
 } from '../types/publicLibrary.ts'
+import type { ReadingIndex } from '../utils/readingPosition.ts'
 
 const send = (method: string, body?: unknown): RequestInit =>
   body === undefined ? { method } : { method, body: JSON.stringify(body) }
@@ -13,6 +14,8 @@ export const publicLibraryApi = {
   home: (signal?: AbortSignal) => request<LibraryHome>('/biblioteca/inicio', { signal }),
   works: (query: string, signal?: AbortSignal) => request<WorkList>(`/biblioteca/obras${query ? `?${query}` : ''}`, { signal }),
   work: (id: number, signal?: AbortSignal) => request<WorkDetail>(`/biblioteca/obras/${id}`, { signal }),
+  textIndex: (id: number) => request<ReadingIndex>(`/biblioteca/obras/${id}/texto`),
+  textPart: (id: number, part: number) => request<{ html: string }>(`/biblioteca/obras/${id}/texto/${part}`),
   term: (kind: string, slug: string, signal?: AbortSignal) =>
     request<TermDetail>(`/biblioteca/termos/${kind}/${encodeURIComponent(slug)}`, { signal }),
   requestRemoval: (payload: { work_id: number; reason: RemovalReason; message: string; contact: string }) =>

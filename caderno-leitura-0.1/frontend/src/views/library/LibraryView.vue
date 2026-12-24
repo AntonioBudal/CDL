@@ -49,7 +49,8 @@ const percent = (page: number, pages: number) => Math.max(1, Math.round((page / 
             <li v-for="book in reading" :key="book.id">
               <RouterLink :to="`/biblioteca/obra/${book.slug}/ler`" class="publib-reading-link">
                 <strong>{{ book.title }}</strong>
-                <span>Página {{ book.page }} de {{ book.pages }} ({{ percent(book.page, book.pages) }}%)</span>
+                <span v-if="book.text">{{ percent(book.page, book.pages) }}% lido</span>
+                <span v-else>Página {{ book.page }} de {{ book.pages }} ({{ percent(book.page, book.pages) }}%)</span>
               </RouterLink>
               <button type="button" class="quiet publib-forget" :aria-label="`Tirar ${book.title} desta lista`" @click="progress.remove(book.id)">
                 <Icon name="x" :size="18" />

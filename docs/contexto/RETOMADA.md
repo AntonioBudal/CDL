@@ -2198,3 +2198,17 @@ Spec aprovada com as recomendações Q1 a Q5:
   os quadros da tela, e a medida levava até 11 s com o navegador ocupado). Página com conteúdo fora da área aparece inteira.
 - **Testes:** `feature-135` 15, `npm test` completo e build ok. O `pytest` completo **não** rodou desde a spec 130: rodar no
   fecho das 5 features, junto com a 136.
+
+## F0.14.05 — Modo leitura: texto que se ajusta à tela (2026-12-23)
+
+- **Spec, plano, tarefas e medições:** `specs/136-modo-leitura/`. Versão `0.14.0-alpha.5`. Sem migração.
+- **Servidor:** `backend/app/library/reading.py` divide o HTML guardado em partes, limpa e grava em `leitura/{id}-{chave}.zip` na
+  pasta da biblioteca (dá para apagar: é refeito); `book_style.py` traduz o CSS do livro para classes `lt-*`. Rotas
+  `/api/biblioteca/obras/{id}/texto`, `/texto/{parte}` e `/texto/imagens/{nome}`, com o mesmo limite por hora do PDF.
+- **Tela:** `BookText.vue` (partes sob demanda), `utils/readingPosition.ts` e `utils/bookFinder.ts` (o mesmo trecho no PDF e no
+  texto, comparando só letras e números), `utils/pdfSource.ts` (abertura do PDF, comum aos dois).
+- **Fecho das 5 features (130, 131, 134, 135 e 136):** `npm test` 875 de 875; `pytest` completo em três partes
+  simultâneas, 1.257 passaram, 8 pulados e 1 falhou: `test_search_with_20_thousand_works` deu p95 de 577 ms (limite 500) com a máquina
+  dividida e passou rodando sozinho. Rodar esse teste sem outras suítes ao lado.
+- **No ar em 2026-12-23**, com autorização do usuário: serviço reiniciado e texto dos 17 livros publicados já preparado.
+- **Falta, com o usuário (T010):** conferir cinco livros.

@@ -18,6 +18,7 @@ from app.core.config import get_storage_free_margin_bytes
 from app.library.config import get_library_dir, get_library_max_bytes, get_library_max_file_bytes
 from app.library.covers.store import covers_bytes
 from app.library.models import LibraryFile
+from app.library.reading import reading_bytes
 from app.services.media_quota import disk_free, human_bytes
 
 SHA256 = re.compile(r"[0-9a-f]{64}")
@@ -69,7 +70,7 @@ def get_store() -> DiskStore:
 
 
 def used_bytes(session: Session) -> int:
-    return int(session.scalar(select(func.coalesce(func.sum(LibraryFile.size), 0))) or 0) + covers_bytes()
+    return int(session.scalar(select(func.coalesce(func.sum(LibraryFile.size), 0))) or 0) + covers_bytes() + reading_bytes()
 
 
 def space_left(session: Session) -> int:

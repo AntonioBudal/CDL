@@ -1,25 +1,60 @@
 <script setup lang="ts">
-/** Painel "Exibição" do leitor (spec 135, FR-010). */
+/** Painel "Exibição" do leitor: páginas do PDF (spec 135, FR-010) ou letra e fundo do texto (spec 136, FR-005). */
 import { computed } from 'vue'
-import type { ReaderSettings } from '../../composables/useReaderSettings'
+import { MAX_LETTER, MIN_LETTER, type ReaderSettings, type ReaderView } from '../../composables/useReaderSettings'
 import type { FitMode } from '../../utils/readerLayout'
 import Drawer from '../ui/Drawer.vue'
 
-const props = defineProps<{ open: boolean; settings: ReaderSettings; zoom: number; canSpread: boolean }>()
-const emit = defineEmits<{ close: []; mode: [mode: FitMode]; change: [change: Partial<ReaderSettings>] }>()
+const props = defineProps<{ open: boolean; settings: ReaderSettings; zoom: number; canSpread: boolean; view: ReaderView; hasText: boolean }>()
+const emit = defineEmits<{ close: []; mode: [mode: FitMode]; change: [change: Partial<ReaderSettings>]; view: [view: ReaderView] }>()
 
 const MODES: { value: FitMode; label: string; help: string }[] = [
   { value: 'largura', label: 'Largura', help: 'Rolagem contínua, com o texto num tamanho confortável.' },
   { value: 'pagina', label: 'Página inteira', help: 'Uma página por vez, inteira na tela.' },
   { value: 'duas', label: 'Duas páginas', help: 'O livro aberto, com duas páginas lado a lado.' },
 ]
+const VIEWS: { value: ReaderView; label: string; help: string }[] = [
+  { value: 'texto', label: 'Texto', help: 'O texto se ajusta à tela, na letra que você escolher.' },
+  { value: 'pdf', label: 'PDF', help: 'As páginas como no arquivo para baixar.' },
+]
+const TEXT_CHOICES = [
+  { key: 'font', legend: 'Letra', options: [['serifa', 'Com serifa'], ['sem-serifa', 'Sem serifa']] },
+  { key: 'spacing', legend: 'Espaço entre linhas', options: [['justo', 'Justo'], ['normal', 'Normal'], ['amplo', 'Amplo']] },
+  { key: 'column', legend: 'Largura do texto', options: [['estreita', 'Estreita'], ['media', 'Média'], ['larga', 'Larga']] },
+  { key: 'paper', legend: 'Fundo', options: [['claro', 'Claro'], ['sepia', 'Sépia'], ['escuro', 'Escuro']] },
+] as const
 const checked = (event: Event) => (event.target as HTMLInputElement).checked
 const percent = computed(() => Math.round(props.zoom * 100))
 </script>
 
 <template>
   <Drawer :open="open" title="Exibição" width="380px" @close="emit('close')">
-    <fieldset class="publib-display">
+    <fieldset v-if="hasText" class="publib-display">
+      <legend>Ler em</legend>
+      <label v-for="item in VIEWS" :key="item.value" class="publib-option">
+        <input type="radio" name="publib-view" :value="item.value" :checked="view === item.value" @change="emit('view', item.value)" />
+        <span><strong>{{ item.label }}</strong><small>{{ item.help }}</small></span>
+      </label>
+    </fieldset>
+    <template v-if="view === 'texto'">
+      <div class="publib-display">
+        <label class="publib-size" for="publib-letter"><strong>Tamanho da letra</strong> <span>{{ settings.letter }}</span></label>
+        <input
+          id="publib-letter" class="publib-range" type="range" :min="MIN_LETTER" :max="MAX_LETTER" step="1" :value="settings.letter"
+          @input="emit('change', { letter: Number(($event.target as HTMLInputElement).value) })"
+        />
+      </div>
+      <fieldset v-for="choice in TEXT_CHOICES" :key="choice.key" class="publib-display">
+        <legend>{{ choice.legend }}</legend>
+        <div class="publib-segments">
+          <label v-for="[value, name] in choice.options" :key="value">
+            <input type="radio" :name="`publib-${choice.key}`" :value="value" :checked="settings[choice.key] === value" @change="emit('change', { [choice.key]: value })" />
+            <span>{{ name }}</span>
+          </label>
+        </div>
+      </fieldset>
+    </template>
+    <fieldset v-else class="publib-display">
       <legend>Ajuste da página</legend>
       <label v-for="mode in MODES" :key="mode.value" class="publib-option">
         <input
@@ -38,7 +73,7 @@ const percent = computed(() => Math.round(props.zoom * 100))
     </fieldset>
     <fieldset class="publib-display">
       <legend>Leitura</legend>
-      <label class="publib-option">
+      <label v-if="view === 'pdf'" class="publib-option">
         <input type="checkbox" :checked="settings.crop" @change="emit('change', { crop: checked($event) })" />
         <span><strong>Cortar margens</strong><small>Esconde as bordas vazias. O PDF baixado não muda.</small></span>
       </label>
@@ -47,7 +82,7 @@ const percent = computed(() => Math.round(props.zoom * 100))
         <span><strong>Tocar para avançar</strong><small>Toque na parte de baixo para avançar e no alto para voltar.</small></span>
       </label>
     </fieldset>
-    <p class="publib-keys">No teclado: espaço avança uma tela, Shift + espaço volta, e as setas passam a página.</p>
+    <p class="publib-keys">No teclado: espaço avança uma tela, Shift + espaço volta{{ view === 'pdf' ? ', e as setas passam a página' : ', e as teclas + e − mudam a letra' }}.</p>
   </Drawer>
 </template>
 
@@ -97,6 +132,63 @@ const percent = computed(() => Math.round(props.zoom * 100))
 .publib-keys {
   color: var(--color-muted);
   font-size: 0.875rem;
+}
+
+.publib-size {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+}
+
+.publib-range {
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+}
+
+.publib-segments {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.publib-segments label {
+  position: relative;
+  flex: 1;
+  margin: 0;
+  font-weight: 500;
+}
+
+.publib-segments input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.publib-segments span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding-inline: 0.4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.publib-segments input:checked + span {
+  border-color: var(--color-text);
+  box-shadow: inset 0 0 0 1px var(--color-text);
+  font-weight: 700;
+}
+
+.publib-segments input:focus-visible + span {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
 
 .publib-zoomed {

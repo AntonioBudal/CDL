@@ -13,7 +13,7 @@ import { updateSeoMeta } from '../../composables/useSeoMeta'
 import { ApiError, errorMessage } from '../../services/api'
 import type { PersonRole, WorkDetail, WorkPerson } from '../../types/publicLibrary'
 import { FILTER_LABELS } from '../../utils/libraryFilters'
-import { fileSize, languageName, lifeYears, plural, workIdFromSlug } from '../../utils/libraryFormat'
+import { fileSize, languageName, lifeYears, plural, rightsSentence, workIdFromSlug } from '../../utils/libraryFormat'
 
 const ROLES: Record<PersonRole, string> = {
   autor: 'Autoria', tradutor: 'Tradução', organizador: 'Organização', ilustrador: 'Ilustração', prefaciador: 'Prefácio',
@@ -51,15 +51,9 @@ const people = computed(() => {
 const terms = computed(() => (['categoria', 'tema', 'epoca', 'lugar', 'genero'] as const)
   .map((kind) => ({ kind, items: (work.value?.terms ?? []).filter((t) => t.kind === kind) })).filter((g) => g.items.length))
 const saved = computed(() => (work.value ? progress.books.value.find((b) => b.id === work.value!.id) : undefined))
-const readLabel = computed(() => (saved.value && saved.value.page > 1 ? `Continuar da página ${saved.value.page}` : 'Ler online'))
+const readLabel = computed(() => (saved.value?.text ? 'Continuar a leitura' : saved.value && saved.value.page > 1 ? `Continuar da página ${saved.value.page}` : 'Ler online'))
 
-const rightsText = computed(() => {
-  const rights = work.value?.rights
-  if (!rights) return ''
-  if (rights.basis === 'licenca_aberta') return 'Publicado com licença livre, que permite copiar e distribuir.'
-  if (rights.basis === 'dominio_publico') return 'Em domínio público no Brasil: todas as pessoas que criaram esta edição morreram há mais de 70 anos.'
-  return 'Publicação conferida pela administração da biblioteca.'
-})
+const rightsText = computed(() => rightsSentence(work.value?.rights))
 
 const termLink = (kind: string, slug: string) =>
   kind === 'tema' || kind === 'categoria' ? `/biblioteca/${kind}/${slug}` : { path: '/biblioteca', query: { [kind]: slug } }

@@ -55,7 +55,8 @@ def test_every_public_route_is_covered_by_the_sweep(library):
     routes = {r.path for r in library.client.app.routes
               if getattr(r, "path", "").startswith(("/api/biblioteca", "/biblioteca"))}
     known = {f"{API}/{x}" for x in ("estado", "inicio", "obras", "sugestoes", "obras/{work_id}", "termos/{kind}/{slug}",
-                                    "pedidos-de-remocao", "obras/{work_id}/capa/{key}-{width}.webp")}
+                                    "pedidos-de-remocao", "obras/{work_id}/capa/{key}-{width}.webp",
+                                    "obras/{work_id}/texto", "obras/{work_id}/texto/{part}", "obras/{work_id}/texto/imagens/{name}")}
     known |= {"/biblioteca", "/biblioteca/sobre", "/biblioteca/{kind}/{slug}", "/biblioteca/sitemap.xml",
               "/biblioteca/arquivo/{file_id}/{name}.pdf"}
     if routes:  # versões do FastAPI que agrupam rotas não as expõem aqui; o esquema abaixo cobre a API
