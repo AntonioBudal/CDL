@@ -18,8 +18,8 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
   está implementada, com coleta e publicação automática **desligadas**. **Falta, com o usuário:** conferir os 20 livros do
   piloto (T013) e ligar a meta semanal com `scripts/agendar-coletor.ps1` (T016). O catálogo do serviço vai à revisão `0002`
   na primeira execução do coletor: não voltar a um código anterior à spec 131 depois disso.
-  A [spec 134](../../specs/134-capas-classicas/spec.md) (capas clássicas, `backend/app/library/covers/`) está implementada, sem
-  migração. **Falta, com o usuário (T011):** reiniciar o serviço e refazer os PDFs do piloto.
+  A [spec 134](../../specs/134-capas-classicas/spec.md) (capas clássicas, `backend/app/library/covers/`) está concluída e no ar
+  desde 2026-12-23, sem migração, com os 20 PDFs do piloto já com a capa.
   A [spec 135](../../specs/135-leitor-ajuste-de-pagina/spec.md) (leitor com corte de margens e modos de página) está
   implementada, só no frontend. A **136** (modo leitura) está aprovada e vem a seguir; a coleta semanal só é ligada depois dela.
 - **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as

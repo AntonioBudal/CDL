@@ -14,4 +14,4 @@
 - [x] T010 Versão (próximo `alpha` livre da 0.14), linha do tempo, `CHANGELOG`, HANDOFF e RETOMADA; um commit
   (`feature — capas clássicas geradas pelos dados de cada livro`); `main`. Sem push. O build do
   checkout principal ficou para T011, para o site não mudar antes do reinício.
-- [ ] T011 Com o usuário: reiniciar o serviço e refazer os PDFs do piloto (SC-005).
+- [x] T011 Com o usuário: reiniciar o serviço e refazer os PDFs do piloto (SC-005).

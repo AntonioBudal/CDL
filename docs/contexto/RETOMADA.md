@@ -2185,8 +2185,9 @@ Spec aprovada com as recomendações Q1 a Q5:
 - **Testes:** 293 do backend (134, 131 e vizinhos da biblioteca), `npm test` 849 e build ok. Teste de carga: um pico de 716 ms
   em seis rodadas alternadas com a máquina livre; as outras três com capas deram 362, 389 e 395 ms, contra 399, 405 e 445 ms
   do `main`. O `pytest` completo **não** rodou nesta feature. Navegador em 375 e 1366 px.
-- **Falta, com o usuário (T011):** build no checkout principal, reiniciar o serviço e refazer os PDFs do piloto, com cópia do
-  `catalogo.db` antes.
+- **No ar em 2026-12-23** (T011), com autorização do usuário: serviço reiniciado e os 20 PDFs do piloto refeitos a partir dos
+  arquivos da biblioteca, cada um trocado só depois de conferir páginas, sumário e texto. Continuam 17 publicados e 3 em
+  conferência. Cópias em `D:\Leitorum\backups`: `catalogo-pre-capas-20261223-224837.db` e a pasta `pdfs-pre-capas-20261223-224837`.
 
 ## F0.14.04 — Leitor: margens, modos e avanço por tela (2026-12-23)
 

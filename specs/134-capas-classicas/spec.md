@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-23
 
-**Status**: Aprovada pelo usuário em 2026-12-23, com Q1 e Q2 como recomendadas. Capas das 13 áreas aprovadas em 2026-12-23. Implementada; falta T011. O estilo foi aprovado por protótipo em 2026-12-23 ("Está na medida").
+**Status**: Aprovada pelo usuário em 2026-12-23, com Q1 e Q2 como recomendadas. Capas das 13 áreas aprovadas em 2026-12-23. Concluída e no ar em 2026-12-23. O estilo foi aprovado por protótipo em 2026-12-23 ("Está na medida").
 
 **Input**: pedidos do usuário em 2026-12-23: a página do livro "é tudo div sem nenhuma imagem"; um padrão geométrico que use
 "a categoria do livro, o ano que ele vem e outros detalhes", com cores definidas pela matemática; e estética "clássica,
