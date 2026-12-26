@@ -12,8 +12,8 @@ import { partOfUnit, type Place } from '../../utils/readingPosition'
 const props = defineProps<{ finder: BookFinder; start: Place; settings: ReaderSettings; label: string; language: string; rtl: boolean }>()
 const emit = defineEmits<{
   ready: []
-  /** Trecho no alto da tela e o último visível. */
-  place: [place: Place, last: number]
+  /** Trecho no alto da tela, o último visível e se a pessoa chegou ali por um salto. */
+  place: [place: Place, last: number, jump: boolean]
   failed: [error: unknown]
   /** Uma ligação não abriu; o livro continua na tela. */
   missed: [error: unknown]
@@ -70,11 +70,11 @@ function settle(place: Place) {
   box.scrollTo({ top: box.scrollTop + area.top - top() + inside, behavior: 'instant' })
 }
 
-function report() {
+function report(jump = false) {
   const box = scroller.value
   if (!box || !units.length) return
   here = readPlace()
-  emit('place', here, numberOf(units[unitBelow(box.getBoundingClientRect().bottom - 24)]))
+  emit('place', here, numberOf(units[unitBelow(box.getBoundingClientRect().bottom - 24)]), jump)
 }
 
 /** Troca o conteúdo sem mexer no que está na tela. */
@@ -143,7 +143,7 @@ async function goTo(place: Place, anchor = '') {
   if (target) scroller.value!.scrollTop += target.getBoundingClientRect().top - top()
   else settle(place)
   await fill()
-  if (!closed && trip === journey) report()
+  if (!closed && trip === journey) report(true)
 }
 
 function turnScreen(step: -1 | 1) {

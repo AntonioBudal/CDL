@@ -29,6 +29,7 @@ class Book(Base):
         Index("ix_books_visibility", "visibility"),
         Index("ix_books_user_reading_state", "user_id", "reading_state"),
         Index("ix_books_user_isbn", "user_id", "isbn"),
+        Index("ix_books_user_library_work", "user_id", "library_work_id"),
     )
 
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -74,6 +75,8 @@ class Book(Base):
     isbn: Mapped[str | None] = mapped_column(String(13), nullable=True, default=None)
     publisher: Mapped[str | None] = mapped_column(Text, nullable=True, default=None)
     publication_place: Mapped[str | None] = mapped_column(Text, nullable=True, default=None)
+    # Spec 138 (migração 0044): número do livro na biblioteca pública. Sem chave estrangeira: ela fica em outro banco.
+    library_work_id: Mapped[int | None] = mapped_column(Integer, nullable=True, default=None)
 
     chapters: Mapped[list[Chapter]] = relationship(
         back_populates="book",

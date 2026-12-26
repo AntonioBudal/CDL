@@ -25,6 +25,8 @@ interface DigitizeGateway {
   status: (signal?: AbortSignal) => Promise<DigitizeStatus>
   preview: (file: File, signal?: AbortSignal) => Promise<DigitizePreview>
   createStudy: (payload: StudyCreate) => Promise<Study>
+  /** Vindo do leitor da biblioteca (spec 138): acha ou cria livro e capítulo, só na hora de salvar. */
+  readerDestination?: () => Promise<{ book_id: number; chapter_id: number }>
   /** Organização nas 4 seções (feature 089); opcional para quem só digitaliza. */
   organize?: (payload: OrganizeRequest, signal?: AbortSignal) => Promise<OrganizeResult>
   /** Guarda a foto com o estudo salvo, para conferência (feature 090-C); só com a caixa marcada. */
@@ -82,6 +84,8 @@ export function useDigitizeDraft(gateway: DigitizeGateway, environment: Digitize
     section: DIGITIZE_DEFAULT_SECTION as DigitizeSection,
     bookId: '',
     chapterId: '',
+    /** O destino é o capítulo que estava aberto no leitor da biblioteca. */
+    fromReader: false,
     title: '',
     error: null as { code: DigitizeErrorCode; message: string } | null,
     saved: null as Study | null,
@@ -102,7 +106,7 @@ export function useDigitizeDraft(gateway: DigitizeGateway, environment: Digitize
   const busy = computed(() => state.phase === 'reading' || state.phase === 'saving')
   const hasContent = computed(() => organizer.state.active ? organizer.hasText.value : state.text.trim() !== '')
   const dirty = computed(() => (state.phase === 'review' || state.phase === 'saving') && hasContent.value)
-  const canSave = computed(() => state.phase === 'review' && positiveId(state.chapterId) !== null
+  const canSave = computed(() => state.phase === 'review' && (state.fromReader || positiveId(state.chapterId) !== null)
     && state.title.trim() !== '' && hasContent.value)
   const uncertainLines = computed<UncertainLine[]>(() => (state.preview?.lines ?? [])
     .filter(line => line.low_confidence && line.text.trim() !== '')
@@ -225,18 +229,32 @@ export function useDigitizeDraft(gateway: DigitizeGateway, environment: Digitize
       state.error = { code: 'save_failed', message: 'Escolha o livro, o capítulo e o título, e mantenha algum texto para salvar.' }
       return null
     }
+    const source = state.preview.text
+    state.phase = 'saving'
+    state.error = null
+    let chapterId = positiveId(state.chapterId)
+    if (state.fromReader && gateway.readerDestination) {
+      try {
+        const found = await gateway.readerDestination()
+        chapterId = found.chapter_id
+        state.bookId = String(found.book_id)
+        state.chapterId = String(found.chapter_id)
+      } catch (error) {
+        state.error = { code: 'save_failed', message: `${errorMessage(error)} O texto continua aqui.` }
+        state.phase = 'review'
+        return null
+      }
+    }
     const payload: StudyCreate = {
-      chapter_id: positiveId(state.chapterId)!,
+      chapter_id: chapterId!,
       title: state.title.trim(),
       location: '',
-      source_response: state.preview.text,
+      source_response: source,
       summary: '', explanation: '', concepts: '', references: '',
       notes: '',
     }
     if (organizer.state.active) Object.assign(payload, organizer.state.sections)
     else payload[state.section] = state.text
-    state.phase = 'saving'
-    state.error = null
     state.photoExpiresAt = null
     state.photoWarning = ''
     try {

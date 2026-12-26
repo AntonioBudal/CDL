@@ -18,9 +18,13 @@ def list_chapters(book_id: Identifier, session: DatabaseSession, current_user: C
         raise HTTPException(status_code=404, detail="Livro não encontrado.")
     if not can_read_book(session, current_user.id, book):
         raise HTTPException(status_code=404, detail="Livro não encontrado.")
-    return session.scalars(
+    chapters = [ChapterRead.model_validate(c) for c in session.scalars(
         select(Chapter).where(Chapter.book_id == book_id).order_by(Chapter.position, Chapter.id)
-    ).all()
+    )]
+    if book.user_id != current_user.id:
+        for chapter in chapters:
+            chapter.library_anchor = None
+    return chapters
 
 
 @router.post("", response_model=ChapterRead, status_code=status.HTTP_201_CREATED, summary="Cadastrar capítulo")

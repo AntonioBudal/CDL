@@ -1,5 +1,6 @@
 import { computed, ref } from 'vue'
 import { api, ApiError } from '../services/api.ts'
+import { clearNoteDrafts } from '../utils/readingNoteDraft.ts'
 
 import type { AuthConfigResponse, SessionItem, UserRead } from '../types.ts'
 
@@ -121,6 +122,7 @@ export function useAuthStore() {
     } catch {
       // Ignora erro de rede no logout
     } finally {
+      clearNoteDrafts()
       currentUser.value = null
       currentSessionId.value = null
       if (typeof window !== 'undefined') {

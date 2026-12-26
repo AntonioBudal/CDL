@@ -19,7 +19,8 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{
   loaded: [pages: number]
-  page: [page: number]
+  /** Página no alto da tela e se a pessoa chegou a ela por um salto. */
+  page: [page: number, jump: boolean]
   scale: [scale: number]
   outline: [entries: OutlineEntry[]]
   failed: [status: number]
@@ -60,6 +61,8 @@ let doc: PDFDocumentProxy | null = null
 let observer: ResizeObserver | null = null
 let timer: ReturnType<typeof setTimeout> | undefined
 let current = 0
+/** O próximo aviso de página vem de um salto, e não da leitura (spec 138). */
+let jumping = false
 let closed = false
 let scrolledAt = 0
 let glide: { to: number; until: number } | null = null
@@ -175,7 +178,7 @@ function refresh() {
   const last = rows.value[rowAt(box.scrollTop + box.clientHeight - 1)]!.at(-1)!
   const atEnd = box.scrollTop > 0 && box.scrollTop + box.clientHeight >= box.scrollHeight - 2
   const page = (atEnd ? sizes.value.length - 1 : rows.value[Math.min(lastRow, rowAt(box.scrollTop + box.clientHeight / 3))]![0]!) + 1
-  if (page !== current) emit('page', (current = page))
+  if (page !== current) emit('page', (current = page), jumping)
   for (const index of new Set([...drawn.keys(), ...shown])) {
     if (index >= first - KEEP && index <= last + KEEP) continue
     release(index)
@@ -206,7 +209,9 @@ function scrollTo(top: number, smooth = false) {
 const rowTop = (row: number) => (rowElement(row)?.offsetTop ?? 0) - (paged.value ? 0 : GAP)
 
 function goTo(page: number) {
+  jumping = true
   if (sizes.value.length) scrollTo(rowTop(rowOf(Math.min(Math.max(1, page), sizes.value.length) - 1, mode.value)))
+  jumping = false
 }
 
 /** De onde contar o próximo passo: o destino da animação em curso, se houver. */

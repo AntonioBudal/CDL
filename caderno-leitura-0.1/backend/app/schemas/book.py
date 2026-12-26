@@ -109,6 +109,8 @@ class BookRead(OutputModel):
     isbn: str | None = None
     publisher: str | None = None
     publication_place: str | None = None
+    # Livro da biblioteca pública que deu origem a este (spec 138). Só o dono recebe.
+    library_work_id: int | None = None
     version: int = 1
     created_at: datetime | None = None
     updated_at: datetime | None = None

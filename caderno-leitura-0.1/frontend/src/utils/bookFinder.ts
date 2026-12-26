@@ -41,10 +41,12 @@ export function createBookFinder(index: ReadingIndex, load: (part: number) => Pr
     return found
   }
 
-  /** Trecho do texto que abre uma página do PDF. Sem correspondência segura, o começo do capítulo provável. */
-  async function placeOfPage(source: PageSource, page: number): Promise<Place> {
+  const expectedAt = (source: PageSource, page: number) => ((page - 1) / Math.max(1, source.pages)) * index.letters
+
+  /** Trecho do texto que abre uma página do PDF; `null` sem correspondência segura. */
+  async function findPage(source: PageSource, page: number): Promise<Place | null> {
     if (page <= 1 || !index.units) return { unit: 0, offset: 0 }
-    const expected = ((page - 1) / Math.max(1, source.pages)) * index.letters
+    const expected = expectedAt(source, page)
     for (const candidate of [page, page + 1, page + 2]) { // página só com figura: vale a seguinte
       if (candidate > source.pages) break
       const probes = probesOf(pageLetters(await source.text(candidate), candidate))
@@ -55,7 +57,14 @@ export function createBookFinder(index: ReadingIndex, load: (part: number) => Pr
         if (position !== null) return placeAt(found, Math.max(0, position))
       }
     }
-    const likely = index.parts[partOfLetters(index, expected)]!.unit
+    return null
+  }
+
+  /** O mesmo, mas sempre com resposta: na dúvida, o começo do capítulo provável. */
+  async function placeOfPage(source: PageSource, page: number): Promise<Place> {
+    const found = await findPage(source, page)
+    if (found) return found
+    const likely = index.parts[partOfLetters(index, expectedAt(source, page))]!.unit
     return { unit: index.toc[titleAt(index.toc, likely)]?.unit ?? likely, offset: 0 }
   }
 
@@ -84,7 +93,7 @@ export function createBookFinder(index: ReadingIndex, load: (part: number) => Pr
     return null
   }
 
-  return { index, part, stream, placeOfPage, pageOfPlace }
+  return { index, part, stream, findPage, placeOfPage, pageOfPlace }
 }
 
 export type BookFinder = ReturnType<typeof createBookFinder>

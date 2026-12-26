@@ -135,6 +135,7 @@ def get_book(book_id: Identifier, session: DatabaseSession, current_user: Curren
         book_read.reading_state = None
         book_read.reading_started_on = None
         book_read.reading_finished_on = None
+        book_read.library_work_id = None  # spec 138: de onde o livro veio também é pessoal
         owner_user = session.get(User, book.user_id)
         if owner_user:
             avatar_url = owner_user.profile.avatar_url if getattr(owner_user, "profile", None) else None

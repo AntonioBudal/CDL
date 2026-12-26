@@ -1,12 +1,16 @@
 <script setup lang="ts">
 /** Painel "Exibição" do leitor: páginas do PDF (spec 135, FR-010) ou letra e fundo do texto (spec 136, FR-005). */
 import { computed } from 'vue'
-import { MAX_LETTER, MIN_LETTER, type ReaderSettings, type ReaderView } from '../../composables/useReaderSettings'
+import { MAX_LETTER, MIN_LETTER, REMINDER_PAGES, type Reminders, type ReaderSettings, type ReaderView } from '../../composables/useReaderSettings'
 import type { FitMode } from '../../utils/readerLayout'
 import Drawer from '../ui/Drawer.vue'
 
-const props = defineProps<{ open: boolean; settings: ReaderSettings; zoom: number; canSpread: boolean; view: ReaderView; hasText: boolean }>()
-const emit = defineEmits<{ close: []; mode: [mode: FitMode]; change: [change: Partial<ReaderSettings>]; view: [view: ReaderView] }>()
+const props = defineProps<{
+  open: boolean; settings: ReaderSettings; zoom: number; canSpread: boolean; view: ReaderView; hasText: boolean
+  /** Lembretes de anotação (spec 138), só para quem está logado. `hasChapters` nulo: ainda não se sabe. */
+  signedIn: boolean; hasChapters: boolean | null; remindersOff: boolean
+}>()
+const emit = defineEmits<{ close: []; mode: [mode: FitMode]; change: [change: Partial<ReaderSettings>]; view: [view: ReaderView]; remind: [] }>()
 
 const MODES: { value: FitMode; label: string; help: string }[] = [
   { value: 'largura', label: 'Largura', help: 'Rolagem contínua, com o texto num tamanho confortável.' },
@@ -23,6 +27,14 @@ const TEXT_CHOICES = [
   { key: 'column', legend: 'Largura do texto', options: [['estreita', 'Estreita'], ['media', 'Média'], ['larga', 'Larga']] },
   { key: 'paper', legend: 'Fundo', options: [['claro', 'Claro'], ['sepia', 'Sépia'], ['escuro', 'Escuro']] },
 ] as const
+const REMINDERS: { value: Reminders; label: string; help: string }[] = [
+  { value: 'desligados', label: 'Desligados', help: 'Nenhum convite durante a leitura.' },
+  { value: 'capitulo', label: 'No fim de cada capítulo', help: 'Um convite discreto quando você termina um capítulo.' },
+  { value: 'paginas', label: 'A cada tantas páginas', help: 'Um convite depois das páginas que você escolher.' },
+]
+const noChapters = computed(() => props.hasChapters === false)
+/** Sem capítulos, vale a opção por páginas (US1). */
+const reminders = computed<Reminders>(() => (noChapters.value && props.settings.reminders === 'capitulo' ? 'paginas' : props.settings.reminders))
 const checked = (event: Event) => (event.target as HTMLInputElement).checked
 const percent = computed(() => Math.round(props.zoom * 100))
 </script>
@@ -81,6 +93,29 @@ const percent = computed(() => Math.round(props.zoom * 100))
         <input type="checkbox" :checked="settings.tap" @change="emit('change', { tap: checked($event) })" />
         <span><strong>Tocar para avançar</strong><small>Toque na parte de baixo para avançar e no alto para voltar.</small></span>
       </label>
+    </fieldset>
+    <fieldset v-if="signedIn" class="publib-display">
+      <legend>Lembretes de anotação</legend>
+      <label v-for="item in REMINDERS" :key="item.value" class="publib-option">
+        <input
+          type="radio" name="publib-reminders" :value="item.value" :checked="reminders === item.value" :disabled="item.value === 'capitulo' && noChapters"
+          @change="emit('change', { reminders: item.value })"
+        />
+        <span>
+          <strong>{{ item.label }}</strong>
+          <small>{{ item.value === 'capitulo' && noChapters ? 'Este livro não tem capítulos reconhecidos.' : item.help }}</small>
+        </span>
+      </label>
+      <div v-if="reminders === 'paginas'" class="publib-segments" role="radiogroup" aria-label="Páginas entre os convites">
+        <label v-for="count in REMINDER_PAGES" :key="count">
+          <input type="radio" name="publib-every" :value="count" :checked="settings.every === count" @change="emit('change', { every: count })" />
+          <span>{{ count }}</span>
+        </label>
+      </div>
+      <p v-if="remindersOff && reminders !== 'desligados'" class="publib-zoomed">
+        Desligados neste livro.
+        <button type="button" @click="emit('remind')">Ligar de novo</button>
+      </p>
     </fieldset>
     <p class="publib-keys">No teclado: espaço avança uma tela, Shift + espaço volta{{ view === 'pdf' ? ', e as setas passam a página' : ', e as teclas + e − mudam a letra' }}.</p>
   </Drawer>

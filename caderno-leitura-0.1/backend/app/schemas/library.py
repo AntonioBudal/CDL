@@ -115,11 +115,20 @@ class ReadingTitle(BaseModel):
     unit: int
 
 
+class ReadingChapter(BaseModel):
+    """Capítulo do livro (spec 138): menos do que o sumário, que tem todos os títulos."""
+    title: str
+    anchor: str
+    part: int
+    unit: int
+
+
 class ReadingIndexOut(BaseModel):
     parts: list[ReadingPlace]
     units: int
     letters: int
     toc: list[ReadingTitle]
+    chapters: list[ReadingChapter]
 
 
 class ReadingPartOut(BaseModel):

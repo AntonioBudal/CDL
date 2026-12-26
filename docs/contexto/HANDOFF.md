@@ -1,6 +1,6 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-12-23, na versão 0.14.0-alpha.6 (specs 130, 131, 134, 135, 136 e 137). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
+**Atualizado em:** 2026-12-26, na versão 0.14.0-alpha.7 (specs 130, 131, 134, 135, 136, 137 e 138). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
 **Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
 de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
 Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
@@ -9,7 +9,7 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ## 1. Onde estamos
 
-- **Em 2026-12-23:** versão **`0.14.0-alpha.6`**, roadmap **0.14 "Biblioteca aberta"**, com a
+- **Em 2026-12-26:** versão **`0.14.0-alpha.7`**, roadmap **0.14 "Biblioteca aberta"**, com a
   [spec 130](../../specs/130-biblioteca-publica/spec.md) entregue. **O número 13 não é mais usado** (nem versão, nem alpha,
   nem roadmap). Código em `backend/app/library/`, banco próprio `catalogo.db` com migrações em
   `backend/migrations_biblioteca/`, telas em `frontend/src/views/library/`. Desligada por padrão no código;
@@ -26,6 +26,11 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
   conferidos pelo usuário em 2026-12-24.
   A [spec 137](../../specs/137-levar-para-estudos/spec.md) (levar um livro para os estudos) está implementada, sem migração.
   No ar desde 2026-12-24. **Falta, com o usuário (T005):** levar um livro com a conta própria.
+  A [spec 138](../../specs/138-lembretes-de-anotacao/spec.md) (lembretes de anotação no leitor) está implementada, com a
+  migração **`0044`** (`books.library_work_id` e `chapters.library_anchor`) e os textos prontos na versão 2.
+  No ar desde 2026-12-26, com o banco ativo na `0044`. **Falta, com o
+  usuário (T016):** ler dois capítulos com a conta própria e aprovar o ritmo dos convites.
+  A **139** está reservada para anotação por voz: modelo aberto primeiro; um modelo próprio só depois do leitor de manuscritos.
 - **Em 2026-12-14:** versão **`0.12.1`** ([spec 129](../../specs/129-evolucao-da-leitura-nas-versoes/spec.md)): as
   entregas depois do fecho de um roadmap sobem o terceiro número. A tela "Evolução das versões" mostra essas
   atualizações e a linha do tempo da leitura de manuscritos (`frontend/src/data/readingHistory.ts`, Leitura 0.1 a
@@ -127,7 +132,7 @@ ainda sem as migrações `0041` a `0043` (procedimento do §3). Próximo roadmap
 ## 2. Como trabalhamos (decisões do usuário em vigor)
 
 - **Spec Kit:** spec, plano e tarefas **juntos** em `specs/NNN-*/`, uma aprovação por feature; depois, executar até o
-  fim sem parar em checkpoints. Próximo número livre de spec: **132**.
+  fim sem parar em checkpoints. Próximo número livre de spec: **140** (132 aprovada e à espera; 133 e 139 reservadas).
 - **Testes:** suítes completas (`npm test` e `pytest` inteiro) **a cada 5 features**; entre elas, `npm run build` e os
   testes novos da feature. Falha de feature anterior vai em **commit próprio**.
 - **Commit** logo depois do build (vale mesmo contra o AGENTS.md §6, por decisão do usuário). Mensagem em português,

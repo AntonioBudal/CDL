@@ -1311,6 +1311,7 @@ def generate_account_export_zip(
                 "id": ch.id,
                 "name": ch.name,
                 "position": ch.position,
+                "library_anchor": ch.library_anchor,
                 "studies": studies_data,
             })
 
@@ -1326,6 +1327,7 @@ def generate_account_export_zip(
             "isbn": book.isbn,
             "publisher": book.publisher,
             "publication_place": book.publication_place,
+            "library_work_id": book.library_work_id,
             "categories": [c.name for c in book.categories] if book.categories else [],
             "chapters": chapters_data,
         })

@@ -25,6 +25,9 @@ export const publicLibraryApi = {
 /** Só com sessão (spec 137): copia o livro para o acervo da pessoa. */
 export const libraryStudyApi = {
   find: (workId: number) => request<{ book_id: number | null }>(`/books/from-library/${workId}`),
+  /** Livro e capítulo dos estudos para uma anotação (spec 138). O navegador manda só a posição; `null`: livro sem capítulos. */
+  chapter: (workId: number, anchor: string | null) =>
+    request<{ book_id: number; chapter_id: number }>(`/books/from-library/${workId}/chapters`, send('POST', { anchor })),
   take: (workId: number) => request<{ book_id: number; created: boolean; cover_copied: boolean }>(`/books/from-library/${workId}`, send('POST')),
 }
 

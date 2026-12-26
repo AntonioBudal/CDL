@@ -55,6 +55,7 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       'Leitor que esconde as margens vazias, com página inteira, duas páginas e avanço por tela',
       'Modo leitura: o texto do livro se ajusta à tela, com letra, espaço e fundo à escolha',
       'Botão que leva um livro da biblioteca para os estudos, já com autor, capa e categoria',
+      'Lembretes para anotar durante a leitura, com a anotação guardada no capítulo certo dos estudos',
     ],
     features: [
       { id: 'F0.14.01', title: 'Biblioteca pública com leitura online e filtros por tema', done: true },
@@ -63,6 +64,7 @@ export const VERSION_HISTORY: RoadmapEntry[] = [
       { id: 'F0.14.04', title: 'Leitor com corte de margens, página inteira e duas páginas', done: true },
       { id: 'F0.14.05', title: 'Modo leitura com texto que se ajusta à tela', done: true },
       { id: 'F0.14.06', title: 'Levar um livro da biblioteca para os meus estudos', done: true },
+      { id: 'F0.14.07', title: 'Lembretes de anotação durante a leitura', done: true },
     ],
   },
   {

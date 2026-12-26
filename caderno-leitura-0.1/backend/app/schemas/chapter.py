@@ -33,5 +33,6 @@ class ChapterRead(OutputModel):
     book_id: int
     name: str
     position: int
+    library_anchor: str | None = None  # só para o dono (spec 138)
     created_at: datetime | None = None
     updated_at: datetime | None = None

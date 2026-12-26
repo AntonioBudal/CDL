@@ -11,6 +11,7 @@ import logging
 import os
 import re
 import zipfile
+from collections import Counter
 from dataclasses import dataclass, field
 from html import escape, unescape
 from pathlib import Path
@@ -22,11 +23,18 @@ from app.library.config import get_library_dir
 from app.library.models import Work
 
 # Suba ao mudar a divisão ou as classes: os livros são preparados de novo.
-VERSION = 1
+VERSION = 2
 # Tamanhos em bytes. Capítulos curtos vão juntos; capítulo longo é cortado entre dois blocos.
 MIN_PART, HEADING_PART, MAX_PART = 40_000, 90_000, 140_000
 MAX_DEPTH = 40
 RUN_CHARS = 1200
+# Títulos com menos letras do que isto entre eles formam um só nome, como no coletor (`_mark_chapters`).
+TITLE_GAP = 40
+# Menos letras do que isto antes da primeira marca é folha de rosto, e não um capítulo. É também a menor média, como no coletor.
+OPENING_LETTERS = 1200
+# Um capítulo maior do que esta parte do livro é dividido nos títulos que tem dentro.
+LARGEST_CHAPTER = 0.3
+MAX_NAME = 200
 IMAGE_NAME = re.compile(r"img\d{4,6}\.(?:png|jpg|gif|webp)")
 IMAGE_TYPES = {ext: f"image/{'jpeg' if ext == 'jpg' else ext}" for ext in IMAGES.values()}
 _SAFE = re.compile(r"[a-z0-9][a-z0-9_-]{0,119}", re.I)
@@ -56,6 +64,7 @@ class ReadingBook:
     units: int = 0
     letters: int = 0
     toc: list[dict] = field(default_factory=list)
+    chapters: list[dict] = field(default_factory=list)
 
 
 def count_letters(text: str) -> int:
@@ -222,7 +231,7 @@ class _Writer:
         self.open: list[Node] = []
         self.after_heading = False
         self.items: dict[int, int] = {}  # itens já escritos de cada lista numerada
-        self.anchors: dict[str, tuple[int, int]] = {}  # âncora -> (parte, trecho)
+        self.anchors: dict[str, tuple[int, int, int]] = {}  # âncora -> (parte, trecho, letras antes)
         self.start = (0, 0)
 
     def _put(self, text: str) -> None:
@@ -232,7 +241,7 @@ class _Writer:
     def _tag(self, node: Node, *, again: bool = False, unit: bool = False) -> str:
         anchor = node.attrs.get("id")
         if anchor and not again:
-            self.anchors[anchor] = (len(self.book.parts), self.book.units)
+            self.anchors[anchor] = (len(self.book.parts), self.book.units, self.book.letters)
         values = node.attrs
         if again:
             values = {k: v for k, v in values.items() if k != "id"}
@@ -344,9 +353,86 @@ def build(body: str, css: str, headings: list, work_id: int, key: str, sizes: di
     for anchor, level, title in headings:
         if (place := writer.anchors.get(_anchor(anchor))) is not None:
             book.toc.append({"title": title, "depth": min(3, level - top), "anchor": _anchor(anchor), "part": place[0], "unit": place[1]})
+    book.chapters = _chapters(headings, chapters, writer.anchors, book.letters)
     parts_of = {anchor: place[0] for anchor, place in writer.anchors.items()}
     book.parts = [_mark_links(part, number, parts_of) for number, part in enumerate(book.parts)]
     return book
+
+
+@dataclass
+class _Titles:
+    """Títulos seguidos, sem texto entre eles: um só começo."""
+    anchor: str
+    level: int
+    marked: bool
+    part: int
+    unit: int
+    letters: int
+    names: list[str]
+
+
+def _title_groups(headings: list, marked: set[str], anchors: dict[str, tuple[int, int, int]]) -> list[_Titles]:
+    groups: list[_Titles] = []
+    end = 0
+    for raw, level, title in headings:
+        anchor, title = _anchor(raw), " ".join(title.split())
+        if (place := anchors.get(anchor)) is None:
+            continue
+        part, unit, letters = place
+        if groups and anchor not in marked and letters - end < TITLE_GAP:
+            last = groups[-1]
+            last.level = min(last.level, level)
+            if title not in last.names:
+                last.names.append(title)
+        else:
+            groups.append(_Titles(anchor, level, anchor in marked, part, unit, letters, [title]))
+        end = letters + count_letters(title)
+    return groups
+
+
+def _chapters(headings: list, marked: set[str], anchors: dict[str, tuple[int, int, int]], total: int) -> list[dict]:
+    """Capítulos do livro (spec 138): as marcas do coletor, a abertura e as divisões de um trecho grande demais.
+
+    O coletor não marca a abertura quando nada vem antes dela, e às vezes marca só a folha de rosto e o livro inteiro.
+    """
+    groups = _title_groups(headings, marked, anchors)
+    starts = [i for i, g in enumerate(groups) if g.marked]
+    if not starts:
+        return []
+    if starts[0] and groups[0].letters < TITLE_GAP and groups[starts[0]].letters >= OPENING_LETTERS:
+        starts.insert(0, 0)
+    sections = {i: "" for i in starts}
+    waiting = list(starts)
+    while waiting:
+        i = waiting.pop()
+        after = next((s for s in sorted(sections) if s > i), len(groups))
+        end = groups[after].letters if after < len(groups) else total
+        if end - groups[i].letters <= total * LARGEST_CHAPTER:
+            continue
+        for level in range(1, 7):
+            inside = [n for n in range(i + 1, after) if groups[n].level <= level]
+            if len(inside) >= 2 and (end - groups[i].letters) / (len(inside) + 1) >= OPENING_LETTERS:
+                sections |= {n: groups[i].names[0] for n in inside}
+                waiting += inside
+                break
+    names: dict[int, str] = {}
+    section = ""
+    for i in sorted(sections):
+        names[i] = " — ".join(groups[i].names)
+        section = groups[i].names[0] if len(groups[i].names) > 1 else section
+        sections[i] = sections[i] or section
+    repeated = {name for name, count in Counter(names.values()).items() if count > 1}
+    seen: Counter[str] = Counter()
+    found = []
+    for i, name in names.items():
+        if name in repeated and sections[i] and sections[i] not in groups[i].names:
+            name = f"{sections[i]} — {name}"
+        name = name[:MAX_NAME].strip()
+        seen[name] += 1
+        if seen[name] > 1:
+            name = f"{name} ({seen[name]})"
+        found.append({"title": name, "anchor": groups[i].anchor, "part": groups[i].part, "unit": groups[i].unit})
+    return found
 
 
 def _mark_links(html: str, number: int, parts_of: dict[str, int]) -> str:
@@ -410,7 +496,8 @@ def _prepare(work_id: int, package: Path, key: str, target: Path) -> None:
         data = json.loads(archive.read("limpo.json"))
         sizes = _image_sizes(archive)
     book = build(data["body"], data.get("css", ""), data.get("headings", []), work_id, key, sizes)
-    index = {"parts": [{"unit": u, "letters": n} for u, n in book.starts], "units": book.units, "letters": book.letters, "toc": book.toc}
+    index = {"parts": [{"unit": u, "letters": n} for u, n in book.starts], "units": book.units, "letters": book.letters, "toc": book.toc,
+             "chapters": book.chapters}
     partial = target.with_suffix(".parte")
     try:
         with zipfile.ZipFile(partial, "w", zipfile.ZIP_DEFLATED) as archive:

@@ -2245,3 +2245,21 @@ Spec aprovada com as recomendações Q1 a Q5:
   (`specs/131-coletor-gutenberg/research.md`, seção 10). Ao medir, o serviço do site caiu às 02:05 e foi religado às 03:04; a causa
   provável é falta de memória, com o treino da IA rodando junto. Antes de medir algo pesado, ver se há treino em andamento.
 - **Próximo passo:** o usuário decide os 21 em conferência. A spec 132, já aprovada, começa depois de duas semanas de coleta.
+
+## F0.14.07 — Lembretes de anotação durante a leitura (2026-12-26)
+
+- **Spec:** `specs/138-lembretes-de-anotacao/` (as duas fatias). Versão `0.14.0-alpha.7`. Migração `0044`.
+- **Código:** capítulos em `backend/app/library/reading.py` (textos prontos na versão 2); destino em
+  `backend/app/services/library_to_study.py` e `POST /api/books/from-library/{id}/chapters`; regra do convite em
+  `frontend/src/utils/noteReminder.ts`, ligada ao leitor por `composables/useReadingNotes.ts`; cartão `NoteInvite.vue` e janela
+  `ReadingNote.vue`.
+- **Medição:** 107 de 110 livros com capítulos marcados têm a lista completa (97,3 %); detalhes no `research.md` da spec.
+- **Conferência no navegador:** livros fictícios, 320, 375 e 1366 px, modos PDF e Texto, os 10 temas (menor contraste 4,76:1), queda de
+  rede e sessão vencida no meio da anotação. A foto foi conferida com o motor de leitura simulado.
+- **Suítes completas:** próximo fecho no fim de mais três features.
+- **Armadilha:** no painel do navegador a rolagem suave junta várias telas num quadro só, e a regra trata isso como salto. Para testar o
+  convite, rolar direto e disparar o evento `scroll`; o relógio pode ser adiantado trocando `Date.now` antes de abrir o leitor.
+- **No ar desde 2026-12-26, às 15:39:** banco ativo na `0044`, com a cópia `caderno-pre-migracao-20261226-183947.db` conferida.
+  `/api/health` responde `0.14.0-alpha.7`, a rota nova responde 401 sem login e os textos prontos dos livros publicados foram refeitos.
+  Parar e ligar o serviço exige administrador: o usuário rodou um roteiro com os quatro passos do HANDOFF §3.
+- **Falta, com o usuário (T016):** ler dois capítulos com a própria conta e aprovar o ritmo.

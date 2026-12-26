@@ -61,6 +61,11 @@ function clearProgress() {
         A página em que você parou, o zoom e os marcadores ficam neste navegador e não são enviados a ninguém. Se você limpar os
         dados do navegador ou trocar de aparelho, eles não aparecem mais.
       </p>
+      <p>
+        Quem tem conta pode ligar lembretes de anotação. A escolha e os capítulos anotados, pulados ou deixados para depois também ficam só
+        neste navegador. Uma anotação ainda não salva fica só na aba aberta e some quando você sai da conta. As anotações salvas vão para os
+        seus estudos, no servidor do Leitorum, e não passam por nenhum serviço externo.
+      </p>
       <p v-if="cleared" role="status" class="notice">O progresso de leitura foi apagado deste navegador.</p>
       <p v-else-if="count">
         <button type="button" class="secondary" @click="clearProgress">Apagar o progresso de {{ plural(count, 'livro', 'livros') }}</button>

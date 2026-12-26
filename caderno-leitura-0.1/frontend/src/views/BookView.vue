@@ -377,6 +377,12 @@ const quickCapture = useQuickCapture()
 const trayCounts = ref<{ by_chapter: Record<string, number>; without_chapter: number }>({ by_chapter: {}, without_chapter: 0 })
 const trayRefreshKey = ref(0)
 let trayRequest: AbortController | null = null
+// Spec 138: volta ao leitor da biblioteca, no último ponto ou no começo do capítulo. O servidor só manda o vínculo ao dono.
+const libraryPath = computed(() => (book.value?.library_work_id ? `/biblioteca/obra/${book.value.library_work_id}/ler` : ''))
+const libraryChapter = computed(() => {
+  const anchor = selectedChapter.value?.library_anchor
+  return libraryPath.value && anchor?.startsWith('t-') ? { path: libraryPath.value, query: { capitulo: anchor } } : null
+})
 const isOwnBook = computed(() => !!book.value && book.value.can_edit !== false)
 
 async function loadTrayCounts() {
@@ -506,6 +512,16 @@ onBeforeUnmount(() => {
                   <template #default="{ close }">
                     <div class="book-mobile-actions-menu" role="menu">
                       <button
+                        v-if="libraryPath"
+                        type="button"
+                        class="dropdown-item"
+                        role="menuitem"
+                        @click="router.push(libraryPath); close()"
+                      >
+                        <Icon name="book" :size="16" />
+                        <span>Ler na biblioteca</span>
+                      </button>
+                      <button
                         type="button"
                         class="dropdown-item"
                         role="menuitem"
@@ -581,6 +597,18 @@ onBeforeUnmount(() => {
             <Icon :name="isFocusMode ? 'minimize-2' : 'maximize-2'" :size="16" />
             <span class="btn-pill-label">{{ isFocusMode ? 'Sair do foco' : 'Modo foco' }}</span>
           </button>
+
+          <!-- Spec 138: o livro veio da biblioteca -->
+          <RouterLink
+            v-if="libraryPath"
+            class="button secondary icon-action-btn"
+            :to="libraryPath"
+            title="Ler na biblioteca"
+            aria-label="Ler na biblioteca"
+          >
+            <Icon name="book" :size="16" />
+            <span class="btn-pill-label">Ler na biblioteca</span>
+          </RouterLink>
 
           <!-- Exportar Anotações -->
           <button
@@ -944,6 +972,7 @@ onBeforeUnmount(() => {
                   :compact="true"
                   @update:model-value="setViewMode"
                 />
+                <RouterLink v-if="libraryChapter" class="button secondary" :to="libraryChapter">Ler este capítulo</RouterLink>
                 <RouterLink class="button primary import-btn" :to="{ name: 'import', query: { book: book.id, chapter: selectedChapter.id } }">
                   Importar estudo
                 </RouterLink>

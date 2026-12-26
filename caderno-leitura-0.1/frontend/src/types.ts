@@ -140,6 +140,8 @@ export interface Book {
   isbn?: string | null
   publisher?: string | null
   publication_place?: string | null
+  /** Livro da biblioteca que deu origem a este (spec 138); só para o dono. */
+  library_work_id?: number | null
   created_at?: string | null
   updated_at?: string | null
   deleted_at?: string | null
@@ -209,6 +211,8 @@ export interface Chapter {
   book_id: number
   name: string
   position: number
+  /** O mesmo capítulo no livro da biblioteca (spec 138); só para o dono. */
+  library_anchor?: string | null
   created_at?: string | null
   updated_at?: string | null
 }

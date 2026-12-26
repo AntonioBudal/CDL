@@ -137,6 +137,10 @@ onMounted(load)
       <ul>
         <li>Os dados ficam no banco SQLite deste servidor.</li>
         <li>
+          No leitor da biblioteca, a página em que você parou, os marcadores e os lembretes de anotação ficam só no navegador. Uma anotação
+          ainda não salva fica na aba aberta e é apagada ao sair da conta.
+        </li>
+        <li>
           A exportação completa (.zip com os estudos em Markdown, os dados em JSON e as imagens) fica na
           <a href="?tab=conta" @click.prevent="emit('open-account')">aba Conta</a>.
         </li>

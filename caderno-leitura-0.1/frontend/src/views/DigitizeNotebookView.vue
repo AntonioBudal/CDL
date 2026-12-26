@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import { RouterLink } from 'vue-router'
+import { RouterLink, useRoute } from 'vue-router'
+import { libraryStudyApi, publicLibraryApi } from '../api/publicLibrary'
 import { api, errorMessage } from '../services/api'
 import { isTransientDigitizeError, useDigitizeDraft, type UncertainLine } from '../composables/useDigitizeDraft'
+import { useNoteReminders } from '../composables/useNoteReminders'
 import { useUnsavedChanges } from '../composables/useUnsavedChanges'
 import EmptyState from '../components/ui/EmptyState.vue'
 import PhotoCropper from '../components/digitize/PhotoCropper.vue'
@@ -14,12 +16,21 @@ import { DIGITIZE_ACCEPT, DIGITIZE_EXIT_SHORTCUTS, DIGITIZE_SECTIONS } from '../
 import { ORGANIZE_SECTIONS, type OrganizeSection } from '../types/organize'
 import type { OrganizeReviewItem } from '../composables/useSectionOrganizer'
 import type { MediaUsage } from '../types/media'
+import { workIdFromSlug } from '../utils/libraryFormat'
 import { VAULT_STATE_TEXT, shortDate, usageText } from '../utils/mediaFormat'
+
+// Vindo do leitor da biblioteca (spec 138): só o número do livro e a posição do capítulo; o resto é o servidor que diz.
+const route = useRoute()
+const readerWork = workIdFromSlug(route.query.obra ?? '')
+const readerAnchor = typeof route.query.capitulo === 'string' && route.query.capitulo ? route.query.capitulo : null
+const readerPath = readerWork === null ? '' : `/biblioteca/obra/${readerWork}/ler`
+const readerPlace = ref<{ book: string; chapter: string } | null>(null)
 
 const draft = useDigitizeDraft({
   status: api.getDigitizeStatus,
   preview: api.previewDigitize,
   createStudy: api.createStudy,
+  readerDestination: () => libraryStudyApi.chapter(readerWork!, readerAnchor),
   organize: api.organizeText,
   storePhoto: api.storeStudyPhoto,
   sendFeedback: api.sendOrganizerFeedback,
@@ -60,6 +71,20 @@ const photoBlocked = computed(() => {
   return ''
 })
 watch(photoBlocked, (blocked) => { if (blocked) state.keepPhoto = false })
+
+async function loadReaderPlace() {
+  if (readerWork === null) return
+  try {
+    const work = await publicLibraryApi.work(readerWork)
+    const chapters = work.has_text ? (await publicLibraryApi.textIndex(readerWork)).chapters : []
+    const chapter = chapters.find((c) => c.anchor === readerAnchor)
+    if (readerAnchor !== null && !chapter) return // capítulo desconhecido: a pessoa escolhe o destino
+    readerPlace.value = { book: work.title, chapter: chapter?.title ?? 'Anotações de leitura' }
+    state.fromReader = true
+  } catch {
+    // livro fora do ar: valem as listas de livro e capítulo
+  }
+}
 
 async function loadMediaUsage() {
   try {
@@ -206,6 +231,8 @@ const extraWarnings = computed(() => organizer.state.warnings.filter(warning => 
 
 async function save() {
   if (await draft.save()) {
+    // O capítulo foi anotado: o leitor não convida de novo.
+    if (state.fromReader && readerWork !== null && readerAnchor) useNoteReminders().mark(readerWork, readerAnchor, 'anotado')
     await nextTick()
     resultHeading.value?.focus()
   }
@@ -232,6 +259,7 @@ onMounted(() => {
   void loadOrganizeStatus()
   void loadBooks()
   void loadMediaUsage()
+  void loadReaderPlace()
 })
 onBeforeUnmount(() => {
   statusRequest.abort()
@@ -249,6 +277,10 @@ onBeforeUnmount(() => {
       <p class="digitize-lead">
         Fotografe uma página do seu caderno. O Leitorum lê o texto manuscrito, você revisa e salva como estudo.
       </p>
+      <div v-if="readerPath" class="reader-return">
+        <p v-if="readerPlace && state.fromReader">Vai para <strong>{{ readerPlace.chapter }}</strong>, em {{ readerPlace.book }}.</p>
+        <RouterLink class="button secondary" :to="readerPath"><Icon name="chevron-left" :size="18" aria-hidden="true" /> Voltar à leitura</RouterLink>
+      </div>
     </header>
 
     <!-- Verificando o motor -->
@@ -347,7 +379,8 @@ onBeforeUnmount(() => {
         <RouterLink to="/minhas-imagens">Abrir Minhas imagens</RouterLink>
       </p>
       <div class="actions">
-        <RouterLink class="button primary" :to="{ name: 'study', params: { bookId: state.bookId, studyId: state.saved.id } }">Abrir estudo</RouterLink>
+        <RouterLink v-if="readerPath" class="button primary" :to="readerPath">Voltar à leitura</RouterLink>
+        <RouterLink class="button" :class="readerPath ? 'secondary' : 'primary'" :to="{ name: 'study', params: { bookId: state.bookId, studyId: state.saved.id } }">Abrir estudo</RouterLink>
         <button type="button" class="secondary" @click="startAnother">Digitalizar outra página</button>
       </div>
     </section>
@@ -454,6 +487,12 @@ onBeforeUnmount(() => {
 
         <section class="destination" aria-labelledby="destination-heading">
           <h3 id="destination-heading">Salvar como estudo</h3>
+          <div v-if="state.fromReader && readerPlace" class="notice reader-destination">
+            <p>Livro: <strong>{{ readerPlace.book }}</strong><br />Capítulo: <strong>{{ readerPlace.chapter }}</strong></p>
+            <button type="button" class="secondary" @click="state.fromReader = false">Trocar o destino</button>
+          </div>
+          <template v-else>
+          <button v-if="readerPlace" type="button" class="secondary" @click="state.fromReader = true">Usar o capítulo do leitor</button>
           <div v-if="booksError" class="notice error" role="alert">
             <p>{{ booksError }}</p>
             <button type="button" class="secondary" @click="loadBooks">Tentar novamente</button>
@@ -470,16 +509,17 @@ onBeforeUnmount(() => {
             Este livro ainda não tem capítulos.
             <RouterLink class="text-link" :to="{ name: 'book', params: { bookId: selectedBook.id } }">Adicionar capítulo</RouterLink>
           </p>
+          </template>
 
           <div class="destination-grid">
-            <div class="field">
+            <div v-if="!state.fromReader" class="field">
               <label for="digitize-book">Livro</label>
               <select id="digitize-book" v-model="state.bookId" required :disabled="booksLoading || books.length === 0">
                 <option value="">{{ booksLoading ? 'Carregando livros…' : 'Selecione um livro' }}</option>
                 <option v-for="book in books" :key="book.id" :value="String(book.id)">{{ book.title }}</option>
               </select>
             </div>
-            <div class="field">
+            <div v-if="!state.fromReader" class="field">
               <label for="digitize-chapter">Capítulo</label>
               <select id="digitize-chapter" v-model="state.chapterId" required :disabled="chaptersLoading || !state.bookId || chapters.length === 0">
                 <option value="">{{ chaptersLoading ? 'Carregando capítulos…' : 'Selecione um capítulo' }}</option>
@@ -593,6 +633,21 @@ onBeforeUnmount(() => {
 
 .digitize-header h1 {
   margin: 0;
+}
+
+.reader-return,
+.reader-destination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: calc(var(--space-unit) * 0.75);
+}
+
+.reader-return p,
+.reader-destination p {
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .digitize-lead {

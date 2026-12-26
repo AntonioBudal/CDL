@@ -1,14 +1,18 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, shallowRef, useTemplateRef } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, shallowRef, useTemplateRef, watch } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
 import { publicLibraryApi } from '../../api/publicLibrary'
 import BookText from '../../components/public-library/BookText.vue'
+import NoteInvite from '../../components/public-library/NoteInvite.vue'
 import PdfPages, { type OutlineEntry } from '../../components/public-library/PdfPages.vue'
 import Drawer from '../../components/ui/Drawer.vue'
 import EmptyState from '../../components/ui/EmptyState.vue'
 import ReaderDisplay from '../../components/public-library/ReaderDisplay.vue'
+import ReadingNote from '../../components/public-library/ReadingNote.vue'
 import ErrorNoticeCard from '../../components/ui/ErrorNoticeCard.vue'
 import Icon from '../../components/ui/Icon.vue'
+import { useAuth } from '../../composables/useAuth'
+import { useReadingNotes, type NoteAnchor } from '../../composables/useReadingNotes'
 import { useReadingProgress, type BookProgress } from '../../composables/useReadingProgress'
 import { clampLetter, firstView, useReaderSettings, type ReaderView } from '../../composables/useReaderSettings'
 import { updateSeoMeta } from '../../composables/useSeoMeta'
@@ -23,6 +27,7 @@ import { fractionAt, titleAt, type Place, type ReadingTitle } from '../../utils/
 const route = useRoute()
 const progress = useReadingProgress()
 const { settings, update, touch } = useReaderSettings()
+const { isAuthenticated } = useAuth()
 const pdf = useTemplateRef('pdf')
 const text = useTemplateRef('text')
 const work = ref<WorkDetail | null>(null)
@@ -51,6 +56,8 @@ const canSpread = ref(wideEnough?.matches ?? false)
 const isFull = ref(false)
 const canFull = typeof document !== 'undefined' && document.fullscreenEnabled === true
 let startPage = 1
+/** `?capitulo=`: vindo dos estudos, o livro abre no começo dele (spec 138, US5). */
+const wantedChapter = typeof route.query.capitulo === 'string' ? route.query.capitulo : ''
 let startPlace: Place = { unit: 0, offset: 0 }
 /** O mesmo trecho nos dois modos, para ir e voltar sem sair do lugar. */
 let pair: { page: number; place: Place } | null = null
@@ -70,6 +77,13 @@ const toc = computed(() => finder.value?.index.toc ?? [])
 const fraction = computed(() => (finder.value ? fractionAt(finder.value.index, place.value) : 0))
 const chapter = computed(() => titleAt(toc.value, place.value.unit))
 const atEnd = computed(() => finder.value !== null && lastUnit.value >= finder.value.index.units - 1)
+/** Capítulos para as anotações: `null` até o índice do texto chegar; nenhum no livro que só tem PDF. */
+const noIndex = ref(false)
+const chapters = computed(() => finder.value?.index.chapters ?? (work.value && (!hasText.value || noIndex.value) ? [] : null))
+const workId = computed(() => work.value?.id ?? null)
+const pageLabel = (value: number) => (view.value === 'pdf' ? `p. ${Math.round(value)}` : `${Math.min(100, Math.round(((value - 1) / Math.max(1, pages.value - 1)) * 100))}%`)
+const notes = useReadingNotes({ workId, signedIn: isAuthenticated, settings, chapters, label: pageLabel })
+const noteSource = computed(() => (view.value === 'pdf' ? `Página ${page.value}` : `${percent.value}% do livro`))
 const percent = computed(() => (atEnd.value ? 100 : Math.min(99, Math.floor(fraction.value * 100))))
 
 async function load() {
@@ -90,7 +104,7 @@ async function load() {
     zoom.value = before?.zoom ?? 0
     pages.value = found.file.pages ?? before?.pages ?? 0
     let wanted = firstView(settings.value.view, before ? (before.text ? 'texto' : 'pdf') : null, touch, found.has_text === true)
-    if (wanted === 'texto' || (before?.text && found.has_text)) {
+    if (wanted === 'texto' || ((before?.text || wantedChapter) && found.has_text)) {
       try {
         await prepare(found, wanted, before)
       } catch (err) {
@@ -111,20 +125,33 @@ async function load() {
   }
 }
 
+/** Âncora desconhecida: vale o último ponto lido. */
+function chapterPlace(known: BookFinder): Place | null {
+  const found = wantedChapter ? known.index.chapters.find((c) => c.anchor === wantedChapter) : undefined
+  return found ? { unit: found.unit, offset: 0 } : null
+}
+
 /** Deixa pronto o ponto de abertura, mesmo que a última leitura tenha sido no outro modo. */
 async function prepare(found: WorkDetail, wanted: ReaderView, before: BookProgress | undefined) {
   const known = await openFinder(found.id)
+  const point = chapterPlace(known) ?? before?.text
   if (wanted === 'texto') {
-    startPlace = before?.text ?? (before && before.page > 1 ? await withPdf(found.file!.url, (source) => known.placeOfPage(source, before.page)) : { unit: 0, offset: 0 })
+    startPlace = point ?? (before && before.page > 1 ? await withPdf(found.file!.url, (source) => known.placeOfPage(source, before.page)) : { unit: 0, offset: 0 })
     place.value = startPlace
-  } else if (before?.text) {
-    startPage = (await withPdf(found.file!.url, (source) => known.pageOfPlace(source, before.text!))) ?? before.page
+  } else if (point) {
+    startPage = (await withPdf(found.file!.url, (source) => known.pageOfPlace(source, point))) ?? before?.page ?? 1
   }
 }
 
+let finding: Promise<BookFinder> | null = null
+
+/** Um índice por livro, mesmo com dois pedidos ao mesmo tempo. */
 async function openFinder(id: number): Promise<BookFinder> {
-  finder.value ??= createBookFinder(await publicLibraryApi.textIndex(id), async (part) => (await publicLibraryApi.textPart(id, part)).html)
-  return finder.value
+  if (finder.value) return finder.value
+  finding ??= publicLibraryApi.textIndex(id)
+    .then((index) => (finder.value ??= createBookFinder(index, async (part) => (await publicLibraryApi.textPart(id, part)).html)))
+    .finally(() => { finding = null })
+  return finding
 }
 
 /** Usa o PDF já aberto na tela ou abre um só para a procura. */
@@ -176,10 +203,93 @@ async function switchTo(next: ReaderView) {
 
 const estimatedPage = () => Math.min(pages.value, Math.round(fraction.value * (pages.value - 1)) + 1)
 
-function onPlace(next: Place, last: number) {
+function onPlace(next: Place, last: number, jump: boolean) {
   place.value = next
   lastUnit.value = last
   saveSoon()
+  // O avanço no livro, em páginas: assim a regra é a mesma nos dois modos.
+  notes.track({ page: 1 + fraction.value * Math.max(0, pages.value - 1), unit: next.unit, end: atEnd.value, jump: jump && !nearChapter })
+}
+
+// ---------------------------------------------------------------- lembretes de anotação (spec 138)
+
+/** Passar pelo botão para o capítulo que já está na próxima página é continuar lendo. */
+let nearChapter = false
+let settling: ReturnType<typeof setTimeout> | undefined
+let jumped = true
+/** Trecho em que cada página do PDF começa. */
+const unitOfPage = new Map<number, number | null>()
+
+/** O convite por capítulo precisa do índice também no modo PDF. Sem sessão ou com os lembretes desligados, nada é pedido. */
+async function learnChapters(): Promise<void> {
+  const w = work.value
+  if (!w || finder.value || !hasText.value) return
+  noIndex.value = false
+  try {
+    await openFinder(w.id)
+  } catch {
+    noIndex.value = true
+  }
+}
+
+async function locate(target: number): Promise<number | null> {
+  const known = finder.value
+  const open = pdf.value?.document()
+  if (!known?.index.chapters.length || !open) return null
+  if (!unitOfPage.has(target)) {
+    try {
+      unitOfPage.set(target, (await known.findPage({ pages: open.numPages, text: (n) => pageText(open, n) }, target))?.unit ?? null)
+    } catch {
+      return null // sem conexão: o convite deste ponto fica de fora
+    }
+  }
+  return unitOfPage.get(target) ?? null
+}
+
+/** Conta a página do PDF depois que ela para na tela. */
+function trackPage(jump: boolean) {
+  jumped ||= jump
+  clearTimeout(settling)
+  const at = Date.now()
+  settling = setTimeout(async () => {
+    const target = page.value
+    const unit = isAuthenticated.value && settings.value.reminders !== 'desligados' ? await locate(target) : null
+    if (closed || view.value !== 'pdf' || page.value !== target) return
+    notes.track({ page: target, unit, end: target >= pages.value, jump: jumped, at })
+    jumped = false
+  }, 500)
+}
+
+watch([workId, isAuthenticated, () => settings.value.reminders, displayOpen], ([id, signedIn, reminders, showing]) => {
+  if (id !== null && signedIn && (reminders !== 'desligados' || showing)) void learnChapters()
+})
+
+async function openNote() {
+  panelOpen.value = false
+  if (view.value === 'pdf') {
+    await learnChapters()
+    const unit = await locate(page.value)
+    if (closed) return
+    if (unit !== null) notes.track({ page: page.value, unit, end: false })
+  }
+  if (noIndex.value) return say('Não foi possível ler os capítulos deste livro. Confira a conexão e tente de novo.')
+  notes.annotate()
+}
+
+function closeNote() {
+  notes.close()
+  setTimeout(focusBook, 0)
+}
+
+function noteSaved(anchor: NoteAnchor) {
+  notes.saved(anchor)
+  say('Anotação salva nos seus estudos.')
+  setTimeout(focusBook, 0)
+}
+
+function answer(action: () => void) {
+  action()
+  focusBook()
 }
 
 function onTextReady() {
@@ -189,8 +299,12 @@ function onTextReady() {
 
 /** Avisa sem fechar o livro: a leitura continua onde estava. */
 function warn(err: unknown) {
+  say(readFailure(err))
+}
+
+function say(message: string) {
   if (closed) return
-  notice.value = readFailure(err)
+  notice.value = message
   clearTimeout(noticeTimer)
   noticeTimer = setTimeout(() => { notice.value = '' }, 6000)
 }
@@ -213,8 +327,11 @@ function goTitle(entry: ReadingTitle) {
 function turnChapter(step: -1 | 1) {
   const now = toc.value[chapter.value]
   const target = step === -1 && now && place.value.unit > now.unit + 1 ? now : toc.value.find((_, i) => i === chapter.value + step)
-  if (target) goTitle(target)
-  else text.value?.turnScreen(step)
+  if (target) {
+    const ahead = finder.value ? (fractionAt(finder.value.index, { unit: target.unit, offset: 0 }) - fraction.value) * pages.value : Infinity
+    nearChapter = step === 1 && ahead <= 1
+    void text.value?.goTo({ unit: target.unit, offset: 0 }, target.anchor).catch(warn).finally(() => { nearChapter = false })
+  } else text.value?.turnScreen(step)
 }
 
 /** Marcadores valem nos dois modos (FR-008): o do outro modo é procurado na hora. */
@@ -253,6 +370,8 @@ function retry() {
   pages.value = 0
   ready.value = false
   finder.value = null
+  noIndex.value = false
+  unitOfPage.clear()
   work.value = null
   void load()
 }
@@ -272,10 +391,11 @@ function saveSoon() {
   saving = setTimeout(saveNow, 700)
 }
 
-function onPage(value: number) {
+function onPage(value: number, jump: boolean) {
   page.value = value
   typed.value = String(value)
   saveSoon()
+  trackPage(jump)
 }
 
 function onLoaded(count: number) {
@@ -349,7 +469,7 @@ async function toggleFull() {
 
 function onKey(event: KeyboardEvent) {
   const typing = event.target instanceof Element && event.target.closest('input, select, textarea') !== null
-  if (panelOpen.value || displayOpen.value || event.ctrlKey || event.metaKey || event.altKey || typing) return
+  if (panelOpen.value || displayOpen.value || notes.open.value || event.ctrlKey || event.metaKey || event.altKey || typing) return
   const onControl = event.target instanceof Element && event.target.closest('button, a') !== null
   if (event.key === ' ' && onControl) return // espaço aciona o botão em foco
   if (view.value === 'texto') {
@@ -391,6 +511,7 @@ onBeforeUnmount(() => {
   onHide()
   closed = true
   clearTimeout(noticeTimer)
+  clearTimeout(settling)
   window.removeEventListener('keydown', onKey)
   window.removeEventListener('pagehide', onHide)
   wideEnough?.removeEventListener('change', onWidth)
@@ -444,6 +565,13 @@ onBeforeUnmount(() => {
         :mode="settings.mode" :crop="settings.crop" :tap="settings.tap" :rtl="isRtl(work.language)"
         @loaded="onLoaded" @page="onPage" @scale="scale = $event" @outline="outline = $event" @failed="onFailed"
       />
+      <!-- A região viva existe antes do convite, para ele ser anunciado sem mudar o foco (FR-004). -->
+      <div aria-live="polite">
+        <NoteInvite
+          v-if="notes.card.value && !notes.open.value" :card="notes.card.value" :language="work.language"
+          @annotate="notes.annotate" @later="answer(notes.later)" @skip="answer(notes.skip)" @off="answer(notes.turnOff)"
+        />
+      </div>
       <div v-if="view === 'texto'" class="publib-reader-bar" role="toolbar" aria-label="Navegação do livro">
         <button type="button" class="quiet publib-tool" :aria-label="toc.length ? 'Capítulo anterior' : 'Voltar uma tela'" :disabled="!ready" @click="turnChapter(-1)"><Icon name="chevron-left" /></button>
         <span class="publib-where"><strong>{{ percent }}%</strong> <span :lang="work.language">{{ toc[chapter]?.title }}</span></span>
@@ -469,9 +597,17 @@ onBeforeUnmount(() => {
     </template>
     <p v-else class="publib-reader-loading" role="status">Abrindo o livro…</p>
 
-    <ReaderDisplay :open="displayOpen" :settings="settings" :zoom="zoom" :can-spread="canSpread" :view="view" :has-text="hasText" @close="closeDisplay" @mode="setMode" @change="update" @view="chooseView" />
+    <ReaderDisplay :open="displayOpen" :settings="settings" :zoom="zoom" :can-spread="canSpread" :view="view" :has-text="hasText"
+      :signed-in="isAuthenticated" :has-chapters="chapters === null ? null : chapters.length > 0" :reminders-off="notes.isOff.value" @remind="notes.turnOn"
+      @close="closeDisplay" @mode="setMode" @change="update" @view="chooseView" />
+
+    <ReadingNote
+      v-if="isAuthenticated && work" :open="notes.open.value" :work-id="work.id" :title="work.title" :language="work.language" :chapters="chapters ?? []"
+      :target="notes.target.value" :pending="notes.pending.value" :location="notes.location" :source="noteSource" @close="closeNote" @saved="noteSaved"
+    />
 
     <Drawer :open="panelOpen" title="Sumário e marcadores" width="380px" @close="panelOpen = false">
+      <button v-if="isAuthenticated" type="button" class="secondary publib-note-now" @click="openNote"><Icon name="pencil" :size="18" /> <span>Anotar agora</span></button>
       <h3 class="publib-panel-heading">Marcadores</h3>
       <ul v-if="marks.length || (hasText && textMarks.length)" class="publib-panel-list">
         <li v-for="mark in marks" :key="mark"><button type="button" class="quiet" @click="jump(() => openPageMark(mark))">Página {{ mark }}</button></li>
@@ -620,6 +756,11 @@ onBeforeUnmount(() => {
 .publib-panel-heading {
   margin: 1rem 0 0.25rem;
   font-size: 1rem;
+}
+
+.publib-note-now {
+  width: 100%;
+  min-height: 44px;
 }
 
 .publib-panel-list {

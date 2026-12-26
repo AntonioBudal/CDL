@@ -29,7 +29,7 @@ Levantado pelo `git log` (mensagens `versão …`, `feature — …`, `docs — 
 | 0.11 | Motores de estudo | 2026-11-09 | 2026-11-14 | 11 | 103–113 | Fechado (`0.11.0`) |
 | [0.12](contexto/ROADMAP-0.12.md) | Comunidade, ecossistema e versões (antigo "1.0") | 2026-11-14 | 2026-11-16 | 10 | 114–123 | Fechado (`0.12.0`) |
 | pós-0.12 | Modelo de língua na digitalização | 2026-12-10 | 2026-12-10 (`70f46e5`) | 1 | 124 | Entregue; versão **a confirmar** (`VERSION` segue `0.12.0`) |
-| 0.14 | Biblioteca aberta | 2026-12-23 | — | a definir | 130, 131, 134, 135, 136, 137 | Em andamento (`0.14.0-alpha.6`); o 0.13 foi pulado |
+| 0.14 | Biblioteca aberta | 2026-12-23 | — | a definir | 130, 131, 134, 135, 136, 137, 138 | Em andamento (`0.14.0-alpha.7`); o 0.13 foi pulado |
 | 0.13–0.16 (numeração antiga) | Leitor geral de manuscritos | 2026-11-16 (v2) e 2026-11-20 (v3) | — | — | — | Planejados no [document-intelligence](../document-intelligence/docs/replanejamento-0.13/08-roadmaps-v3-leitor-geral.md); por ora só experimentos `EXP-0xx` |
 
 O 0.10 e o 0.11 não têm documento `ROADMAP-0.x.md` próprio: o plano mestre de 2026-11-01 e as tabelas de

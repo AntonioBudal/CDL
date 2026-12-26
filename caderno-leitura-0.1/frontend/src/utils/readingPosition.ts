@@ -12,7 +12,9 @@ export interface Place {
 }
 export interface ReadingPartStart { unit: number; letters: number }
 export interface ReadingTitle { title: string; depth: number; anchor: string; part: number; unit: number }
-export interface ReadingIndex { parts: ReadingPartStart[]; units: number; letters: number; toc: ReadingTitle[] }
+/** Começo de capítulo (spec 138): menos do que o sumário, que traz todos os títulos. */
+export type ReadingChapter = Omit<ReadingTitle, 'depth'>
+export interface ReadingIndex { parts: ReadingPartStart[]; units: number; letters: number; toc: ReadingTitle[]; chapters: ReadingChapter[] }
 /** Letras de uma parte e onde cada trecho começa nelas. */
 export interface PartStream { first: number; text: string; starts: number[] }
 export interface Probe { text: string; at: number }
@@ -105,7 +107,7 @@ export function fractionAt(index: ReadingIndex, place: Place): number {
 }
 
 /** Título em que o trecho está; -1 antes do primeiro. */
-export function titleAt(toc: readonly ReadingTitle[], unit: number): number {
+export function titleAt(toc: readonly Pick<ReadingTitle, 'unit'>[], unit: number): number {
   let found = -1
   for (const [i, entry] of toc.entries()) if (entry.unit <= unit) found = i
   return found

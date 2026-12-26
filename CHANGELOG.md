@@ -19,6 +19,24 @@ a do último commit do roadmap, marcada com "(último commit)".
 - Coletor da biblioteca: livro grande ganha mais tempo de conversão, e o que não cabe na memória do computador é recusado com motivo.
   A conversão de livro grande para sozinha se a memória livre ficar curta, e falta de memória não gasta mais as tentativas do livro.
 
+## [0.14.0-alpha.7] - 2026-12-26
+
+Sétima entrega do roadmap 0.14 ([spec 138](specs/138-lembretes-de-anotacao/spec.md)). Migração `0044` no banco do acervo.
+
+### Adicionado
+
+- Lembretes de anotação no leitor da biblioteca, para quem está logado: um convite no fim de cada capítulo ou a cada 5, 10, 20 ou 30
+  páginas. Vêm desligados. O convite não cobre o texto e aceita "Anotar", "Depois" e "Pular"; dá para desligar só naquele livro.
+- A anotação vai para o livro e o capítulo certos dos estudos, criados na hora se faltarem: pensamento rápido, texto nas 4 seções
+  ou foto do papel. "Anotar agora", em "Sumário e marcadores", vale também com os lembretes desligados.
+- "Digitalizar caderno" recebe o capítulo aberto no leitor e tem um botão para voltar à leitura.
+- Na página do livro dos estudos, "Ler na biblioteca" e "Ler este capítulo" abrem o leitor no ponto certo.
+
+### Mudado
+
+- Duas edições da biblioteca com o mesmo título e autor passam a ser livros separados nos estudos.
+- "Seus dados" e "Sobre a biblioteca" dizem o que os lembretes guardam no navegador.
+
 ## [0.14.0-alpha.6] - 2026-12-23
 
 Sexta entrega do roadmap 0.14 ([spec 137](specs/137-levar-para-estudos/spec.md)).

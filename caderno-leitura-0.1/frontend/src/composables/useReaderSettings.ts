@@ -6,6 +6,8 @@ export const SETTINGS_KEY = 'leitorum_leitor'
 export const MIN_LETTER = 14
 export const MAX_LETTER = 32
 const VERSION = 1
+/** De quantas em quantas páginas convidar a anotar (spec 138). */
+export const REMINDER_PAGES = [5, 10, 20, 30] as const
 const MODES: readonly FitMode[] = ['largura', 'pagina', 'duas']
 
 export type ReaderView = 'pdf' | 'texto'
@@ -13,11 +15,14 @@ export type LetterFont = 'serifa' | 'sem-serifa'
 export type TextPaper = 'claro' | 'sepia' | 'escuro'
 export type Spacing = 'justo' | 'normal' | 'amplo'
 export type Column = 'estreita' | 'media' | 'larga'
+export type Reminders = 'desligados' | 'capitulo' | 'paginas'
 
 export interface ReaderSettings {
   mode: FitMode; crop: boolean; tap: boolean
   /** `null`: a pessoa ainda não escolheu. */
   view: ReaderView | null; letter: number; font: LetterFont; spacing: Spacing; column: Column; paper: TextPaper
+  /** Lembretes de anotação (spec 138): só valem para quem está logado. */
+  reminders: Reminders; every: number
 }
 /** O que o aparelho sugere na primeira visita. */
 export interface ReaderDefaults { touch: boolean; dark: boolean }
@@ -25,9 +30,9 @@ type Store = Pick<Storage, 'getItem' | 'setItem'>
 
 const CHOICES = {
   view: ['pdf', 'texto'], font: ['serifa', 'sem-serifa'], spacing: ['justo', 'normal', 'amplo'],
-  column: ['estreita', 'media', 'larga'], paper: ['claro', 'sepia', 'escuro'],
+  column: ['estreita', 'media', 'larga'], paper: ['claro', 'sepia', 'escuro'], reminders: ['desligados', 'capitulo', 'paginas'],
 } as const
-const NAMES = { view: 'leitor', font: 'fonte', spacing: 'linhas', column: 'coluna', paper: 'papel' } as const
+const NAMES = { view: 'leitor', font: 'fonte', spacing: 'linhas', column: 'coluna', paper: 'papel', reminders: 'lembretes' } as const
 
 export const clampLetter = (size: number) => Math.min(MAX_LETTER, Math.max(MIN_LETTER, Math.round(size)))
 
@@ -35,6 +40,7 @@ export function parseSettings(raw: string | null, { touch, dark }: ReaderDefault
   const settings: ReaderSettings = {
     mode: 'largura', crop: true, tap: touch,
     view: null, letter: touch ? 18 : 19, font: 'serifa', spacing: 'normal', column: 'media', paper: dark ? 'escuro' : 'claro',
+    reminders: 'desligados', every: 10,
   }
   try {
     const data = JSON.parse(raw ?? 'null') as Record<string, unknown> | null
@@ -43,6 +49,7 @@ export function parseSettings(raw: string | null, { touch, dark }: ReaderDefault
     if (typeof data.corte === 'boolean') settings.crop = data.corte
     if (typeof data.toque === 'boolean') settings.tap = data.toque
     if (typeof data.letra === 'number' && Number.isFinite(data.letra)) settings.letter = clampLetter(data.letra)
+    if ((REMINDER_PAGES as readonly unknown[]).includes(data.cada)) settings.every = data.cada as number
     for (const key of Object.keys(CHOICES) as (keyof typeof CHOICES)[]) {
       const value = data[NAMES[key]]
       if ((CHOICES[key] as readonly unknown[]).includes(value)) Object.assign(settings, { [key]: value })
@@ -101,6 +108,7 @@ export function useReaderSettings(storage: Store | null = browserStorage(), defa
       storage?.setItem(SETTINGS_KEY, JSON.stringify({
         v: VERSION, modo: s.mode, corte: s.crop, toque: s.tap,
         leitor: s.view, letra: s.letter, fonte: s.font, linhas: s.spacing, coluna: s.column, papel: paperChosen ? s.paper : undefined,
+        lembretes: s.reminders, cada: s.every,
       }))
     } catch {
       // sem espaço ou bloqueado: vale só nesta página
