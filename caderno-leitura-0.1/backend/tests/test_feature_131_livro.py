@@ -239,6 +239,48 @@ def test_edge_travado_e_encerrado_sem_tocar_em_outros(tmp_path):
     assert not list(tmp_path.glob("edge-*")) and not (tmp_path / "livro.pdf").exists()
 
 
+def test_pouca_memoria_no_meio_encerra_so_o_edge_do_coletor(tmp_path):
+    book = clean_it(tmp_path)
+    fake = tmp_path / ("edge.cmd" if os.name == "nt" else "edge.sh")
+    fake.write_text(f'@"{sys.executable}" -c "import time; time.sleep(60)"\r\n' if os.name == "nt" else "#!/bin/sh\nsleep 60\n")
+    fake.chmod(0o755)
+    other = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(60)"])
+    asked = []
+    book.chars = 4_000_000
+    try:
+        start = time.monotonic()
+        with pytest.raises(render_pdf.RenderError, match="memória"):
+            # Um aperto passageiro não derruba a conversão; só o que continua.
+            render_pdf.render(book, IMPRINT, tmp_path, edge=fake, roomy=lambda: asked.append(1) or len(asked) == 2)
+        assert time.monotonic() - start < 40 and other.poll() is None
+        assert len(asked) == 2 + render_pdf.TIGHT_SECONDS
+    finally:
+        other.kill()
+    assert not list(tmp_path.glob("edge-*")) and not (tmp_path / "livro.pdf").exists()
+
+
+def test_livro_comum_nao_para_por_memoria_que_outro_programa_usa(tmp_path):
+    book = clean_it(tmp_path)
+    fake = tmp_path / ("edge.cmd" if os.name == "nt" else "edge.sh")
+    fake.write_text(f'@"{sys.executable}" -c "import time; time.sleep(60)"\r\n' if os.name == "nt" else "#!/bin/sh\nsleep 60\n")
+    fake.chmod(0o755)
+    with pytest.raises(render_pdf.RenderError, match="passou de"):
+        render_pdf.render(book, IMPRINT, tmp_path, edge=fake, timeout=render_pdf.TIGHT_SECONDS + 2, roomy=lambda: False)
+
+
+def test_tempo_e_memoria_acompanham_o_tamanho_do_livro(tmp_path):
+    book = clean_it(tmp_path)
+    assert render_pdf.time_limit(book) == render_pdf.TIMEOUT and render_pdf.memory_needed(book) < 700
+    # Medidas de 2026-12-26 com os livros que falharam na primeira noite.
+    book.body, book.chars = "x" * 7_231_115, 4_324_242
+    assert 600 < render_pdf.time_limit(book) <= render_pdf.MAX_TIMEOUT
+    assert 2656 <= render_pdf.memory_needed(book) < 3500
+    book.body = '<a href="#n1">1</a>' * 95_126
+    assert render_pdf.memory_needed(book) > 7000
+    book.body = "x" * 60_000_000
+    assert render_pdf.time_limit(book) == render_pdf.MAX_TIMEOUT
+
+
 @pytest.mark.skipif(os.name != "nt", reason="o Edge só é usado no Windows")
 def test_edge_de_verdade_gera_pdf_com_texto_e_sem_rodar_script(tmp_path):
     from pypdf import PdfReader

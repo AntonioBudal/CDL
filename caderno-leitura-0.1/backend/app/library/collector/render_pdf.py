@@ -9,6 +9,8 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
 from html import escape, unescape
@@ -17,11 +19,14 @@ from pathlib import Path
 
 from PIL import Image
 
+from app.library.collector import resources
 from app.library.collector.clean import CleanBook
 from app.library.covers.draw import CoverData, draw_cover
 from app.library.pdf_check import InvalidPdf, PdfInfo, check_pdf
 
-TIMEOUT = 180
+TIMEOUT, MAX_TIMEOUT = 180, 1800
+TIGHT_SECONDS = 5  # um aperto passageiro de memória não derruba a conversão
+BIG_BOOK_MB = 1200  # abaixo disso quem aperta a memória é outro programa, e parar o livro não adianta
 CHARS_PER_PAGE = 4500
 MAX_INDEX = 400
 COVER_WIDTH, COVER_PAPER = 1200, (239, 236, 230)
@@ -66,6 +71,10 @@ body{margin:0!important;padding:0!important;max-width:none!important;width:auto!
 
 class RenderError(RuntimeError):
     pass
+
+
+class LowMemory(RenderError):
+    """O livro não tem culpa: tenta em outra noite, sem gastar tentativa."""
 
 
 @dataclass(frozen=True)
@@ -127,7 +136,22 @@ def build_page(book: CleanBook, imprint: Imprint) -> str:
         f'<main class="lt-livro">{book.body}</main>{final}</body></html>')
 
 
-def render(book: CleanBook, imprint: Imprint, folder: Path, *, edge: Path | None = None, timeout: int = TIMEOUT) -> PdfInfo:
+def time_limit(book: CleanBook) -> int:
+    """Três minutos e mais um segundo a cada 10 mil letras de HTML.
+
+    Medido em 2026-12-26: 48 s com 3,3 milhões e 190 s com 7,2 milhões; com a máquina ocupada, várias vezes mais.
+    """
+    return min(MAX_TIMEOUT, TIMEOUT + len(book.body) // 10_000)
+
+
+def memory_needed(book: CleanBook) -> int:
+    """Memória da conversão, em MB. Os links internos pesam tanto quanto o texto: uns 50 KB cada um."""
+    # Medido no piloto: 1,44 GB com 2,6 milhões de letras, 0,95 GB com 1,7 milhão e uns 0,5 GB num romance comum.
+    return 600 + book.chars // 2000 + book.body.count('href="#') // 20
+
+
+def render(book: CleanBook, imprint: Imprint, folder: Path, *, edge: Path | None = None, timeout: int | None = None,
+           roomy: Callable[[], bool] = resources.breathing_room) -> PdfInfo:
     """Gera ``livro.pdf`` em ``folder`` e confere se ele abre e tem páginas suficientes para o texto."""
     page, partial, target = folder / "impressao.html", folder / "livro.parte.pdf", folder / "livro.pdf"
     page.write_text(build_page(book, imprint), encoding="utf-8")
@@ -144,9 +168,7 @@ def render(book: CleanBook, imprint: Imprint, folder: Path, *, edge: Path | None
         process = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
                                    stderr=subprocess.DEVNULL, creationflags=flags)
         try:
-            process.wait(timeout)
-        except subprocess.TimeoutExpired as error:
-            raise RenderError(f"A conversão passou de {timeout} segundos.") from error
+            _wait(process, timeout or time_limit(book), roomy if memory_needed(book) >= BIG_BOOK_MB else lambda: True)
         finally:
             _stop(process)
         if not partial.is_file() or partial.stat().st_size == 0:
@@ -160,6 +182,20 @@ def render(book: CleanBook, imprint: Imprint, folder: Path, *, edge: Path | None
     finally:
         shutil.rmtree(profile, ignore_errors=True)
         partial.unlink(missing_ok=True)
+
+
+def _wait(process: subprocess.Popen, timeout: int, roomy: Callable[[], bool]) -> None:
+    deadline, tight = time.monotonic() + timeout, 0
+    while True:
+        try:
+            process.wait(1)
+            return
+        except subprocess.TimeoutExpired as error:
+            if time.monotonic() >= deadline:
+                raise RenderError(f"A conversão passou de {timeout} segundos.") from error
+            tight = 0 if roomy() else tight + 1
+            if tight >= TIGHT_SECONDS:
+                raise LowMemory("A memória do computador ficou curta durante a conversão.") from error
 
 
 def _stop(process: subprocess.Popen) -> None:

@@ -16,6 +16,8 @@ a do último commit do roadmap, marcada com "(último commit)".
 
 - Coletor da biblioteca: tradução sem tradutor na ficha da fonte deixa de passar por livre e espera conferência também quando a
   estante, a época do autor ou a língua dos outros livros dele mostram que o texto é traduzido.
+- Coletor da biblioteca: livro grande ganha mais tempo de conversão, e o que não cabe na memória do computador é recusado com motivo.
+  A conversão de livro grande para sozinha se a memória livre ficar curta, e falta de memória não gasta mais as tentativas do livro.
 
 ## [0.14.0-alpha.6] - 2026-12-23
 

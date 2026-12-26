@@ -89,3 +89,24 @@ passavam por livres, porque a classe PQ junta quatro línguas e a classe B não 
 conferência: a estante da fonte ("French Literature" e outras), autor morto antes do ano 1000 em língua moderna, e autor com pelo
 menos três livros sem tradutor, e o dobro, em outra língua. No catálogo real, 704 dos 47.694 livres passaram a esperar; nenhum dos
 17 publicados mudou. Continua escapando a tradução de um autor sem outros livros na fonte, se a folha de rosto também calar.
+
+## 10. Livros enormes (2026-12-26)
+
+Na primeira noite, 5 livros passaram dos 180 segundos de conversão. Medido depois, em cópias:
+
+| Livro | HTML | Links internos | Tempo | Conta nova de memória |
+|---|---|---|---|---|
+| Shakespeare, Cambridge, vol. 5 | 3,3 milhões | 10.770 | 48 s | 1,6 GB |
+| Dicionário Chambers, A-D | 3,1 milhões | 0 | 31 s | 1,5 GB |
+| Shakespeare, obras completas | 7,2 milhões | 842 | 190 s | 2,7 GB |
+| Bíblia de Figueiredo | 15,6 milhões | 95.126 | parada após 437 s | 7,1 GB |
+| Novo dicionário da língua portuguesa | 20,2 milhões | 0 | parada após 37 s | 5,5 GB |
+
+- **Limite da medição:** o treino da IA começou na mesma hora e reservou 4,8 GB, então o consumo de memória medido não é só do
+  Edge. O peso dos links (50 KB cada) é uma estimativa a partir desses números.
+- **O que mudou:** o tempo cresce com o HTML, até 30 minutos; a conta de memória inclui os links; quem pediria mais da metade da
+  memória do computador é recusado antes de começar; e a conversão de livro grande (1,2 GB ou mais) para se a memória livre ficar
+  abaixo de 400 MB por 5 segundos, sem gastar tentativa.
+- **O que fica de fora:** a Bíblia e o Novo dicionário não cabem neste computador (7,9 GB) em um PDF só.
+- **Cuidado ao medir:** durante essa medição a memória livre chegou a zero e o serviço do site caiu. Livro grande só se mede com a
+  máquina livre e com o vigia ligado.

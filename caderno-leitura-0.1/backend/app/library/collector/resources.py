@@ -14,6 +14,7 @@ from app.library.storage import space_left
 MB = 1024 * 1024
 MIN_SPACE = 300 * MB
 MIN_PHYSICAL = 500 * MB
+MIN_WHILE_CONVERTING = 400 * MB
 
 
 class AlreadyRunning(RuntimeError):
@@ -66,6 +67,18 @@ def enough_memory(minimum_mb: int) -> bool:
     """
     status = _memory()
     return status is None or (status.free_commit >= minimum_mb * MB and status.free_physical >= MIN_PHYSICAL)
+
+
+def breathing_room() -> bool:
+    """Durante a conversão: o site e o que mais estiver aberto ainda têm memória física para trabalhar?"""
+    status = _memory()
+    return status is None or status.free_physical >= MIN_WHILE_CONVERTING
+
+
+def largest_conversion() -> int | None:
+    """O máximo, em MB, que um livro pode pedir: metade da memória do computador."""
+    status = _memory()
+    return None if status is None else status.total_physical // (2 * MB)
 
 
 def lower_priority() -> None:

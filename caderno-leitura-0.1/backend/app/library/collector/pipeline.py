@@ -339,8 +339,12 @@ class Collector:
     def _postpone(self, item: CollectItem, error: Exception) -> None:
         self.session.rollback()
         known = isinstance(error, (http.FetchError, render_pdf.RenderError))
-        item.attempts += 1
         item.reason = str(error) if known else f"Erro inesperado ({type(error).__name__})."
+        if isinstance(error, render_pdf.LowMemory):
+            item.next_attempt_at = self._now() + timedelta(hours=12)  # já vale na noite seguinte
+            self.session.commit()
+            return
+        item.attempts += 1
         if item.attempts >= MAX_ATTEMPTS:
             item.stage, item.finished_at = "falhou", self._now()
         else:
@@ -393,11 +397,13 @@ class Collector:
             item.stage = "baixada"
             return
         candidate, book = self._candidate(item), CleanBook.load(folder)
-        # Medido no piloto: 1,44 GB com 2,6 milhões de letras, 0,95 GB com 1,7 milhão e uns 0,5 GB num romance comum.
-        needed = 600 + book.chars // 2000
+        needed, largest = render_pdf.memory_needed(book), resources.largest_conversion()
         self.session.commit()
+        if largest is not None and needed > largest:
+            raise CleanError(f"Livro grande demais para converter neste computador: pediria perto de {needed / 1024:.1f} GB "
+                             "de memória.".replace(".", ",", 1))
         if needed > get_settings(self.session).min_free_memory_mb and not self._memory(needed):
-            raise render_pdf.RenderError("Pouca memória livre para um livro deste tamanho.")
+            raise render_pdf.LowMemory("Pouca memória livre para um livro deste tamanho.")
         self.session.commit()
         info = self._render(book, self._imprint(candidate), folder)
         found = render_pdf.layout_alerts(folder / "livro.pdf", book)

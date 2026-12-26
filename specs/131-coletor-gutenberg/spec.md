@@ -98,7 +98,11 @@ conferido (T001).
 
 - Memória livre abaixo do mínimo (treino da IA ou jogo aberto): espera e tenta depois; não fecha nada.
 - HD ausente, limite de 100 GB ou margem mínima: para antes de baixar e avisa na administração.
-- Edge ausente, atualizado ou travado: 3 minutos por livro, encerra só o processo que ele abriu e registra a falha.
+- Edge ausente, atualizado ou travado: de 3 a 30 minutos por livro, conforme o tamanho; encerra só o processo que ele abriu e
+  registra a falha.
+- Memória curta no meio da conversão de um livro grande: encerra só o Edge que ele abriu e tenta na noite seguinte, sem gastar
+  tentativa. Livro comum segue: ali quem aperta a memória é outro programa.
+- Livro que pediria mais da metade da memória do computador: recusado com motivo, sem começar a conversão.
 - Livro muito grande (HTML acima de 60 MB) ou só de áudio: recusado com motivo.
 - Mesmo título, autor, língua e tradutor já no catálogo: vai para conferência como possível duplicata.
 - A fonte corrige um livro: fica registrado; a atualização automática está fora do escopo.

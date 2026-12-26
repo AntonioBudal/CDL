@@ -2239,4 +2239,9 @@ Spec aprovada com as recomendações Q1 a Q5:
 - **Correção antes de ligar:** tradução sem tradutor na ficha agora espera conferência (seção 9 do `research.md` da 131).
 - **Simulação da semana:** 80 livros livres (os 17 do piloto contam na meta) e 5 para conferir.
 - **Para parar:** Administrar biblioteca > Coletor, desmarcar "Coletar livros toda semana"; ou `scripts/agendar-coletor.ps1 -Remover`.
-- **Próximo passo:** olhar o resultado da primeira noite. A spec 132, já aprovada, começa depois de duas semanas de coleta.
+- **Primeira noite (25/12, 2h às 5h37):** 78 livros publicados (95 no total), 18 em conferência, 5 enormes sem PDF e 1 falha de rede.
+  Direitos e arquivos dos 78 conferidos. A segunda noite não coletou nada: a meta da semana já estava completa.
+- **Livros enormes (26/12):** tempo de conversão pelo tamanho, recusa do que não cabe na memória e vigia nos livros grandes
+  (`specs/131-coletor-gutenberg/research.md`, seção 10). Ao medir, o serviço do site caiu às 02:05 e foi religado às 03:04; a causa
+  provável é falta de memória, com o treino da IA rodando junto. Antes de medir algo pesado, ver se há treino em andamento.
+- **Próximo passo:** o usuário decide os 21 em conferência. A spec 132, já aprovada, começa depois de duas semanas de coleta.

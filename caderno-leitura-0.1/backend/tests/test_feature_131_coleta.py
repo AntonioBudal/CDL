@@ -359,3 +359,20 @@ def test_livro_enorme_pede_mais_memoria(lab):
     item = items(lab)["1"]
     assert max(asked) > 1536 and item.stage == "limpa" and "Pouca memória" in item.reason and item.next_attempt_at
     assert lab.rendered == []
+
+
+def test_livro_que_nao_cabe_no_computador_e_recusado_e_cede_a_vaga(lab, monkeypatch):
+    monkeypatch.setattr(pipeline.resources, "largest_conversion", lambda: 1000)
+    lab.answers = {"1.zip": package(book_html(f"<p>{'Texto fictício de teste. ' * 100_000}</p>"))}
+    lab.codes(1, 2)
+    got = items(lab)
+    assert got["1"].stage == "recusada" and "grande demais" in got["1"].reason and got["1"].next_attempt_at is None
+    assert got["2"].stage == "publicada"
+
+
+def test_falta_de_memoria_nao_gasta_as_tentativas_do_livro(lab):
+    lab.answers = {"1.zip": package(book_html(f"<p>{'Texto fictício de teste. ' * 100_000}</p>"))}
+    for _ in range(pipeline.MAX_ATTEMPTS + 1):
+        lab.codes(1, memory=lambda mb: mb <= 1536)
+        item = items(lab)["1"]
+        assert (item.stage, item.attempts) == ("limpa", 0) and "memória" in item.reason and item.next_attempt_at
