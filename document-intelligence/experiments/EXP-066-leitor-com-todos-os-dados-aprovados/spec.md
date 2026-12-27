@@ -1,7 +1,7 @@
 # EXP-066 — Leitor com todos os dados aprovados
 
 * **Criado em:** 2026-12-15
-* **Status:** `APPROVED` pelo usuário em 2026-12-20 ("Approve")
+* **Status:** `DONE` em 2026-12-27 ([report](./report.md)); `APPROVED` pelo usuário em 2026-12-20 ("Approve")
 * **Roadmap:** passo A2 do [roadmap dos 5 %](../../docs/replanejamento-0.13/12-roadmap-5-por-cento-e-modelos-proprios.md)
 * **Origem:**
   * o B1 do EXP-064 lê o BRESSAY a 9,2 % com o modelo de língua do motor. A meta do usuário é **5 %** com o leitor

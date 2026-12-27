@@ -52,8 +52,12 @@ O leitor não pode virar "leitor de redação do ENEM": o alvo continua sendo um
 | Passo | O quê | Custo | Depende de |
 | :--- | :--- | :--- | :--- |
 | **A1 — EXP-065** ✅ | onde o B1 erra (desenvolvimento do BRESSAY, sem treino) e o texto do BRESSAY treino no modelo de língua, com a grade do α estendida para baixo | ~4 h de decodificação, sem treino | — |
-| **A2 — EXP-066** | o B1 com **todas** as 19.565 linhas do BRESSAY treino, de 1 a 3 passadas, com cópias por passada, escolha na validação; a parte do GNHK mantida para proteger o inglês | 25–50 h de CPU por semente | A1 (diz se vale) |
-| **A3** | conforme o que o A1 mostrar: aumento de dados, altura da linha, margem, ou um leitor maior (PP-OCRv6 medium) | a definir | A1, A2 |
+| **A2 — EXP-066** ✅ | o B1 com **todas** as 19.565 linhas do BRESSAY treino, de 1 a 3 passadas, com cópias por passada, escolha na validação; a parte do GNHK mantida para proteger o inglês | 25–50 h de CPU por semente | A1 (diz se vale) |
+| **A3** | conforme o que o A1 e o A2 mostraram: aumento de dados (com a taxa caindo no fim), altura da linha, margem, ou um leitor maior (PP-OCRv6 medium) | a definir | A1, A2 |
+
+**Resultado do A2 (2026-12-27):** o B2, com todos os dados aprovados e 2 passadas, dá BRESSAY 7,2 %, GNHK 11,7 %,
+autor 36,4 % e LdoD 29,7 % ([report](../../experiments/EXP-066-leitor-com-todos-os-dados-aprovados/report.md)). É o
+melhor leitor medido e o novo candidato ao site. O portão A não passa: faltam 2,2 pontos, e a 3ª passada não rende.
 
 ### Trilha B — dados de longo prazo: rotulador e coleta na web
 
