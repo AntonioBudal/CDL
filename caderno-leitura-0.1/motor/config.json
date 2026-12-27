@@ -1,10 +1,23 @@
 {
   "reader": {
+    "file": "models/leitorum-leitor-b2.onnx",
+    "sha256": "1b593fea9e7101feb84238e1e26d922cfd11c5bb05d68cb6948dca9a502b4e2e",
+    "name": "Leitorum B2 (PP-OCRv6 small ajustado)",
+    "license": "base Apache-2.0; ajuste com BFL e BRESSAY (uso não comercial autorizado pelos autores) e GNHK (CC BY 4.0)",
+    "license_status": "VERIFIED",
+    "alpha": 0.3,
+    "beta": 2.0,
+    "low_confidence": 0.8
+  },
+  "reader_fallback": {
     "file": null,
     "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
     "name": "PP-OCRv6 small",
     "license": "Apache-2.0",
-    "license_status": "VERIFIED"
+    "license_status": "VERIFIED",
+    "alpha": 0.5,
+    "beta": 3.0,
+    "low_confidence": 0.75
   },
   "detector": {
     "file": "PP-OCRv6_det_small.onnx",

@@ -1,6 +1,6 @@
 # HANDOFF — Leitorum (leia primeiro)
 
-**Atualizado em:** 2026-12-26, na versão 0.14.0-alpha.7 (specs 130, 131, 134, 135, 136, 137 e 138). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
+**Atualizado em:** 2026-12-27, na versão 0.14.0-alpha.8 (specs 130, 131, 134, 135, 136, 137, 138 e 140). Antes: 2026-12-14 (spec 129), 2026-12-11 (spec 125) e 2026-11-16 (fecho do 0.12).
 **Para quem:** cada conversa nova de lote. Leia este arquivo, `AGENTS.md` e o roadmap do lote antes
 de mexer em código. Ao encerrar, atualize este arquivo, `docs/contexto/RETOMADA.md` e o `CHANGELOG.md` da raiz.
 Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
@@ -9,6 +9,11 @@ Visão geral de todos os roadmaps: `docs/HISTORICO-ROADMAPS.md`.
 
 ## 1. Onde estamos
 
+- **Em 2026-12-27:** a [spec 140](../../specs/140-leitor-novo-no-motor/spec.md) troca o leitor da digitalização pelo B2 do EXP-066
+  (versão `0.14.0-alpha.8`, sem migração). O ONNX fica **fora do Git**, em `motor/models/`, e cada checkout precisa da própria
+  cópia (`document-intelligence/experiments/EXP-066-…/harness/instalar_leitor.py <pasta do motor>`). Sem o arquivo, o motor volta
+  ao leitor antigo sem erro: conferir com `motor\.venv\Scripts\python -I -m leitorum_motor check`. **Falta, com o usuário (T016):**
+  reiniciar o serviço e ler uma foto própria. Os autores das bases só são avisados depois da meta de 5 %.
 - **Em 2026-12-26:** versão **`0.14.0-alpha.7`**, roadmap **0.14 "Biblioteca aberta"**, com a
   [spec 130](../../specs/130-biblioteca-publica/spec.md) entregue. **O número 13 não é mais usado** (nem versão, nem alpha,
   nem roadmap). Código em `backend/app/library/`, banco próprio `catalogo.db` com migrações em

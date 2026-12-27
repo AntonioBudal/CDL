@@ -14,6 +14,9 @@ Feature 124: com o bloco ``language_model`` no ``config.json``, cada linha é de
 com dois modelos de língua (português e inglês, só texto em domínio público), ficando a leitura de maior
 pontuação (EXP-059 do ``document-intelligence/``). A confiança continua a do caminho guloso. Sem o bloco, a
 leitura é a gulosa de antes.
+
+Feature 140: cada leitor do ``config.json`` traz os próprios ``alpha``, ``beta`` e ``low_confidence``. O
+``reader_fallback`` só entra quando o arquivo do leitor preferido não existe; arquivo alterado é recusado.
 """
 
 from __future__ import annotations
@@ -50,7 +53,26 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
     config_path = Path(path) if path else DEFAULT_CONFIG
     config = json.loads(config_path.read_text(encoding="utf-8"))
     config["_base"] = str(config_path.parent)
-    return config
+    return resolve_reader(config)
+
+
+def resolve_reader(config: dict[str, Any]) -> dict[str, Any]:
+    """Configuração com o leitor a usar em ``reader`` e os parâmetros dele no lugar dos gerais.
+
+    O reserva só entra se o arquivo do preferido não existir. Licença não verificada ou SHA-256 diferente no
+    preferido não trocam de leitor: o ``verify`` recusa.
+    """
+    reader, fallback = config["reader"], config.get("reader_fallback")
+    if fallback and reader.get("file") and reader.get("license_status") == "VERIFIED":
+        if not (Path(config["_base"]) / reader["file"]).exists():
+            reader = fallback
+    out = {**config, "reader": reader}
+    if "low_confidence" in reader:
+        out["low_confidence"] = reader["low_confidence"]
+    if config.get("language_model"):
+        own = {key: reader[key] for key in ("alpha", "beta") if key in reader}
+        out["language_model"] = {**config["language_model"], **own}
+    return out
 
 
 def sha256(path: Path) -> str:
@@ -188,6 +210,7 @@ def describe(config: dict[str, Any]) -> dict[str, Any]:
         "reader": config["reader"]["name"],
         "reader_sha256": config["reader"]["sha256"],
         "license_status": config["reader"]["license_status"],
+        "low_confidence": config.get("low_confidence"),
     }
     block = config.get("language_model")
     if block:
@@ -281,6 +304,7 @@ class PagePipeline:
                 for ln in ordered
             ],
             "page_scale": scale,
+            "low_confidence": self._config.get("low_confidence"),
             "engine": describe(self._config),
             "elapsed_ms": round((time.perf_counter() - started) * 1000),
         }

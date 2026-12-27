@@ -1,7 +1,7 @@
 """Motor falso para os testes da feature 086: segue o contrato ``motor-cli`` sem bibliotecas pesadas.
 
 Modo em ``FAKE_MOTOR_MODE``: ok, empty, uncertain, slow, crash, noisy_crash, bad_schema, integrity,
-unreadable. ``noisy_crash`` imita uma saída de erro com aviso de biblioteca e texto antes do tipo (feature 088).
+unreadable, threshold (com ``low_confidence`` de ``FAKE_MOTOR_THRESHOLD``). ``noisy_crash`` imita uma saída de erro com aviso de biblioteca e texto antes do tipo (feature 088).
 Se ``FAKE_MOTOR_TRACE`` estiver definido, grava ali a pasta e o tamanho da imagem recebida, para os
 testes conferirem orientação e limpeza. Textos sempre fictícios.
 """
@@ -72,11 +72,13 @@ def main() -> int:
     result = {
         "schema": "leitorum-motor/1",
         "image": {"width": 10, "height": 10},
-        "lines": [{"text": text, "confidence": conf, "bbox": [0, 0, 10, 10]} for text, conf in LINES[mode]],
+        "lines": [{"text": text, "confidence": conf, "bbox": [0, 0, 10, 10]} for text, conf in LINES["ok" if mode == "threshold" else mode]],
         "page_scale": 1,
         "engine": ENGINE,
         "elapsed_ms": 1,
     }
+    if mode == "threshold":
+        result["low_confidence"] = json.loads(os.environ["FAKE_MOTOR_THRESHOLD"])
     Path(args.out).write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
     return 0
 

@@ -153,6 +153,17 @@ def test_preview_many_uncertain_warns(client, motor):
     assert "many_uncertain" in [w["code"] for w in body["warnings"]]
 
 
+@pytest.mark.parametrize(
+    ("threshold", "uncertain"),
+    [("0.40", 0), ("0.99", 2), ('"alto"', 1), ("1.5", 1), ("true", 1), ("null", 1), ("NaN", 1)],
+)
+def test_threshold_comes_from_the_reader_used(client, motor, monkeypatch, threshold, uncertain):
+    """Feature 140: vale o limiar do leitor que leu a página; ausente ou inválido, o do ``config.json`` (0,80)."""
+    monkeypatch.setenv("FAKE_MOTOR_THRESHOLD", threshold)
+    motor("threshold")
+    assert post_image(client, image_bytes()).json()["low_confidence_count"] == uncertain
+
+
 def test_preview_accepts_jpeg_and_webp(client, motor):
     assert post_image(client, image_bytes("JPEG"), "foto.jpg", "image/jpeg").status_code == 200
     assert post_image(client, image_bytes("WEBP"), "foto.webp", "image/webp").status_code == 200

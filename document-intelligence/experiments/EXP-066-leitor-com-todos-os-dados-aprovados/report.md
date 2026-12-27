@@ -58,7 +58,8 @@ CER médio das duas sementes, no teste. B1d e B2d: modelo de língua do motor (P
 
 ## 4. α e β
 
-* **B2:** vence α 0,3, β 2, no meio da grade: 7,44 % na BRESSAY val. É o ponto que o motor já usa.
+* **B2:** vence α 0,3, β 2, no meio da grade: 7,44 % na BRESSAY val. É o mesmo ponto do B1 no EXP-064. **O motor do
+  site ainda usa α 0,5 e β 3**, escolhidos para o leitor antigo; a troca do leitor tem de trocar os dois.
 * **L (português):** α 0,5, β 2, na borda de cima do α: 5,89 % no desenvolvimento do EXP-065. Com α 0,3 fica
   em 5,94 %. Não foi medido se o α menor pioraria menos o autor e o LdoD.
 

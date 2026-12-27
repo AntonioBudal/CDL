@@ -2263,3 +2263,13 @@ Spec aprovada com as recomendações Q1 a Q5:
   `/api/health` responde `0.14.0-alpha.7`, a rota nova responde 401 sem login e os textos prontos dos livros publicados foram refeitos.
   Parar e ligar o serviço exige administrador: o usuário rodou um roteiro com os quatro passos do HANDOFF §3.
 - **Falta, com o usuário (T016):** ler dois capítulos com a própria conta e aprovar o ritmo.
+
+## F0.14.08 — Leitor novo de manuscritos na digitalização (2026-12-27)
+
+- **Spec:** `specs/140-leitor-novo-no-motor/`. Versão `0.14.0-alpha.8`, sem migração.
+- **O que mudou:** o motor lê com o B2 do EXP-066, com α, β e limiar próprios no `motor/config.json`. O ONNX fica fora do Git; sem ele, o
+  motor usa o `reader_fallback` (o leitor anterior). O limiar de "Linhas para conferir" vem do resultado do motor.
+- **Medição:** 3.980 linhas iguais às do experimento; 15 páginas fotografadas, erro de 16,9 % para 6,3 %; mesma memória; tempo sem
+  diferença clara, com o computador em uso.
+- **Armadilha:** o arquivo precisa ser copiado em cada checkout; o `check` do motor diz qual leitor está em uso.
+- **Falta, com o usuário (T016):** reiniciar o serviço e ler uma foto própria.

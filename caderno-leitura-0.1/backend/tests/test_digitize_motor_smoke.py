@@ -44,7 +44,9 @@ def test_motor_check_passes():
     assert completed.returncode == 0, completed.stderr
     engine = json.loads(completed.stdout)["engine"]
     assert engine["license_status"] == "VERIFIED"
-    assert engine["reader"] == "PP-OCRv6 small"
+    # com o arquivo do leitor novo, ele; sem o arquivo (fora do Git), o leitor de reserva (feature 140)
+    config = json.loads(get_motor_config().read_text(encoding="utf-8"))
+    assert engine["reader"] in {config["reader"]["name"], config["reader_fallback"]["name"]}
 
 
 @needs_memory
@@ -85,7 +87,8 @@ def config_copy(tmp_path, change=None):
     """Cópia do ``config.json`` do motor em ``tmp_path``, com os caminhos dos modelos de língua absolutos."""
     config = json.loads(get_motor_config().read_text(encoding="utf-8"))
     base = get_motor_config().parent
-    for entry in config.get("language_model", {}).get("models", []):
+    readers = [config[key] for key in ("reader", "reader_fallback") if config.get(key, {}).get("file")]
+    for entry in [*config.get("language_model", {}).get("models", []), *readers]:
         entry["file"] = str((base / entry["file"]).resolve())
     if change:
         change(config)
@@ -108,7 +111,7 @@ def test_motor_check_reports_language_models():
     assert completed.returncode == 0, completed.stderr
     block = json.loads(completed.stdout)["engine"]["language_model"]
     assert [m["key"] for m in block["models"]] == ["PT", "EN"]
-    assert (block["alpha"], block["beta"], block["width"]) == (0.5, 3.0, 8)
+    assert block["width"] == 8
 
 
 def test_motor_rejects_language_model_with_wrong_sha256(tmp_path):
@@ -148,3 +151,73 @@ def test_motor_reads_with_and_without_language_model(tmp_path):
         assert all(0 <= line["confidence"] <= 1 for line in result["lines"])
     # a confiança é a do caminho guloso nos dois casos (FR-005)
     assert [ln["confidence"] for ln in results["com"]["lines"]] == [ln["confidence"] for ln in results["sem"]["lines"]]
+
+
+# --- feature 140: leitor preferido, reserva e parâmetros por leitor ----------------------------------------------
+
+
+def reader_params(completed):
+    assert completed.returncode == 0, completed.stderr
+    engine = json.loads(completed.stdout)["engine"]
+    return engine["reader"], engine["language_model"]["alpha"], engine["language_model"]["beta"], engine["low_confidence"]
+
+
+def test_missing_reader_file_uses_fallback_with_its_parameters(tmp_path):
+    def missing(config):
+        config["reader"]["file"] = str(tmp_path / "ausente.onnx")
+
+    completed = motor_with(config_copy(tmp_path, missing), "check")
+    assert reader_params(completed) == ("PP-OCRv6 small", 0.5, 3.0, 0.75)
+
+
+def test_missing_reader_file_without_fallback_is_refused(tmp_path):
+    def missing(config):
+        config["reader"]["file"] = str(tmp_path / "ausente.onnx")
+        del config["reader_fallback"]
+
+    assert motor_with(config_copy(tmp_path, missing), "check").returncode == 3
+
+
+def test_corrupted_reader_is_refused_even_with_fallback(tmp_path):
+    def corrupted(config):
+        broken = tmp_path / "alterado.onnx"
+        broken.write_bytes(b"conteudo ficticio")
+        config["reader"]["file"] = str(broken)
+
+    assert motor_with(config_copy(tmp_path, corrupted), "check").returncode == 3
+
+
+@pytest.mark.parametrize("present", [True, False])
+def test_unverified_reader_is_refused_even_with_fallback(tmp_path, present):
+    def unverified(config):
+        file = tmp_path / "leitor.onnx"
+        if present:
+            file.write_bytes(b"conteudo ficticio")
+        config["reader"].update(file=str(file), license_status="NEEDS VALIDATION")
+
+    assert motor_with(config_copy(tmp_path, unverified), "check").returncode == 3
+
+
+def test_reader_own_parameters_win(tmp_path):
+    def own(config):
+        config["reader"] = {**config["reader_fallback"], "name": "Leitor de Teste", "alpha": 0.1, "beta": 1.5, "low_confidence": 0.6}
+
+    assert reader_params(motor_with(config_copy(tmp_path, own), "check")) == ("Leitor de Teste", 0.1, 1.5, 0.6)
+
+
+@needs_memory
+def test_old_config_without_new_fields_still_reads(tmp_path):
+    def old(config):
+        config["reader"] = config.pop("reader_fallback")
+        for key in ("alpha", "beta", "low_confidence"):
+            del config["reader"][key]
+
+    page, out = tmp_path / "pagina.png", tmp_path / "leitura.json"
+    synthetic_page(page)
+    config = config_copy(tmp_path, old)
+    assert reader_params(motor_with(config, "check")) == ("PP-OCRv6 small", 0.5, 3.0, 0.75)
+    completed = motor_with(config, "read", "--image", str(page), "--out", str(out))
+    assert completed.returncode == 0, completed.stderr
+    result = json.loads(out.read_text(encoding="utf-8"))
+    assert result["low_confidence"] == 0.75
+    assert result["engine"]["reader"] == "PP-OCRv6 small"

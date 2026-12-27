@@ -62,15 +62,16 @@ export const READING_HISTORY: ReadingEntry[] = [
     status: 'in_progress',
     highlights: [
       'Os autores da BFL (Freitas et al., 2008) e do BRESSAY (Neto et al., ICDAR 2024) autorizaram o uso, sem fins comerciais',
-      'O leitor novo erra 9,2 % nas redações e 12,3 % no inglês, contra 21,1 % e 12,5 % do site hoje',
-      'Ainda não está no site: a meta é chegar a 5 % antes de trocar o leitor',
+      'No site: o erro nas redações cai de 21,1 % para 7,2 %, e no inglês de 12,5 % para 11,7 %',
+      'Em caderno pessoal o erro ainda é bem maior; a meta de 5 % nas redações continua aberta',
     ],
     steps: [
       { title: 'Licenças da BFL e do BRESSAY', done: true },
       { title: 'Leitor treinado com os dados licenciados (9,2 %)', done: true },
-      { title: 'Onde o leitor erra e o texto das redações no modelo de língua', done: false },
-      { title: 'Treino com todas as redações de treino', done: false },
-      { title: 'Meta de 5 % e troca do leitor no site', done: false },
+      { title: 'Onde o leitor erra e o texto das redações no modelo de língua', done: true },
+      { title: 'Treino com todos os dados aprovados (7,2 %)', done: true },
+      { title: 'Leitor novo no site', done: true },
+      { title: 'Meta de 5 % nas redações', done: false },
     ],
   },
   {

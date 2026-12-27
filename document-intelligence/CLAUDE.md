@@ -355,6 +355,9 @@ uv run python -m leitorum_di
   nas linhas em português) dá BRESSAY 5,6 %, mas piora autor (+1,1) e LdoD (+0,9): H4 refutada, o texto do BRESSAY
   sai do modelo de língua. **Portão A (5 %) não atingido,** faltam 2,2 pontos e os dados aprovados acabaram. O
   próximo da trilha A é o A3; o EXP-067 (ritmo do rotulador com o B2) não treina.
+- **Feature 140 do Leitorum implementada em 2026-12-27** ([spec](../specs/140-leitor-novo-no-motor/spec.md), aprovada pelo
+  usuário): o B2 (semente 1234, passada 2) entra no motor com α 0,3, β 2 e limiar de confiança 0,80. O ONNX fica fora do
+  Git; sem ele, o motor usa o leitor antigo. Os pesos não são distribuídos e os autores só são avisados depois dos 5 %.
 - **Tarefa Atual (histórico)**: o caminho para o português está medido de ponta a ponta; falta manuscrito em português **com licença para produto** para repetir o ajuste. Pedido recomendado: mínimo ~50 páginas, alvo ~150 (EXP-018), **fotos de caderno com celular** transcritas linha a linha (EXP-021: digitalizações degradadas artificialmente não substituem fotos). Próximo passo: com essas fotos, repetir o ajuste e validar o pipeline em caderno; sem elas, o trabalho de leitura está bloqueado em dados.
   - **Dados do EXP-007:** GNHK em `dataset/raw/exp-007/gnhk/` e imagens de trabalho em `dataset/processed/exp-007/`, fora do Git. Nenhuma imagem, recorte ou transcrição desses datasets vai para o Git, para relatórios ou para o chat.
   - **Congelados:** `docs/schemas/ldf-1.0.schema.json` e os diretórios `experiments/EXP-001` a `EXP-003` não podem ser alterados (`tests/ldf/test_frozen.py` confere). Saídas novas usam `leitorum_di.contracts.ldf.build_document`. Ao rodar algo nos ambientes dos EXP-001/002, use `uv run --frozen --project …` (sem `--frozen` o `uv` reescreve o `uv.lock` do ambiente).

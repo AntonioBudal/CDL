@@ -19,6 +19,22 @@ a do último commit do roadmap, marcada com "(último commit)".
 - Coletor da biblioteca: livro grande ganha mais tempo de conversão, e o que não cabe na memória do computador é recusado com motivo.
   A conversão de livro grande para sozinha se a memória livre ficar curta, e falta de memória não gasta mais as tentativas do livro.
 
+## [0.14.0-alpha.8] - 2026-12-27
+
+Oitava entrega do roadmap 0.14 ([spec 140](specs/140-leitor-novo-no-motor/spec.md)). Sem migração.
+
+### Adicionado
+
+- "Sobre" ganha a seção "Leitura de manuscritos", com o crédito às bases BRESSAY, BFL e GNHK e ao PaddleOCR.
+
+### Mudado
+
+- Digitalizar caderno usa um leitor novo, ajustado com dados autorizados pelos autores: nas redações de teste, o erro por letra cai de
+  21,1 % para 7,2 %; no inglês, de 12,5 % para 11,7 %. Em caderno pessoal o erro ainda é bem maior, e o texto continua um rascunho.
+- O limiar de "Linhas para conferir" acompanha o leitor que leu a página.
+- O arquivo do leitor (21 MB) não vem no repositório. Sem ele, a digitalização usa o leitor anterior; se estiver alterado, a leitura é
+  recusada.
+
 ## [0.14.0-alpha.7] - 2026-12-26
 
 Sétima entrega do roadmap 0.14 ([spec 138](specs/138-lembretes-de-anotacao/spec.md)). Migração `0044` no banco do acervo.

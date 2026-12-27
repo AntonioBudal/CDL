@@ -41,3 +41,6 @@ Thumbs.db
 .agents/
 caderno-leitura-0.1/.agents/
 caderno-leitura-0.1/.specify/
+
+# Leitor de manuscritos do motor: fica fora do Git (spec 140)
+caderno-leitura-0.1/motor/models/*.onnx

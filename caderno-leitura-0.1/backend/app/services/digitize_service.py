@@ -212,6 +212,14 @@ def low_confidence_threshold() -> float:
         return DEFAULT_LOW_CONFIDENCE
 
 
+def result_threshold(result: Any) -> float:
+    """Limiar do leitor que leu a página (feature 140); ausente ou inválido, o do ``config.json``."""
+    value = result.get("low_confidence") if isinstance(result, dict) else None
+    if isinstance(value, (int, float)) and not isinstance(value, bool) and 0 <= value <= 1:
+        return float(value)
+    return low_confidence_threshold()
+
+
 def _kill(process: subprocess.Popen) -> None:
     process.kill()
     try:
@@ -363,7 +371,7 @@ async def preview(upload: UploadFile, is_disconnected: Callable[[], Awaitable[bo
             result = json.loads(output.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             raise _engine_failed()
-        response = to_preview(result, low_confidence_threshold(), round((time.monotonic() - started) * 1000))
+        response = to_preview(result, result_threshold(result), round((time.monotonic() - started) * 1000))
         code = "ok"
         logger.info("digitize: ok, %d linhas, %d ms", len(response.lines), response.elapsed_ms)
         return response

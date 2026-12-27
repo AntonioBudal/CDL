@@ -50,6 +50,41 @@ const studyPillars: StudyPillar[] = [
   },
 ]
 
+// Spec 140: crédito pedido pelos autores das bases que ajustaram o leitor de manuscritos.
+interface ReadingCredit {
+  name: string
+  role: string
+  citation: string
+  url: string
+}
+
+const readingCredits: ReadingCredit[] = [
+  {
+    name: 'BRESSAY',
+    role: 'Redações manuscritas em português do Brasil, usadas com autorização dos autores.',
+    citation: 'Neto, A. F. S.; Bezerra, B. L. D.; Araújo, S. S.; et al. BRESSAY: A Brazilian Portuguese Dataset for Offline Handwritten Text Recognition. ICDAR 2024.',
+    url: 'https://doi.org/10.1007/978-3-031-70536-6_19',
+  },
+  {
+    name: 'BFL (Brazilian Forensic Letter Database)',
+    role: 'Cartas manuscritas em português, usadas com autorização dos autores.',
+    citation: 'Freitas, C.; Oliveira, L. S.; Sabourin, R.; Bortolozzi, F. Brazilian Forensic Letter Database. IWFHR-11, Montreal, 2008.',
+    url: 'https://web.inf.ufpr.br/vri/databases/brazilian-forensic-letter-database/',
+  },
+  {
+    name: 'GNHK (GoodNotes Handwriting Kollection)',
+    role: 'Manuscritos fotografados em inglês, licença CC BY 4.0; as linhas foram recortadas para o treino.',
+    citation: 'Lee, A. W. C.; Chung, J.; Lee, M. GNHK: A Dataset for English Handwriting in the Wild. ICDAR 2021.',
+    url: 'https://doi.org/10.1007/978-3-030-86337-1_27',
+  },
+  {
+    name: 'PP-OCRv6 (PaddleOCR)',
+    role: 'Modelo de partida do leitor e detector de linhas, licença Apache 2.0.',
+    citation: 'PaddlePaddle. PaddleOCR.',
+    url: 'https://github.com/PaddlePaddle/PaddleOCR',
+  },
+]
+
 interface CommitmentItem {
   icon: IconName
   title: string
@@ -154,6 +189,27 @@ const commitments: CommitmentItem[] = [
       <RouterLink to="/biblioteca" class="button secondary">Abrir a biblioteca</RouterLink>
     </section>
 
+    <!-- Seção: crédito da leitura de manuscritos (spec 140) -->
+    <section class="layers-section" aria-labelledby="reading-heading">
+      <div class="section-header">
+        <h2 id="reading-heading" class="section-title">Leitura de manuscritos</h2>
+        <p class="section-lead">
+          A foto de uma página vira um rascunho de texto no próprio computador do Leitorum, sem serviços externos. O leitor
+          ainda erra, e o rascunho precisa de revisão. Ele foi ajustado com o trabalho destes grupos e é usado sem fins comerciais:
+        </p>
+      </div>
+      <ul class="credits-list">
+        <li v-for="credit in readingCredits" :key="credit.name" class="credit-item">
+          <h3 class="credit-name">{{ credit.name }}</h3>
+          <p>{{ credit.role }}</p>
+          <p class="credit-citation">
+            {{ credit.citation }}
+            <a :href="credit.url" target="_blank" rel="noopener noreferrer" :aria-label="`Ver a fonte: ${credit.name}`">Ver a fonte</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+
     <!-- Seção: Compromissos Éticos -->
     <section class="ethics-section" aria-labelledby="ethics-heading">
       <div class="section-header">
@@ -252,6 +308,37 @@ const commitments: CommitmentItem[] = [
 .layers-section,
 .ethics-section {
   margin-bottom: 4rem;
+}
+
+.credits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.credit-item {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card, 10px);
+  padding: 1rem 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.credit-item p {
+  margin: 0.35rem 0 0;
+  line-height: 1.5;
+}
+
+.credit-name {
+  margin: 0;
+  font-size: 1.0625rem;
+}
+
+.credit-item .credit-citation {
+  color: var(--color-muted);
+  font-size: 0.9375rem;
 }
 
 .pillars-grid {
